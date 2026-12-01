@@ -1,0 +1,797 @@
+% DERA.bib -- Daftar Pustaka tesis "Perancangan Arsitektur Referensi Pertahanan
+% Berbasis C6ISR dan Penerapannya pada Kementerian Pertahanan RI"
+% Disusun dari Daftar Pustaka naskah master (1 Desember 2026).
+%
+% Pemakaian (biblatex + biber):
+%   \usepackage[style=ieee,backend=biber,defernumbers=true]{biblatex}
+%   \addbibresource{DERA.bib}
+% Entri regulasi memakai field "shorthand" (label, mis. [Permenhan 34/2025])
+% dan "options = {omitnumbers=true}" agar nomor IEEE rujukan lain tetap berurutan.
+% Judul dibungkus kurung kurawal ganda agar huruf besar-kecil tidak diubah gaya IEEE.
+
+%
+% Padanan sitasi naskah Word -> kunci \cite{...}:
+%   [1] permenhan13_2026 | [2] uu3_2002 | [3] uu3_2025
+%   [4] dod2019digital | [5] koch2015blackout | [6] dod2022jadc2
+%   [7] perpres95_2018 | [8] perpres82_2023 | [9] uu59_2024
+%   [10] permenhan30_2025 | [11] permenhan1_2023 | [12] permenhan82_2014
+%   [13] pusdatin2024indeks | [14] syamfithriani2024systematic | [15] mattila2022governance
+%   [16] dodcio2010reference | [17] perpres132_2022 | [18] dod2010dodaf
+%   [19] weilkiens2022architecture | [20] nato2026naf | [21] c4israwg1998final
+%   [22] nato_c3taxonomy | [23] togaf2022 | [24] petrovski2023advantages
+%   [25] todorovic2025command | [26] nato2016warsaw | [27] permenhan8_2016
+%   [28] dwipratama2023analisis | [29] hevner2004design | [30] peffers2007design
+%   [31] bumann2019action | [32] elia2024digital | [33] frendiana2022benefits
+%   [34] mindef2019total | [35] nato2012smart | [36] perpres83_2025
+%   [37] permenhan34_2025 | [38] pusdatin2026forum | [39] pusdatin2026sso
+%   [40] lankhorst2017enterprise | [41] ross2006enterprise | [42] tamm2011how
+%   [43] opengroup_risksecurity | [44] archimate2019 | [45] mod2012modaf
+%   [46] lundberg2026enhancing | [47] omg2022uaf | [48] cloutier2010concept
+%   [49] angelov2009classification | [50] angelov2012framework | [51] mackenzie2006reference
+%   [52] galster2011empirically | [53] angelov2008towards | [54] peffers2012design
+%   [55] unece2014cspa | [56] dod2023directive | [57] dandashi2006togaf
+%   [58] jorgensen2011aligning | [59] zain2023implementing | [60] fang2024architecture
+%   [61] nato_nisp | [62] dow2026bea | [63] chang2009managing
+%   [64] virantina2020digital | [65] liu2011nist | [66] setyadi2015modifikasi
+%   [67] bastidas2023enterprise | [68] cisa2023pace | [69] iso27001_2022
+%   [70] perpres39_2019
+%   [Perpres 111/2025] perpres111_2025
+%   [Permenhan 37/2025] permenhan37_2025
+%   [Permenhan 12/2021] permenhan12_2021
+%   [Permenhan 12/2023] permenhan12_2023
+%   [Permenhan 3/2023] permenhan3_2023
+%   [Permenhan 23/2015] permenhan23_2015
+%   [Venable 2016] venable2016feds
+%   [U.S. Army 2019] sarantinos2019rdecom
+%   [CJCSM 5123.01A] cjcsm5123_01a
+%   [ASD 2021] asd2021cds
+%
+
+% ======================================================================
+% PERATURAN PERUNDANG-UNDANGAN (berlabel)
+% ======================================================================
+
+@misc{uu3_2002,
+  author    = {{Pemerintah Republik Indonesia}},
+  title     = {{Undang-Undang Nomor 3 Tahun 2002 tentang Pertahanan Negara}},
+  location  = {Jakarta},
+  year      = {2002},
+  shorthand = {UU 3/2002},
+  options   = {omitnumbers=true}
+}
+
+@misc{uu3_2025,
+  author    = {{Pemerintah Republik Indonesia}},
+  title     = {{Undang-Undang Nomor 3 Tahun 2025 tentang Perubahan atas Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia}},
+  location  = {Jakarta},
+  year      = {2025},
+  shorthand = {UU 3/2025},
+  options   = {omitnumbers=true}
+}
+
+@misc{uu59_2024,
+  author    = {{Pemerintah Republik Indonesia}},
+  title     = {{Undang-Undang Nomor 59 Tahun 2024 tentang Rencana Pembangunan Jangka Panjang Nasional Tahun 2025--2045}},
+  location  = {Jakarta},
+  year      = {2024},
+  shorthand = {UU 59/2024},
+  options   = {omitnumbers=true}
+}
+
+@misc{perpres95_2018,
+  author    = {{Pemerintah Republik Indonesia}},
+  title     = {{Peraturan Presiden Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik}},
+  location  = {Jakarta},
+  year      = {2018},
+  shorthand = {Perpres 95/2018},
+  options   = {omitnumbers=true}
+}
+
+@misc{perpres39_2019,
+  author    = {{Pemerintah Republik Indonesia}},
+  title     = {{Peraturan Presiden Nomor 39 Tahun 2019 tentang Satu Data Indonesia}},
+  location  = {Jakarta},
+  year      = {2019},
+  shorthand = {Perpres 39/2019},
+  options   = {omitnumbers=true}
+}
+
+@misc{perpres132_2022,
+  author    = {{Pemerintah Republik Indonesia}},
+  title     = {{Peraturan Presiden Nomor 132 Tahun 2022 tentang Arsitektur Sistem Pemerintahan Berbasis Elektronik Nasional}},
+  location  = {Jakarta},
+  year      = {2022},
+  shorthand = {Perpres 132/2022},
+  options   = {omitnumbers=true}
+}
+
+@misc{perpres82_2023,
+  author    = {{Pemerintah Republik Indonesia}},
+  title     = {{Peraturan Presiden Nomor 82 Tahun 2023 tentang Percepatan Transformasi Digital dan Keterpaduan Layanan Digital Nasional}},
+  location  = {Jakarta},
+  year      = {2023},
+  shorthand = {Perpres 82/2023},
+  options   = {omitnumbers=true}
+}
+
+@misc{perpres83_2025,
+  author    = {{Pemerintah Republik Indonesia}},
+  title     = {{Peraturan Presiden Nomor 83 Tahun 2025 tentang Komite Percepatan Transformasi Digital Pemerintah}},
+  location  = {Jakarta},
+  year      = {2025},
+  shorthand = {Perpres 83/2025},
+  options   = {omitnumbers=true}
+}
+
+@misc{perpres111_2025,
+  author    = {{Pemerintah Republik Indonesia}},
+  title     = {{Peraturan Presiden Nomor 111 Tahun 2025 tentang Kebijakan Umum Pertahanan Negara Tahun 2025--2029}},
+  location  = {Jakarta},
+  year      = {2025},
+  shorthand = {Perpres 111/2025},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan82_2014,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 82 Tahun 2014 tentang Pedoman Pertahanan Siber}},
+  location  = {Jakarta},
+  year      = {2014},
+  shorthand = {Permenhan 82/2014},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan23_2015,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 23 Tahun 2015 tentang Buku Putih Pertahanan Indonesia}},
+  location  = {Jakarta},
+  year      = {2015},
+  shorthand = {Permenhan 23/2015},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan8_2016,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 8 Tahun 2016 tentang Penyelenggaraan Telekomunikasi Khusus di Lingkungan Kementerian Pertahanan dan Tentara Nasional Indonesia}},
+  location  = {Jakarta},
+  year      = {2016},
+  shorthand = {Permenhan 8/2016},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan12_2021,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 12 Tahun 2021 tentang Kebijakan Penyelenggaraan Pertahanan Negara Tahun 2020--2024}},
+  location  = {Jakarta},
+  year      = {2021},
+  shorthand = {Permenhan 12/2021},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan1_2023,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 1 Tahun 2023 tentang Satu Data Pertahanan}},
+  location  = {Jakarta},
+  year      = {2023},
+  shorthand = {Permenhan 1/2023},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan3_2023,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 3 Tahun 2023 tentang Postur Pertahanan Negara Tahun 2020--2024}},
+  location  = {Jakarta},
+  year      = {2023},
+  shorthand = {Permenhan 3/2023},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan12_2023,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 12 Tahun 2023 tentang Doktrin Pertahanan Negara}},
+  location  = {Jakarta},
+  year      = {2023},
+  shorthand = {Permenhan 12/2023},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan30_2025,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 30 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertahanan}},
+  location  = {Jakarta},
+  year      = {2025},
+  shorthand = {Permenhan 30/2025},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan34_2025,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 34 Tahun 2025 tentang Peta Jalan Pelindungan Infrastruktur Informasi Vital Sektor Pertahanan Tahun 2025--2029}},
+  location  = {Jakarta},
+  year      = {2025},
+  shorthand = {Permenhan 34/2025},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan37_2025,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 37 Tahun 2025 tentang Perubahan atas Peraturan Menteri Pertahanan Nomor 26 Tahun 2018 tentang Sistem Komunikasi Data di Lingkungan Kementerian Pertahanan dan Tentara Nasional Indonesia}},
+  location  = {Jakarta},
+  year      = {2025},
+  shorthand = {Permenhan 37/2025},
+  options   = {omitnumbers=true}
+}
+
+@misc{permenhan13_2026,
+  author    = {{Kementerian Pertahanan RI}},
+  title     = {{Peraturan Menteri Pertahanan Nomor 13 Tahun 2026 tentang Perubahan atas Peraturan Menteri Pertahanan Nomor 30 Tahun 2025 tentang Organisasi dan Tata Kerja Kementerian Pertahanan}},
+  location  = {Jakarta},
+  year      = {2026},
+  shorthand = {Permenhan 13/2026},
+  options   = {omitnumbers=true}
+}
+
+% ======================================================================
+% RUJUKAN LAIN (bernomor IEEE)
+% ======================================================================
+
+@report{dod2019digital,
+  author      = {{U.S. Department of Defense}},
+  title       = {{DoD Digital Modernization Strategy: Information Resource Management Strategic Plan FY2019--FY2023}},
+  institution = {U.S. Department of Defense},
+  location    = {Washington, DC, USA},
+  year        = {2019}
+}
+
+@inproceedings{koch2015blackout,
+  author    = {Koch, Robert and Golling, Mario},
+  title     = {{Blackout and now? Network centric warfare in an anti-access area-denial theatre}},
+  booktitle = {{Proc. 7th Int. Conf. Cyber Conflict (CyCon)}},
+  location  = {Tallinn, Estonia},
+  year      = {2015},
+  pages     = {169--184},
+  doi       = {10.1109/CYCON.2015.7158476}
+}
+
+@report{dod2022jadc2,
+  author      = {{U.S. Department of Defense}},
+  title       = {{Summary of the Joint All-Domain Command and Control (JADC2) Strategy}},
+  institution = {U.S. Department of Defense},
+  location    = {Washington, DC, USA},
+  date        = {2022-03}
+}
+
+@online{pusdatin2024indeks,
+  author  = {{Pusat Data dan Informasi Kemhan RI}},
+  title   = {{Indeks SPBE Kemhan Tahun 2023 Meningkat Menjadi 3,43 Kategori Baik}},
+  date    = {2024-01-15},
+  url     = {https://www.kemhan.go.id/pusdatin/2024/01/15/indeks-spbe-kemhan-tahun-2023-meningkat-menjadi-343-kategori-baik.html}
+}
+
+@inproceedings{syamfithriani2024systematic,
+  author    = {Syamfithriani, T. S. and Wibisono, Y. and Munir, M. and Wibowo, L. A. and Rahayu, A.},
+  title     = {{Systematic literature review: The role of enterprise architecture in digital transformation in the era of the fourth industrial revolution}},
+  booktitle = {{Proc. 8th GCBME 2023}},
+  publisher = {Atlantis Press},
+  year      = {2024},
+  pages     = {418--425},
+  doi       = {10.2991/978-94-6463-443-3_55}
+}
+
+@inproceedings{mattila2022governance,
+  author    = {Mattila, J. K.},
+  title     = {{Governance of digital transformation: As observed in two cases of military transformations}},
+  booktitle = {{Proc. 18th ECMLG}},
+  year      = {2022},
+  pages     = {300--309},
+  doi       = {10.34190/ECMLG.18.1.705}
+}
+
+@report{dodcio2010reference,
+  author      = {{Office of the DoD CIO}},
+  title       = {{Reference Architecture Description}},
+  institution = {U.S. Department of Defense},
+  location    = {Washington, DC, USA},
+  date        = {2010-06},
+  url         = {https://dodcio.defense.gov/Portals/0/Documents/Ref_Archi_Description_Final_v1_18Jun10.pdf}
+}
+
+@report{dod2010dodaf,
+  author      = {{U.S. Department of Defense, DoD Deputy Chief Information Officer}},
+  title       = {{The DoDAF Architecture Framework Version 2.02}},
+  institution = {U.S. Department of Defense},
+  location    = {Washington, DC, USA},
+  date        = {2010-08}
+}
+
+@incollection{weilkiens2022architecture,
+  author    = {Weilkiens, T. and Lamm, J. G. and Roth, S. and Walker, M.},
+  title     = {{Architecture frameworks}},
+  booktitle = {{Model-Based System Architecture}},
+  edition   = {2},
+  publisher = {Wiley},
+  location  = {Hoboken, NJ, USA},
+  year      = {2022},
+  pages     = {279--299},
+  doi       = {10.1002/9781119746683.ch19}
+}
+
+@report{nato2026naf,
+  author      = {{NATO Architecture Capability Team}},
+  title       = {{NATO Architecture Framework, Version 4.1}},
+  institution = {NATO Digital Policy Committee},
+  location    = {Brussels, Belgium},
+  date        = {2026-03}
+}
+
+@report{c4israwg1998final,
+  author      = {{C4ISR Architecture Working Group}},
+  title       = {{C4ISR Architecture Working Group (AWG) Final Report}},
+  institution = {U.S. Department of Defense},
+  location    = {Washington, DC, USA},
+  date        = {1998-04}
+}
+
+@online{nato_c3taxonomy,
+  author  = {{North Atlantic Treaty Organization}},
+  title   = {{C3 Taxonomy Perspective}},
+  url     = {https://www.nato.int/cps/en/natohq/topics_157573.htm},
+  urldate = {2026-11-26}
+}
+
+@book{togaf2022,
+  author    = {{The Open Group}},
+  title     = {{The TOGAF\textsuperscript{\textregistered} Standard, 10th Edition}},
+  publisher = {The Open Group},
+  year      = {2022}
+}
+
+@inproceedings{petrovski2023advantages,
+  author    = {Petrovski, A. and Radovanović, M. and Behlić, A. and Ackovska, S.},
+  title     = {{Advantages of implementation of C6ISR in low budget armies}},
+  booktitle = {{Proc. 9th Int. Sci. Conf. GEOBALCANICA 2023}},
+  location  = {Skopje, North Macedonia},
+  year      = {2023},
+  pages     = {47--60},
+  doi       = {10.18509/GBP23047p}
+}
+
+@article{todorovic2025command,
+  author  = {Todorović, B. M. and others},
+  title   = {{Command and control information systems for military applications}},
+  journal = {{Vojnotehnički glasnik/Military Technical Courier}},
+  volume  = {73},
+  number  = {4},
+  pages   = {1510--1530},
+  year    = {2025},
+  doi     = {10.5937/vojtehg73-59336}
+}
+
+@misc{nato2016warsaw,
+  author   = {{North Atlantic Treaty Organization}},
+  title    = {{Warsaw Summit Communiqué}},
+  location = {Warsaw, Poland},
+  date     = {2016-07-09}
+}
+
+@online{dwipratama2023analisis,
+  author       = {Dwipratama, G. P.},
+  title        = {{Analisis SWOT terhadap pembentukan holding BUMN industri pertahanan dalam rangka memperkuat pertahanan negara}},
+  organization = {Direktorat Jenderal Potensi Pertahanan Kemhan RI},
+  date         = {2023-02-04},
+  url          = {https://www.kemhan.go.id/pothan/2023/02/04/analisis-swot-terhadap-pembentukan-holding-bumn-industri-pertahanan-dalam-rangka-memperkuat-pertahanan-negara.html}
+}
+
+@article{hevner2004design,
+  author  = {Hevner, A. R. and March, S. T. and Park, J. and Ram, S.},
+  title   = {{Design science in information systems research}},
+  journal = {{MIS Quarterly}},
+  volume  = {28},
+  number  = {1},
+  pages   = {75--105},
+  year    = {2004}
+}
+
+@article{peffers2007design,
+  author  = {Peffers, K. and Tuunanen, T. and Rothenberger, M. A. and Chatterjee, S.},
+  title   = {{A design science research methodology for information systems research}},
+  journal = {{Journal of Management Information Systems}},
+  volume  = {24},
+  number  = {3},
+  pages   = {45--77},
+  year    = {2007},
+  doi     = {10.2753/MIS0742-1222240302}
+}
+
+@incollection{bumann2019action,
+  author    = {Bumann, J. and Peter, M. K.},
+  title     = {{Action fields of digital transformation -- A review and comparative analysis of digital transformation maturity models and frameworks}},
+  booktitle = {{Digitalisierung und andere Innovationsformen im Management}},
+  editor    = {Verkuil, A. H. and Hinkelmann, K. and Aeschbacher, M.},
+  publisher = {edition gesowip},
+  location  = {Basel, Switzerland},
+  year      = {2019},
+  pages     = {13--40}
+}
+
+@article{elia2024digital,
+  author  = {Elia, G. and Solazzo, G. and Lerro, A. and Pigni, F. and Tucci, C. L.},
+  title   = {{The digital transformation canvas: A conceptual framework for leading the digital transformation process}},
+  journal = {{Business Horizons}},
+  volume  = {67},
+  number  = {4},
+  pages   = {381--398},
+  year    = {2024},
+  doi     = {10.1016/j.bushor.2024.03.007}
+}
+
+@article{frendiana2022benefits,
+  author  = {Frendiana, M. L. and Soediantono, D.},
+  title   = {{Benefits of digital transformation and implementation proposition in the defense industry: A literature review}},
+  journal = {{International Journal of Social and Management Studies}},
+  volume  = {3},
+  number  = {4},
+  pages   = {1--12},
+  date    = {2022-02}
+}
+
+@online{mindef2019total,
+  author  = {{Ministry of Defence Singapore}},
+  title   = {{Total Defence Strengthened with Addition of Digital Defence as the Sixth Pillar}},
+  date    = {2019-02-15},
+  url     = {https://www.mindef.gov.sg/news-and-events/latest-releases/15feb19_nr/},
+  urldate = {2026-11-26}
+}
+
+@online{nato2012smart,
+  author  = {{North Atlantic Treaty Organization}},
+  title   = {{NATO Defence Ministers plan for NATO Forces 2020}},
+  organization = {NATO News},
+  date    = {2012-04-18},
+  url     = {https://www.nato.int/en/news-and-events/articles/news/2012/04/18/nato-defence-ministers-plan-for-nato-forces-2020},
+  urldate = {2026-11-24}
+}
+
+@online{pusdatin2026forum,
+  author  = {{Pusat Data dan Informasi Kemhan RI}},
+  title   = {{Forum Diskusi Evaluasi Satu Data Pertahanan}},
+  date    = {2026-01-26},
+  url     = {https://www.kemhan.go.id/pusdatin/2026/01/26/forum-diskusi-evaluasi-satu-data-pertahanan.html}
+}
+
+@online{pusdatin2026sso,
+  author  = {{Pusat Data dan Informasi Kemhan RI}},
+  title   = {{Interactive Discussion Integrasi Perangkat dan Sistem melalui Single Sign-On (SSO) TA. 2026}},
+  date    = {2026-09-24},
+  url     = {https://www.kemhan.go.id/pusdatin/?p=13490}
+}
+
+@book{lankhorst2017enterprise,
+  author    = {Lankhorst, M.},
+  title     = {{Enterprise Architecture at Work: Modelling, Communication and Analysis}},
+  edition   = {4},
+  publisher = {Springer},
+  location  = {Berlin, Heidelberg, Germany},
+  year      = {2017},
+  doi       = {10.1007/978-3-662-53933-0}
+}
+
+@book{ross2006enterprise,
+  author    = {Ross, J. W. and Weill, P. and Robertson, D. C.},
+  title     = {{Enterprise Architecture as Strategy: Creating a Foundation for Business Execution}},
+  publisher = {Harvard Business School Press},
+  location  = {Boston, MA, USA},
+  year      = {2006}
+}
+
+@article{tamm2011how,
+  author  = {Tamm, T. and Seddon, P. B. and Shanks, G. and Reynolds, P.},
+  title   = {{How does enterprise architecture add value to organisations?}},
+  journal = {{Communications of the Association for Information Systems}},
+  volume  = {28},
+  pages   = {141--168},
+  year    = {2011},
+  doi     = {10.17705/1CAIS.02810}
+}
+
+@online{opengroup_risksecurity,
+  author  = {{The Open Group}},
+  title   = {{Integrating Risk and Security within a TOGAF\textsuperscript{\textregistered} Enterprise Architecture}},
+  organization = {TOGAF\textsuperscript{\textregistered} Series Guide},
+  url     = {https://pubs.opengroup.org/togaf-standard/integrating-risk-and-security/},
+  urldate = {2026-11-23}
+}
+
+@book{archimate2019,
+  author    = {{The Open Group}},
+  title     = {{ArchiMate\textsuperscript{\textregistered} 3.1 Specification}},
+  publisher = {The Open Group},
+  year      = {2019}
+}
+
+@online{mod2012modaf,
+  author  = {{Ministry of Defence}},
+  title   = {{MOD Architecture Framework (MODAF)}},
+  organization = {GOV.UK},
+  year    = {2012},
+  note    = {Withdrawn},
+  url     = {https://www.gov.uk/guidance/mod-architecture-framework},
+  urldate = {2026-11-24}
+}
+
+@article{lundberg2026enhancing,
+  author  = {Lundberg, J. and Andersson, K. and Stirna, J.},
+  title   = {{Enhancing military architectural frameworks with method chunks: A modular approach to agile C2-system design}},
+  journal = {{Complex Systems Informatics and Modeling Quarterly}},
+  number  = {47},
+  pages   = {48--83},
+  year    = {2026},
+  doi     = {10.7250/csimq.2026-47.03}
+}
+
+@manual{omg2022uaf,
+  author       = {{Object Management Group}},
+  title        = {{Unified Architecture Framework (UAF), Version 1.2: Domain Metamodel (formal/22-07-03) and Modeling Language (formal/22-07-05)}},
+  organization = {OMG},
+  location     = {Needham, MA, USA},
+  date         = {2022-07},
+  url          = {https://www.omg.org/spec/UAF/1.2}
+}
+
+@article{cloutier2010concept,
+  author  = {Cloutier, R. and Muller, G. and Verma, D. and Nilchiani, R. and Hole, E. and Bone, M.},
+  title   = {{The concept of reference architectures}},
+  journal = {{Systems Engineering}},
+  volume  = {13},
+  number  = {1},
+  pages   = {14--27},
+  year    = {2010},
+  doi     = {10.1002/sys.20129}
+}
+
+@inproceedings{angelov2009classification,
+  author    = {Angelov, S. and Grefen, P. and Greefhorst, D.},
+  title     = {{A classification of software reference architectures: Analyzing their success and effectiveness}},
+  booktitle = {{Proc. Joint Working IEEE/IFIP Conf. Softw. Archit. \& Eur. Conf. Softw. Archit. (WICSA/ECSA)}},
+  year      = {2009},
+  pages     = {141--150},
+  doi       = {10.1109/WICSA.2009.5290800}
+}
+
+@article{angelov2012framework,
+  author  = {Angelov, S. and Grefen, P. and Greefhorst, D.},
+  title   = {{A framework for analysis and design of software reference architectures}},
+  journal = {{Information and Software Technology}},
+  volume  = {54},
+  number  = {4},
+  pages   = {417--431},
+  year    = {2012},
+  doi     = {10.1016/j.infsof.2011.11.009}
+}
+
+@manual{mackenzie2006reference,
+  editor       = {MacKenzie, C. M. and others},
+  title        = {{Reference Model for Service Oriented Architecture 1.0}},
+  organization = {OASIS},
+  type         = {OASIS Standard},
+  date         = {2006-10-12},
+  url          = {https://docs.oasis-open.org/soa-rm/v1.0/}
+}
+
+@inproceedings{galster2011empirically,
+  author    = {Galster, M. and Avgeriou, P.},
+  title     = {{Empirically-grounded reference architectures: A proposal}},
+  booktitle = {{Proc. 7th Int. Conf. Quality Softw. Archit. (QoSA) \& 2nd Int. Symp. Architecting Critical Syst. (ISARCS)}},
+  location  = {Boulder, CO, USA},
+  year      = {2011},
+  pages     = {153--158},
+  doi       = {10.1145/2000259.2000285}
+}
+
+@inproceedings{angelov2008towards,
+  author    = {Angelov, S. and Trienekens, J. J. M. and Grefen, P.},
+  title     = {{Towards a method for the evaluation of reference architectures: Experiences from a case}},
+  booktitle = {{Software Architecture (ECSA 2008)}},
+  series    = {LNCS},
+  volume    = {5292},
+  publisher = {Springer},
+  location  = {Berlin, Germany},
+  year      = {2008},
+  pages     = {225--240},
+  doi       = {10.1007/978-3-540-88030-1_17}
+}
+
+@inproceedings{peffers2012design,
+  author    = {Peffers, K. and Rothenberger, M. and Tuunanen, T. and Vaezi, R.},
+  title     = {{Design science research evaluation}},
+  booktitle = {{Design Science Research in Information Systems: Advances in Theory and Practice (DESRIST 2012)}},
+  series    = {LNCS},
+  volume    = {7286},
+  publisher = {Springer},
+  location  = {Berlin, Germany},
+  year      = {2012},
+  pages     = {398--410},
+  doi       = {10.1007/978-3-642-29863-9_29}
+}
+
+@report{unece2014cspa,
+  author      = {{High-Level Group for the Modernisation of Statistical Production and Services}},
+  title       = {{Common Statistical Production Architecture}},
+  institution = {UNECE Conference of European Statisticians},
+  number      = {ECE/CES/2014/3},
+  date        = {2014-01-30}
+}
+
+@report{dod2023directive,
+  author      = {{U.S. Department of Defense}},
+  title       = {{DoD Directive 3000.09: Autonomy in Weapon Systems}},
+  institution = {Office of the Under Secretary of Defense for Policy},
+  location    = {Washington, DC, USA},
+  date        = {2023-01-25}
+}
+
+@report{dandashi2006togaf,
+  author      = {Dandashi, F. and Siegers, R. and Jones, J. and Blevins, T.},
+  title       = {{The Open Group Architecture Framework (TOGAF) and the US Department of Defense Architecture Framework (DoDAF)}},
+  institution = {The Open Group},
+  type        = {White Paper},
+  number      = {W061},
+  date        = {2006-11}
+}
+
+@inproceedings{jorgensen2011aligning,
+  author    = {Jørgensen, H. D. and Liland, T. and Skogvold, S.},
+  title     = {{Aligning TOGAF and NAF -- Experiences from the Norwegian Armed Forces}},
+  booktitle = {{The Practice of Enterprise Modeling (PoEM 2011)}},
+  series    = {LNBIP},
+  volume    = {92},
+  publisher = {Springer},
+  location  = {Berlin, Heidelberg, Germany},
+  year      = {2011},
+  pages     = {131--146},
+  doi       = {10.1007/978-3-642-24849-8_11}
+}
+
+@article{zain2023implementing,
+  author  = {Zain, Y. M. and Mazlan, N. S. S. and Abu Bakar, N. A. and Hussien, S. S.},
+  title   = {{Implementing cybersecurity in DefTech Sdn Bhd using DoDAF}},
+  journal = {{Open International Journal of Informatics}},
+  volume  = {11},
+  number  = {1},
+  pages   = {1--7},
+  date    = {2023-06},
+  doi     = {10.11113/oiji2023.11n1.248}
+}
+
+@article{fang2024architecture,
+  author  = {Fang, Z. and Zhao, X. and Li, F.},
+  title   = {{Architecture design space generation via decision pattern-guided Department of Defense Architecture Framework modeling}},
+  journal = {{Systems}},
+  volume  = {12},
+  number  = {9},
+  pages   = {336},
+  date    = {2024-08},
+  doi     = {10.3390/systems12090336}
+}
+
+@online{nato_nisp,
+  author  = {{NATO C3 Board}},
+  title   = {{NATO Interoperability Standards and Profiles (NISP), Volume 2, Chapter 3: Standards}},
+  url     = {https://nhqc3s.hq.nato.int/apps/architecture/nisp/volume2/ch03.html},
+  urldate = {2026-11-26}
+}
+
+@report{dow2026bea,
+  author      = {{U.S. Department of War, Office of the Chief Information Officer}},
+  title       = {{Business Enterprise Architecture Guidebook, Version 1.0}},
+  institution = {U.S. Department of War},
+  location    = {Washington, DC, USA},
+  date        = {2026-04},
+  url         = {https://dodcio.defense.gov/Portals/0/Documents/Library/BEAGuidebook.pdf}
+}
+
+@report{chang2009managing,
+  author      = {Chang, C. F. and Tan, P. H. and Tam, S. K.},
+  title       = {{Managing systems of systems interoperability: Federated SOA and reference architectures}},
+  institution = {Defence Science \& Technology Agency},
+  location    = {Singapore},
+  year        = {2009},
+  note        = {Published by INCOSE with permission}
+}
+
+@inproceedings{virantina2020digital,
+  author    = {Virantina, Y. and Saputra, H. and Rahman, K. and Rachmawati, E. M.},
+  title     = {{Digital enterprise architecture to support effective and efficient statistical production}},
+  booktitle = {{Asia--Pacific Statistics Week 2020}},
+  location  = {Bangkok, Thailand},
+  date      = {2020-06}
+}
+
+@report{liu2011nist,
+  author      = {Liu, F. and Tong, J. and Mao, J. and Bohn, R. and Messina, J. and Badger, L. and Leaf, D.},
+  title       = {{NIST Cloud Computing Reference Architecture}},
+  institution = {National Institute of Standards and Technology},
+  type        = {NIST Special Publication},
+  number      = {500-292},
+  location    = {Gaithersburg, MD, USA},
+  date        = {2011-09},
+  doi         = {10.6028/NIST.SP.500-292}
+}
+
+@thesis{setyadi2015modifikasi,
+  author      = {Setyadi, D. H.},
+  title       = {{Modifikasi TOGAF untuk Membangun Architecture Framework untuk Pengembangan E-Government pada Pemerintah Tingkat Kabupaten/Kota}},
+  type        = {Tesis Magister},
+  institution = {Universitas Gadjah Mada},
+  location    = {Yogyakarta},
+  year        = {2015}
+}
+
+@article{bastidas2023enterprise,
+  author  = {Bastidas, V. and Bezbradica, M. and Bilauca, M. and Healy, M. and Helfert, M.},
+  title   = {{Enterprise architecture in smart cities: Developing an empirical grounded research agenda}},
+  journal = {{Journal of Urban Technology}},
+  volume  = {30},
+  number  = {1},
+  pages   = {47--70},
+  year    = {2023},
+  doi     = {10.1080/10630732.2022.2122681}
+}
+
+@report{cisa2023pace,
+  author      = {{National Council of Statewide Interoperability Coordinators and Cybersecurity and Infrastructure Security Agency}},
+  title       = {{Leveraging the PACE Plan into the Emergency Communications Ecosystem}},
+  institution = {CISA},
+  location    = {Washington, DC, USA},
+  year        = {2023},
+  url         = {https://www.cisa.gov/resources-tools/resources/leveraging-pace-plan-emergency-communications-ecosystem}
+}
+
+@manual{iso27001_2022,
+  author       = {{International Organization for Standardization and International Electrotechnical Commission}},
+  title        = {{ISO/IEC 27001:2022 Information Security, Cybersecurity and Privacy Protection --- Information Security Management Systems --- Requirements}},
+  organization = {ISO},
+  location     = {Geneva, Switzerland},
+  year         = {2022}
+}
+
+% ----------------------------------------------------------------------
+% Rujukan baru (belum ada di Daftar Pustaka Word)
+% ----------------------------------------------------------------------
+
+@article{venable2016feds,
+  author  = {Venable, J. and Pries-Heje, J. and Baskerville, R.},
+  title   = {{FEDS: A framework for evaluation in design science research}},
+  journal = {{European Journal of Information Systems}},
+  volume  = {25},
+  number  = {1},
+  pages   = {77--89},
+  year    = {2016},
+  doi     = {10.1057/ejis.2014.36}
+}
+
+@online{sarantinos2019rdecom,
+  author  = {Sarantinos-Perrin, A.},
+  title   = {{RDECOM transitions to Army Futures Command}},
+  organization = {U.S. Army},
+  date    = {2019-02-05},
+  url     = {https://www.army.mil/article/216858/rdecom_transitions_to_army_futures_command},
+  urldate = {2026-12-01}
+}
+
+@manual{cjcsm5123_01a,
+  author       = {{Chairman of the Joint Chiefs of Staff}},
+  title        = {{CJCSM 5123.01A: Manual for the Joint Requirements Oversight Council and the Joint Force Requirements Process}},
+  organization = {Joint Staff},
+  location     = {Washington, DC, USA},
+  date         = {2026-08-05},
+  url          = {https://www.jcs.mil/Portals/36/Documents/Library/Manuals/CJCSM%205123.01A.pdf}
+}
+
+@online{asd2021cds,
+  author  = {{Australian Signals Directorate}},
+  title   = {{Introduction to Cross Domain Solutions}},
+  date    = {2021-10},
+  url     = {https://www.cyber.gov.au/business-government/secure-design/secure-by-design/cross-domain-solutions/introduction-to-cross-domain-solutions},
+  urldate = {2026-12-01}
+}
