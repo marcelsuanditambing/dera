@@ -1,0 +1,19 @@
+// Syncthing: jangan sinkronkan file bantu LaTeX (dibuat ulang saat compile).
+// Menyinkronkan file ini saat compile berjalan dapat merusak Tesis.aux.
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.log
+*.toc
+*.lof
+*.lot
+*.loa
+*.lol
+*.out
+*.equ
+*.run.xml
+*.xdv
+*.synctex.gz
+*.synctex(busy)
+biber-output.txt

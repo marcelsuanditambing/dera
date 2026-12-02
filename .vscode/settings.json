@@ -3,9 +3,9 @@
     {
       "name": "XeLaTeX ➜ Biber ➜ XeLaTeX x2",
       "tools": [
-        "xelatex",
+        "xelatex-nopdf",
         "biber",
-        "xelatex",
+        "xelatex-nopdf",
         "xelatex"
       ]
     },
@@ -17,6 +17,17 @@
     }
   ],
   "latex-workshop.latex.tools": [
+    {
+      "name": "xelatex-nopdf",
+      "command": "xelatex",
+      "args": [
+        "-no-pdf",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOC%"
+      ],
+      "env": {}
+    },
     {
       "name": "xelatex",
       "command": "xelatex",

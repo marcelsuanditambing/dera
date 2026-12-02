@@ -24,3 +24,4 @@
 # File konflik Syncthing (drive S:)
 *.sync-conflict-*
 .stversions/
+biber-output.txt
