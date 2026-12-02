@@ -13,33 +13,30 @@ Bab ini merupakan tahap \textit{evaluation} pada DSRM, yaitu menilai seberapa ba
 \subsection{Kriteria dan Metode Evaluasi}
 \label{sec:V.1.1}
 
-DERA dievaluasi berdasarkan lima kriteria yang diturunkan dari kebutuhan arsitektur referensi pada Tabel~\ref{tab:III.2}. Metode evaluasi dipilih sesuai sifat setiap kriteria, sebagaimana disajikan pada Tabel~\ref{tab:V.1}.
+DERA dievaluasi berdasarkan enam kriteria. Lima kriteria pertama diturunkan dari kebutuhan arsitektur referensi pada Tabel~\ref{tab:III.2}, sedangkan \textit{utility} ditambahkan karena kegunaan artefak merupakan ukuran utama dalam \textit{design science research methodology} \cite{Hevner2004}. Metode evaluasi dipilih sesuai sifat setiap kriteria, sebagaimana disajikan pada Tabel~\ref{tab:V.1}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.183\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.149\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.312\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.263\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.176\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.143\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.300\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.253\linewidth}|}
 \caption{Kriteria dan Metode Evaluasi DERA}\label{tab:V.1}\\
-\toprule
-\textbf{Kriteria} & \textbf{KR Terkait} & \textbf{Metode} & \textbf{Ukuran dan Target}\\
-\midrule
+\hline
+\textbf{Kriteria} & \textbf{KR Terkait} & \textbf{Metode} & \textbf{Ukuran dan Target}\\ \hline
 \endfirsthead
-\multicolumn{4}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kriteria} & \textbf{KR Terkait} & \textbf{Metode} & \textbf{Ukuran dan Target}\\
-\midrule
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kriteria} & \textbf{KR Terkait} & \textbf{Metode} & \textbf{Ukuran dan Target}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-\textit{Completeness} & KR-01, KR-02, KR-07 & Analitis: daftar periksa cakupan kebutuhan, unsur C6ISR, dan komponen arsitektur referensi & Persentase butir tercakup; target 100\%\\*
-\textit{Consistency} & KR-02 & Analitis: pemeriksaan aturan K1–K4 dan keterkaitan antardomain & Persentase aturan K1–K4 yang terpenuhi; target 100\%\\
-\textit{Traceability} & KR-08 & Analitis: matriks keterlacakan (Bagian A dan Bagian B) & Persentase kebutuhan dan komponen yang terlacak; target 100\%\\
-\textit{Reusability} & KR-09 & Penilaian pakar: kuesioner butir R1–R5 & Rata-rata skor; target ≥ 3,41\\*
-\textit{Adaptability} & KR-09 & Penilaian pakar: kuesioner butir A1–A4 & Rata-rata skor; target ≥ 3,41\\
+\textit{Completeness} & KR-01, KR-02, KR-07 & Analitis: daftar periksa cakupan kebutuhan, unsur C6ISR, dan komponen arsitektur referensi & Persentase butir tercakup; target 100\%\\* \hline
+\textit{Consistency} & KR-02 & Analitis: pemeriksaan aturan K1–K4 dan keterkaitan antardomain & Persentase aturan K1–K4 yang terpenuhi; target 100\%\\ \hline
+\textit{Traceability} & KR-08 & Analitis: matriks keterlacakan (Bagian A dan Bagian B) & Persentase kebutuhan dan komponen yang terlacak; target 100\%\\ \hline
+\textit{Reusability} & KR-09 & Penilaian pakar: kuesioner butir R1–R5 & Rata-rata skor; target ≥ 3,41\\ \hline
+\textit{Adaptability} & KR-09 & Penilaian pakar: kuesioner butir A1–A4 & Rata-rata skor; target ≥ 3,41\\* \hline
+\textit{Utility} & KR-10 & Komparatif: klasifikasi keluaran dan rubrik terhadap penyusunan EA dengan TOGAF ADM dan Referensi Arsitektur SPBE Nasional tanpa DERA & Proporsi keluaran khas dan distandarkan DERA, target > 50\%; skor rubrik DERA tidak lebih rendah pada setiap dimensi\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:V.1} menunjukkan dua pendekatan evaluasi. \textit{Completeness}, \textit{consistency}, dan \textit{traceability} merupakan sifat internal DERA, sehingga dievaluasi secara analitis melalui pemeriksaan langsung terhadap artefaknya. Hasilnya dapat diulang oleh pihak lain. \textit{Reusability} dan \textit{adaptability} berkaitan dengan penggunaan DERA di luar Kemhan RI, sehingga dinilai oleh pakar dari beberapa organisasi.
+Tabel~\ref{tab:V.1} menunjukkan tiga pendekatan evaluasi. \textit{Completeness}, \textit{consistency}, dan \textit{traceability} merupakan sifat internal DERA, sehingga dievaluasi secara analitis melalui pemeriksaan langsung terhadap artefaknya. Hasilnya dapat diulang oleh pihak lain. \textit{Reusability} dan \textit{adaptability} berkaitan dengan penggunaan DERA di luar Kemhan RI, sehingga dinilai oleh pakar dari beberapa organisasi. \textit{Utility} dievaluasi secara komparatif karena nilai tambah DERA baru terlihat jika keluaran penerapannya dibandingkan dengan penyusunan EA tanpa DERA.
 
-Pemeriksaan \textit{consistency} menggunakan empat aturan yang diturunkan dari \textit{metamodel} DERA (Tabel~\ref{tab:III.8}), yaitu:
+Pemeriksaan \textit{consistency} menggunakan empat aturan yang diturunkan dari \textit{metamodel} DERA (Tabel~\ref{tab:III.8} dan Gambar~\ref{fig:III.3}), yaitu:
 
 \begin{enumerate}[label=K\arabic*., leftmargin=*]
 \item Setiap jenis entitas dan istilah inti yang digunakan dalam DERA terdefinisi dalam kosakata DERA;
@@ -51,39 +48,35 @@ Pemeriksaan \textit{consistency} menggunakan empat aturan yang diturunkan dari \
 \subsection{Pakar dan Instrumen}
 \label{sec:V.1.2}
 
-Pakar terdiri atas tiga kategori, yaitu pakar akademisi yang memahami EA, pakar praktisi Kemhan RI yang memahami pengelolaan sistem informasi pertahanan, dan pakar mitra dari industri pertahanan atau instansi terkait. Komposisi tersebut dipilih karena arsitektur referensi digunakan oleh lebih dari satu organisasi, sehingga penilaiannya perlu melibatkan pihak dari beberapa organisasi. Setiap pakar mencantumkan nama dan kategorinya, kemudian menerima ringkasan DERA dan contoh penerapannya pada Kemhan RI sebelum mengisi kuesioner.
+Pakar terdiri atas tiga kategori, yaitu pakar akademisi yang memahami EA, pakar praktisi Kemhan RI dan TNI yang memahami pengelolaan sistem informasi pertahanan, dan pakar mitra dari industri pertahanan atau instansi terkait. Komposisi tersebut dipilih karena arsitektur referensi digunakan oleh lebih dari satu organisasi, sehingga penilaiannya perlu melibatkan pihak dari beberapa organisasi. Pakar dipilih berdasarkan keahlian dan pengalaman pada bidangnya. Setiap pakar mencantumkan nama dan kategorinya, kemudian menerima ringkasan DERA dan contoh penerapannya pada Kemhan RI sebelum mengisi kuesioner.
 
 Instrumen penilaian berupa kuesioner skala Likert 1–5, yaitu 1 = sangat tidak setuju hingga 5 = sangat setuju. Butir kuesioner disajikan pada Tabel~\ref{tab:V.2}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.095\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.678\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.166\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.091\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.653\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.160\linewidth}|}
 \caption{Butir Kuesioner Penilaian Pakar}\label{tab:V.2}\\
-\toprule
-\textbf{Kode} & \textbf{Pernyataan} & \textbf{Kriteria}\\
-\midrule
+\hline
+\textbf{Kode} & \textbf{Pernyataan} & \textbf{Kriteria}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kode} & \textbf{Pernyataan} & \textbf{Kriteria}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kode} & \textbf{Pernyataan} & \textbf{Kriteria}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-\centering\arraybackslash R1 & Prinsip arsitektur DERA dapat digunakan oleh organisasi pertahanan selain Kemhan RI tanpa perubahan mendasar. & \textit{Reusability}\\*
-\centering\arraybackslash R2 & CRM berbasis C6ISR dapat menjadi acuan pemetaan kapabilitas di organisasi pertahanan lain. & \textit{Reusability}\\
-\centering\arraybackslash R3 & Arsitektur referensi domain bisnis, data, aplikasi, dan teknologi cukup generik untuk diturunkan menjadi arsitektur organisasi pertahanan lain. & \textit{Reusability}\\
-\centering\arraybackslash R4 & Standar dan \textit{building blocks} DERA dapat digunakan bersama lintas organisasi pertahanan untuk mendukung interoperabilitas. & \textit{Reusability}\\
-\centering\arraybackslash R5 & Panduan penerapan DERA dalam TOGAF ADM dapat diikuti oleh arsitek di organisasi pertahanan lain. & \textit{Reusability}\\
-\centering\arraybackslash A1 & DERA menyediakan mekanisme yang jelas untuk menyesuaikan arsitektur dengan mandat, ukuran, dan kondisi organisasi. & \textit{Adaptability}\\
-\centering\arraybackslash A2 & Komponen DERA dapat diperbarui ketika terjadi perubahan regulasi, doktrin, atau kebijakan pertahanan tanpa merombak keseluruhan arsitektur. & \textit{Adaptability}\\
-\centering\arraybackslash A3 & DERA dapat mengakomodasi teknologi dan domain operasi baru melalui penambahan atau penggantian \textit{building blocks}. & \textit{Adaptability}\\*
-\centering\arraybackslash A4 & DERA dapat diterapkan secara bertahap sesuai tingkat kematangan arsitektur organisasi. & \textit{Adaptability}\\
+\centering\arraybackslash R1 & Prinsip arsitektur DERA dapat digunakan oleh organisasi pertahanan selain Kemhan RI tanpa perubahan mendasar. & \textit{Reusability}\\* \hline
+\centering\arraybackslash R2 & CRM berbasis C6ISR dapat menjadi acuan pemetaan kapabilitas di organisasi pertahanan lain. & \textit{Reusability}\\ \hline
+\centering\arraybackslash R3 & Arsitektur referensi domain bisnis, data, aplikasi, dan teknologi cukup generik untuk diturunkan menjadi arsitektur organisasi pertahanan lain. & \textit{Reusability}\\ \hline
+\centering\arraybackslash R4 & Standar dan \textit{building blocks} DERA dapat digunakan bersama lintas organisasi pertahanan untuk mendukung interoperabilitas. & \textit{Reusability}\\ \hline
+\centering\arraybackslash R5 & Panduan penerapan DERA dalam TOGAF ADM dapat diikuti oleh arsitek di organisasi pertahanan lain. & \textit{Reusability}\\ \hline
+\centering\arraybackslash A1 & DERA menyediakan mekanisme yang jelas untuk menyesuaikan arsitektur dengan mandat, ukuran, dan kondisi organisasi. & \textit{Adaptability}\\ \hline
+\centering\arraybackslash A2 & Komponen DERA dapat diperbarui ketika terjadi perubahan regulasi, doktrin, atau kebijakan pertahanan tanpa merombak keseluruhan arsitektur. & \textit{Adaptability}\\ \hline
+\centering\arraybackslash A3 & DERA dapat mengakomodasi teknologi dan domain operasi baru melalui penambahan atau penggantian \textit{building blocks}. & \textit{Adaptability}\\* \hline
+\centering\arraybackslash A4 & DERA dapat diterapkan secara bertahap sesuai tingkat kematangan arsitektur organisasi. & \textit{Adaptability}\\ \hline
 \end{longtable}
 \endgroup
 
-Selain sembilan butir tersebut, kuesioner memuat dua pertanyaan terbuka, yaitu komponen DERA yang paling sulit digunakan ulang atau disesuaikan beserta alasannya (O1) dan saran penyempurnaan DERA (O2). Jawaban dianalisis secara deskriptif dengan menghitung rata-rata skor setiap butir dan setiap kriteria. Rata-rata skor dikategorikan dengan interval (5 − 1)/5 = 0,80, yaitu 1,00–1,80 sangat rendah, 1,81–2,60 rendah, 2,61–3,40 cukup, 3,41–4,20 tinggi, dan 4,21–5,00 sangat tinggi. Suatu kriteria dinyatakan terpenuhi apabila rata-rata skornya paling rendah 3,41, yaitu berada pada kategori tinggi.
+Selain sembilan butir tersebut, kuesioner memuat dua pertanyaan terbuka, yaitu komponen DERA yang paling sulit digunakan ulang atau disesuaikan beserta alasannya (O1) dan saran penyempurnaan DERA (O2). Jawaban dianalisis secara deskriptif dengan menghitung rata-rata skor setiap butir dan setiap kriteria. Rata-rata skor dikategorikan dengan interval (5 − 1)/5 = 0,80, yaitu 1,00–1,80 sangat rendah, 1,81–2,60 rendah, 2,61–3,40 cukup, 3,41–4,20 tinggi, dan 4,21–5,00 sangat tinggi. Suatu kriteria dinyatakan terpenuhi apabila rata-rata skornya paling rendah 3,41, yaitu berada pada kategori tinggi. Instrumen dan rekapitulasi jawaban disajikan pada Lampiran B.
 
-\section{Evaluasi Analisis}
+\section{Evaluasi Analitis}
 \label{sec:V.2}
 
 \subsection{\textit{Completeness}}
@@ -92,57 +85,49 @@ Selain sembilan butir tersebut, kuesioner memuat dua pertanyaan terbuka, yaitu k
 \textit{Completeness} diperiksa pada tiga aspek, yaitu cakupan kebutuhan, cakupan unsur C6ISR, dan cakupan komponen arsitektur referensi. Cakupan kebutuhan disajikan pada Tabel~\ref{tab:V.3}, beserta bukti penerapannya pada Bab IV.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.106\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.453\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.378\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.103\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.437\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.365\linewidth}|}
 \caption{Cakupan Kebutuhan Arsitektur Referensi}\label{tab:V.3}\\
-\toprule
-\textbf{KR} & \textbf{Komponen DERA yang Memenuhi} & \textbf{Bukti Penerapan pada Bab IV}\\
-\midrule
+\hline
+\textbf{KR} & \textbf{Komponen DERA yang Memenuhi} & \textbf{Bukti Penerapan pada Bab IV}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{KR} & \textbf{Komponen DERA yang Memenuhi} & \textbf{Bukti Penerapan pada Bab IV}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{KR} & \textbf{Komponen DERA yang Memenuhi} & \textbf{Bukti Penerapan pada Bab IV}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-KR-01 & Lapis operasional CRM, pola P1–P4, serta ABB-04 hingga ABB-10 & Tabel~\ref{tab:IV.3}, Tabel~\ref{tab:IV.20}, Tabel~\ref{tab:IV.29}\\*
-KR-02 & BRA, DRA, ARA, dan TRA & IV.4 hingga IV.6\\
-KR-03 & Prinsip \textit{Security by Design}, klasifikasi tiga tingkat, pola P5, dan aspek keamanan & Tabel~\ref{tab:IV.16}, Gambar~\ref{fig:IV.13}, Tabel~\ref{tab:IV.23}\\
-KR-04 & Prinsip \textit{Interoperability}, kosakata, kamus data, layanan integrasi, dan pola P6 & Tabel~\ref{tab:IV.20}, Gambar~\ref{fig:IV.11}\\
-KR-05 & Tujuan strategis, prinsip \textit{Smart Defence Oriented}, dan lapis strategis CRM & Tabel~\ref{tab:IV.7}\\
-KR-06 & Aplikasi umum SPBE, Satu Data Pertahanan, dan pemetaan ke domain Arsitektur SPBE & Tabel~\ref{tab:IV.17}, Tabel~\ref{tab:IV.19}\\
-KR-07 & Tujuan strategis, prinsip, kosakata, pola, dan posisi teknis & III.3, III.4.6, III.4.8\\
-KR-08 & Hubungan KR pada \textit{metamodel} serta kolom KR pada prinsip dan ABB & Tabel~\ref{tab:IV.7}, Tabel~\ref{tab:IV.27}, Tabel~\ref{tab:IV.29}\\
-KR-09 & Tingkat keterikatan, titik variasi, dan adopsi bertahap & Tabel~\ref{tab:IV.3}, Tabel~\ref{tab:IV.15}\\*
-KR-10 & Pemanfaatan DERA pada fase ADM dan kriteria kesesuaian & Tabel~\ref{tab:IV.1}; IV.2 hingga IV.8\\
+KR-01 & Lapis operasional CRM, pola P1–P4, serta ABB-04 hingga ABB-10 & Tabel~\ref{tab:IV.3}, Tabel~\ref{tab:IV.20}, Tabel~\ref{tab:IV.29}\\* \hline
+KR-02 & BRA, DRA, ARA, dan TRA & IV.4 hingga IV.6\\ \hline
+KR-03 & Prinsip \textit{Security by Design}, klasifikasi tiga tingkat, pola P5, dan aspek keamanan & Tabel~\ref{tab:IV.16}, Gambar~\ref{fig:IV.13}, Tabel~\ref{tab:IV.23}\\ \hline
+KR-04 & Prinsip \textit{Interoperability}, kosakata, kamus data, layanan integrasi, dan pola P6 & Tabel~\ref{tab:IV.20}, Gambar~\ref{fig:IV.11}\\ \hline
+KR-05 & Tujuan strategis, prinsip \textit{Smart Defence Oriented}, lapis strategis CRM, dan penautan kebijakan pertahanan & Tabel~\ref{tab:IV.7}\\ \hline
+KR-06 & Aplikasi umum SPBE, Satu Data Pertahanan, dan pemetaan ke domain Arsitektur SPBE & Tabel~\ref{tab:IV.17}, Tabel~\ref{tab:IV.19}\\ \hline
+KR-07 & Tujuan strategis, prinsip, kosakata, pola, dan posisi teknis & Tabel~\ref{tab:IV.2}, Tabel~\ref{tab:IV.6}, Tabel~\ref{tab:IV.7}, Gambar~\ref{fig:IV.13}\\ \hline
+KR-08 & Hubungan KR pada \textit{metamodel} serta kolom KR pada prinsip dan ABB, serta penautan kebijkan pertahanan & Tabel~\ref{tab:IV.7}, Tabel~\ref{tab:IV.27}, Tabel~\ref{tab:IV.29}\\ \hline
+KR-09 & Tingkat keterikatan, titik variasi, dan adopsi bertahap & Tabel~\ref{tab:IV.3}, Tabel~\ref{tab:IV.35}\\* \hline
+KR-10 & Pemanfaatan DERA pada fase ADM dan kriteria kesesuaian & Tabel~\ref{tab:IV.1}; IV.2 hingga IV.8\\ \hline
 \end{longtable}
 \endgroup
 
 Tabel~\ref{tab:V.3} menunjukkan bahwa kesepuluh kebutuhan dipenuhi oleh minimal satu komponen DERA dan telah digunakan pada penerapan di Kemhan RI. Cakupan unsur C6ISR disajikan pada Tabel~\ref{tab:V.4}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.236\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.418\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.284\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.228\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.403\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.273\linewidth}|}
 \caption{Cakupan Unsur C6ISR dalam DERA}\label{tab:V.4}\\
-\toprule
-\textbf{Unsur C6ISR} & \textbf{Kapabilitas CRM} & \textbf{Pola dan ABB}\\
-\midrule
+\hline
+\textbf{Unsur C6ISR} & \textbf{Kapabilitas CRM} & \textbf{Pola dan ABB}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Unsur C6ISR} & \textbf{Kapabilitas CRM} & \textbf{Pola dan ABB}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Unsur C6ISR} & \textbf{Kapabilitas CRM} & \textbf{Pola dan ABB}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-\textit{Command} & Kebijakan dan strategi pertahanan; \textit{command} & P2; ABB-04\\*
-\textit{Control} & \textit{Control} & P2; ABB-04\\
-\textit{Communications} & Komunikasi pertahanan & P4; ABB-10\\
-\textit{Computers} & Manajemen data, analitik, layanan aplikasi bersama, serta komputasi dan pusat data & P3, P6; ABB-02, ABB-03, ABB-07 hingga ABB-09\\
-\textit{Cyber-Defense} & Pertahanan siber & P5; ABB-01, ABB-11, ABB-12\\
-\textit{Combat Systems} & Integrasi sistem tempur; pengadaan dan industri pertahanan & P1; ABB-06\\
-\textit{Intelligence} & \textit{Intelligence}; gambaran situasi bersama & P1, P2; ABB-04, ABB-05\\
-\textit{Surveillance} & \textit{Surveillance} & P1; ABB-05\\*
-\textit{Reconnaissance} & \textit{Reconnaissance} & P1; ABB-05\\
+\textit{Command} & Kebijakan dan strategi pertahanan; \textit{command} & P2; ABB-04\\* \hline
+\textit{Control} & \textit{Control} & P2; ABB-04\\ \hline
+\textit{Communications} & Komunikasi pertahanan & P4; ABB-10\\ \hline
+\textit{Computers} & Manajemen data, analitik, layanan aplikasi bersama, serta komputasi dan pusat data & P3, P6; ABB-02, ABB-03, ABB-07 hingga ABB-09\\ \hline
+\textit{Cyber-Defense} & Pertahanan siber & P5; ABB-01, ABB-11, ABB-12\\ \hline
+\textit{Combat Systems} & Integrasi sistem tempur; pengadaan dan industri pertahanan & P1; ABB-06\\ \hline
+\textit{Intelligence} & \textit{Intelligence}; gambaran situasi bersama & P1, P2; ABB-04, ABB-05\\ \hline
+\textit{Surveillance} & \textit{Surveillance} & P1; ABB-05\\* \hline
+\textit{Reconnaissance} & \textit{Reconnaissance} & P1; ABB-05\\ \hline
 \end{longtable}
 \endgroup
 
@@ -154,49 +139,41 @@ Tabel~\ref{tab:V.4} menunjukkan bahwa kesembilan unsur C6ISR terwakili dalam CRM
 \textit{Consistency} diperiksa dengan menerapkan aturan K1–K4 terhadap seluruh komponen DERA pada Bab III. Hasil pemeriksaan disajikan pada Tabel~\ref{tab:V.5}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.109\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.375\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.109\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.314\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.104\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.361\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.104\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.302\linewidth}|}
 \caption{Hasil Pemeriksaan Aturan Konsistensi}\label{tab:V.5}\\
-\toprule
-\textbf{Aturan} & \textbf{Temuan} & \textbf{Jumlah} & \textbf{Perbaikan}\\
-\midrule
+\hline
+\textbf{Aturan} & \textbf{Temuan} & \textbf{Jumlah} & \textbf{Perbaikan}\\ \hline
 \endfirsthead
-\multicolumn{4}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Aturan} & \textbf{Temuan} & \textbf{Jumlah} & \textbf{Perbaikan}\\
-\midrule
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Aturan} & \textbf{Temuan} & \textbf{Jumlah} & \textbf{Perbaikan}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-\centering\arraybackslash K1 & Delapan jenis entitas \textit{metamodel} belum terdefinisi dalam kosakata, yaitu proses dan layanan bisnis, peran dan unit organisasi, entitas data, layanan aplikasi, komponen aplikasi, layanan teknologi, prinsip arsitektur, dan KR, serta tiga istilah inti, yaitu aliran nilai, area subjek data, dan gerbang lintas domain & \centering\arraybackslash 11 & Kesebelas istilah ditambahkan ke kosakata DERA (Tabel~\ref{tab:III.10})\\*
-\centering\arraybackslash K2 & Tiga hubungan digunakan tetapi belum didefinisikan, yaitu aliran nilai dengan kapabilitas (BRA), area subjek dengan entitas data (DRA), serta layanan teknologi dengan unsur C6ISR (TRA) & \centering\arraybackslash 3 & Ketiga hubungan ditambahkan ke \textit{metamodel} DERA (Tabel~\ref{tab:III.8})\\
-\centering\arraybackslash K3 & Kapabilitas manajemen perubahan dan talenta digital belum direalisasikan oleh layanan bisnis pada BRA & \centering\arraybackslash 1 & Layanan pengembangan organisasi dan talenta digital ditambahkan ke BRA (Tabel~\ref{tab:III.12})\\*
-\centering\arraybackslash K4 & Tidak ada pertentangan. Pola P5 membatasi pertukaran data, tetapi tidak bertentangan dengan prinsip \textit{Interoperability} karena pertukaran tetap dilakukan melalui gerbang lintas domain & \centering\arraybackslash 0 & \centering\arraybackslash –\\
+\centering\arraybackslash K1 & Delapan jenis entitas \textit{metamodel} belum terdefinisi dalam kosakata, yaitu proses dan layanan bisnis, peran dan unit organisasi, entitas data, layanan aplikasi, komponen aplikasi, layanan teknologi, prinsip arsitektur, dan KR, serta tiga istilah inti, yaitu aliran nilai, area subjek data, dan gerbang lintas domain & \centering\arraybackslash 11 & Kesebelas istilah ditambahkan ke kosakata DERA (Tabel~\ref{tab:III.10})\\* \hline
+\centering\arraybackslash K2 & Empat hubungan digunakan tetapi belum didefinisikan, yaitu aliran nilai dengan kapabilitas (BRA), area subjek dengan entitas data (DRA), komponen aplikasi dengan layanan aplipaksi (ARA), serta layanan teknologi dengan unsur C6ISR (TRA) & \centering\arraybackslash 4 & Keempat hubungan ditambahkan ke \textit{metamodel} DERA (Tabel~\ref{tab:III.8})\\ \hline
+\centering\arraybackslash K3 & Kapabilitas manajemen perubahan dan talenta digital belum direalisasikan oleh layanan bisnis pada BRA & \centering\arraybackslash 1 & Layanan pengembangan organisasi dan talenta digital ditambahkan ke BRA (Tabel~\ref{tab:III.12})\\* \hline
+\centering\arraybackslash K4 & Tidak ada pertentangan. Pola P5 membatasi pertukaran data, tetapi tidak bertentangan dengan prinsip \textit{Interoperability} karena pertukaran tetap dilakukan melalui gerbang lintas domain & \centering\arraybackslash 0 & \centering\arraybackslash –\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:V.5} menunjukkan bahwa pemeriksaan awal menemukan 15 pelanggaran, terutama pada K1. Dengan demikian, sebelum perbaikan hanya satu dari empat aturan yang terpenuhi, yaitu K4 (25\%). Pelanggaran tersebut terjadi karena kosakata dan \textit{metamodel} belum mengikuti seluruh istilah dan hubungan yang digunakan pada model referensi. Setelah perbaikan dilakukan pada Tabel~\ref{tab:III.8}, \ref{tab:III.10}, dan III.12, pemeriksaan ulang tidak menemukan pelanggaran, sehingga keempat aturan terpenuhi (100\%).
+Tabel~\ref{tab:V.5} menunjukkan bahwa pemeriksaan awal menemukan 16 pelanggaran, terutama pada K1. Dengan demikian, sebelum perbaikan hanya satu dari empat aturan yang terpenuhi, yaitu K4 (25\%). Pelanggaran tersebut terjadi karena kosakata dan \textit{metamodel} belum mengikuti seluruh istilah dan hubungan yang digunakan pada model referensi. Setelah perbaikan dilakukan pada Tabel~\ref{tab:III.8}, \ref{tab:III.10}, dan III.12, pemeriksaan ulang tidak menemukan pelanggaran, sehingga keempat aturan terpenuhi (100\%). Rincian setiap pelanggaran disajikan pada Lampiran C.
 
 Konsistensi antardomain diperiksa dengan menelusuri setiap lapis CRM ke elemen keempat domain arsitektur, sebagaimana disajikan pada Tabel~\ref{tab:V.6}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.160\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.188\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.182\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.171\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.175\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.154\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.180\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.175\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.164\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.168\linewidth}|}
 \caption{Keterkaitan Lapis CRM dengan Elemen Domain Arsitektur}\label{tab:V.6}\\
-\toprule
-\textbf{Lapis CRM} & \textbf{BRA} & \textbf{DRA} & \textbf{ARA} & \textbf{TRA}\\
-\midrule
+\hline
+\textbf{Lapis CRM} & \textbf{BRA} & \textbf{DRA} & \textbf{ARA} & \textbf{TRA}\\ \hline
 \endfirsthead
-\multicolumn{5}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Lapis CRM} & \textbf{BRA} & \textbf{DRA} & \textbf{ARA} & \textbf{TRA}\\
-\midrule
+\multicolumn{5}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Lapis CRM} & \textbf{BRA} & \textbf{DRA} & \textbf{ARA} & \textbf{TRA}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Strategis dan tata kelola & Perumusan kebijakan dan strategi; tata kelola, pengawasan, dan kepatuhan & Kebijakan dan strategi & Aplikasi bersama (analitik dan dasbor) & Pusat data; layanan platform bersama\\*
-Operasional C6ISR & Pelaksanaan operasional dan dukungan; tata kelola komando & Operasi dan situasi; intelijen dan ISR; geospasial & Aplikasi operasional C6ISR & Jaringan operasional terklasifikasi; komputasi \textit{edge} dan platform; komunikasi strategis dan taktis\\
-Pengelolaan sumber daya & Pengembangan kekuatan dan kapabilitas; pengelolaan sumber daya dan aset & Personel; anggaran dan keuangan; materiil dan alutsista; industri pertahanan & Aplikasi administrasi pertahanan; aplikasi umum SPBE & Jaringan administrasi; pusat data\\
-Bersama & Layanan informasi pertahanan & Kamus data dan metadata seluruh area; informasi publik & Aplikasi bersama; layanan integrasi & Layanan platform bersama; pusat data dan pemulihan bencana; manajemen layanan TI\\*
-Pendukung & Tata kelola arsitektur; layanan pengembangan organisasi dan talenta digital & Infrastruktur dan TIK & Identitas tunggal; gerbang lintas domain & Komunikasi strategis dan taktis; keamanan teknologi\\
+Strategis dan tata kelola & Perumusan kebijakan dan strategi; tata kelola, pengawasan, dan kepatuhan & Kebijakan dan strategi & Aplikasi bersama (analitik dan dasbor) & Pusat data; layanan platform bersama\\* \hline
+Operasional C6ISR & Pelaksanaan operasional dan dukungan; tata kelola komando & Operasi dan situasi; intelijen dan ISR; geospasial & Aplikasi operasional C6ISR & Jaringan operasional terklasifikasi; komputasi \textit{edge} dan platform; komunikasi strategis dan taktis\\ \hline
+Pengelolaan sumber daya & Pengembangan kekuatan dan kapabilitas; pengelolaan sumber daya dan aset & Personel; anggaran dan keuangan; materiil dan alutsista; industri pertahanan & Aplikasi administrasi pertahanan; aplikasi umum SPBE & Jaringan administrasi; pusat data\\ \hline
+Bersama & Layanan informasi pertahanan & Kamus data dan metadata seluruh area; informasi publik & Aplikasi bersama; layanan integrasi & Layanan platform bersama; pusat data dan pemulihan bencana; manajemen layanan TI\\* \hline
+Pendukung & Tata kelola arsitektur; layanan pengembangan organisasi dan talenta digital & Infrastruktur dan TIK & Identitas tunggal; gerbang lintas domain & Komunikasi strategis dan taktis; keamanan teknologi\\ \hline
 \end{longtable}
 \endgroup
 
@@ -208,57 +185,234 @@ Tabel~\ref{tab:V.6} menunjukkan bahwa setiap lapis CRM memiliki elemen pada keem
 \textit{Traceability} diperiksa dalam dua bagian. Bagian A memeriksa arah maju, yaitu apakah setiap kebutuhan dipenuhi oleh minimal satu komponen DERA. Bagian B memeriksa arah mundur, yaitu apakah setiap komponen DERA memenuhi minimal satu kebutuhan. Matriks keterlacakan disajikan pada Tabel~\ref{tab:V.7}, dengan kolom 01 hingga 10 menunjukkan KR-01 hingga KR-10.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.255\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.043\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.043\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.043\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.043\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.043\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.043\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.043\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.043\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.043\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.043\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.240\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.041\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.041\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.041\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.041\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.041\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.041\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.041\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.041\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.041\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.041\linewidth}|}
 \caption{Matriks Keterlacakan Kebutuhan terhadap Komponen DERA}\label{tab:V.7}\\
-\toprule
-\textbf{Komponen DERA} & \textbf{01} & \textbf{02} & \textbf{03} & \textbf{04} & \textbf{05} & \textbf{06} & \textbf{07} & \textbf{08} & \textbf{09} & \textbf{10}\\
-\midrule
+\hline
+\textbf{Komponen DERA} & \textbf{01} & \textbf{02} & \textbf{03} & \textbf{04} & \textbf{05} & \textbf{06} & \textbf{07} & \textbf{08} & \textbf{09} & \textbf{10}\\ \hline
 \endfirsthead
-\multicolumn{11}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Komponen DERA} & \textbf{01} & \textbf{02} & \textbf{03} & \textbf{04} & \textbf{05} & \textbf{06} & \textbf{07} & \textbf{08} & \textbf{09} & \textbf{10}\\
-\midrule
+\multicolumn{11}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Komponen DERA} & \textbf{01} & \textbf{02} & \textbf{03} & \textbf{04} & \textbf{05} & \textbf{06} & \textbf{07} & \textbf{08} & \textbf{09} & \textbf{10}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Tujuan strategis dan ruang lingkup & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\*
-Prinsip arsitektur & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √\\
-Kosakata & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\
-\textit{Metamodel} & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √\\
-CRM & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\
-BRA & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\
-DRA & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\
-ARA & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\
-TRA & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\
-Pola lintas domain & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash \\
-Aspek lintas domain & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\
-Standar dan ABB & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √\\*
-Panduan penerapan & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √\\
+Tujuan strategis dan ruang lingkup & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\* \hline
+Prinsip arsitektur & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √\\ \hline
+Kosakata & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\ \hline
+\textit{Metamodel} & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √\\ \hline
+CRM & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\ \hline
+BRA & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\ \hline
+DRA & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\ \hline
+ARA & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\ \hline
+TRA & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\ \hline
+Pola lintas domain & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash \\ \hline
+Aspek lintas domain & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash \\ \hline
+Standar dan ABB & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √\\ \hline
+Penautan kebijakan pertahanan & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash \\* \hline
+Panduan penerapan & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash  & \centering\arraybackslash  & \centering\arraybackslash √ & \centering\arraybackslash √ & \centering\arraybackslash √\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:V.7} menunjukkan bahwa pada Bagian A, kesepuluh kebutuhan dipenuhi oleh minimal empat komponen, sedangkan pada Bagian B arah mundur, ketiga belas komponen memenuhi minimal dua kebutuhan. KR-01 dan KR-03 dipenuhi oleh komponen terbanyak karena keterpaduan C6ISR dan keamanan melekat pada seluruh domain. Pada tingkat elemen, prinsip dan ABB memiliki kolom KR, sedangkan lapis CRM, pola, dan kategori TRA memiliki kolom unsur C6ISR. Elemen BRA, DRA, dan ARA masih ditelusuri pada tingkat komponen, sehingga penambahan kolom keterlacakan pada elemen tersebut menjadi bahan penyempurnaan DERA.
+Tabel~\ref{tab:V.7} menunjukkan bahwa pada Bagian A, kesepuluh kebutuhan dipenuhi oleh minimal empat komponen, sedangkan pada Bagian B arah mundur, 14 komponen memenuhi minimal dua kebutuhan. KR-01 dan KR-03 dipenuhi oleh komponen terbanyak karena keterpaduan C6ISR dan keamanan melekat pada seluruh domain. Pada tingkat elemen, prinsip dan ABB memiliki kolom KR, sedangkan lapis CRM, pola, dan kategori TRA memiliki kolom unsur C6ISR. Elemen BRA, DRA, dan ARA masih ditelusuri pada tingkat komponen, sehingga penambahan kolom keterlacakan pada elemen tersebut menjadi bahan penyempurnaan DERA.
 
 Hasil evaluasi analitis secara keseluruhan dirangkum pada Tabel~\ref{tab:V.8}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.183\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.358\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.206\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.160\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.176\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.344\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.198\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.154\linewidth}|}
 \caption{Ringkasan Hasil Evaluasi Analitis}\label{tab:V.8}\\
-\toprule
-\textbf{Kriteria} & \textbf{Ukuran} & \textbf{Hasil} & \textbf{Target}\\
-\midrule
+\hline
+\textbf{Kriteria} & \textbf{Ukuran} & \textbf{Hasil} & \textbf{Target}\\ \hline
 \endfirsthead
-\multicolumn{4}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kriteria} & \textbf{Ukuran} & \textbf{Hasil} & \textbf{Target}\\
-\midrule
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kriteria} & \textbf{Ukuran} & \textbf{Hasil} & \textbf{Target}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-\textit{Completeness} & Cakupan kebutuhan, unsur C6ISR, dan komponen arsitektur referensi & 10/10, 9/9, dan 5/5 (100\%) & \centering\arraybackslash 100\%\\*
-\textit{Consistency} & Persentase aturan K1–K4 yang terpenuhi & 25\% sebelum perbaikan (15 pelanggaran); 100\% setelah perbaikan & \centering\arraybackslash 100\%\\*
-\textit{Traceability} & Kebutuhan terlacak (Bagian A) dan komponen terlacak (Bagian B) & Bagian A 10/10; Bagian B 13/13 (100\%) & \centering\arraybackslash 100\%\\
+\textit{Completeness} & Cakupan kebutuhan, unsur C6ISR, dan komponen arsitektur referensi & 10/10, 9/9, dan 5/5 (100\%) & \centering\arraybackslash 100\%\\* \hline
+\textit{Consistency} & Persentase aturan K1–K4 yang terpenuhi & 25\% sebelum perbaikan (16 pelanggaran); 100\% setelah perbaikan & \centering\arraybackslash 100\%\\* \hline
+\textit{Traceability} & Kebutuhan terlacak (Bagian A) dan komponen terlacak (Bagian B) & Bagian A 10/10; Bagian B 14/14 (100\%) & \centering\arraybackslash 100\%\\ \hline
 \end{longtable}
 \endgroup
 
 Tabel~\ref{tab:V.8} menunjukkan bahwa ketiga kriteria analitis mencapai target. \textit{Consistency} mencapai target setelah perbaikan, sehingga evaluasi analitis tidak hanya mengukur DERA, tetapi juga menyempurnakannya.
+
+\section{Penilaian Pakar}
+\label{sec:V.3}
+
+\subsection{Profil Pakar}
+\label{sec:V.3.1}
+
+Kuesioner disebarkan kepada ketiga kategori pakar. Hingga 30 November 2026, kuesioner telah diisi oleh empat pakar, yaitu satu pakar akademisi, dua pakar praktisi dan satu pakar mitra, sebagaimana disajikan pada Tabel~\ref{tab:V.9}.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.099\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.319\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.279\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.176\linewidth}|}
+\caption{Profil Pakar}\label{tab:V.9}\\
+\hline
+\textbf{Kode} & \textbf{Kategori} & \textbf{Bidang Keahlian} & \textbf{Pengalaman}\\ \hline
+\endfirsthead
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kode} & \textbf{Kategori} & \textbf{Bidang Keahlian} & \textbf{Pengalaman}\\ \hline
+\endhead
+\centering\arraybackslash P1-1 & Pakar akademisi (perguruan tinggi) & Sistem dan teknologi informasi & 5 tahun\\* \hline
+\centering\arraybackslash P1-2 & Pakar akademisi (perguruan tinggi) & Sistem inteligensi & 14 tahun\\ \hline
+\centering\arraybackslash P2-1 & Pakar praktisi (TNI) & Strategi militer & 19 tahun\\ \hline
+\centering\arraybackslash P2-2 & Pakar praktisi (Kemhan RI) & Ilmu komputer & 20 tahun\\* \hline
+\centering\arraybackslash P3-1 & Pakar mitra (industri pertahanan) & Radio taktis (\textit{tactical radio}) & 10 tahun\\ \hline
+\end{longtable}
+\endgroup
+
+Tabel~\ref{tab:V.9} menunjukkan bahwa kelima pakar mewakili ketiga kategori dengan pengalaman 5–20 tahun. Empat pakar berasal dari luar Kemhan RI, yaitu dua dari perguruan tinggi, satu dari TNI, dan satu dari industri pertahanan. Komposisi ini relevan bagi kriteria \textit{reusability}, karena sebagian besar penilaian diberikan oleh pihak di luar organisasi tempat DERA didemonstrasikan.
+
+\subsection{Hasil Penilaian}
+\label{sec:V.3.2}
+
+Hasil penilaian pakar disajikan pada Tabel~\ref{tab:V.10}.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.147\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.108\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.142\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.127\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.084\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.084\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.085\linewidth}|}
+\caption{Hasil Penilaian Pakar per Kriteria}\label{tab:V.10}\\
+\hline
+\textbf{Kriteria} & \textbf{Rata-rata} & \textbf{Kategori} & \textbf{Status} & \textbf{P1} & \textbf{P2} & \textbf{P3}\\ \hline
+\endfirsthead
+\multicolumn{7}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kriteria} & \textbf{Rata-rata} & \textbf{Kategori} & \textbf{Status} & \textbf{P1} & \textbf{P2} & \textbf{P3}\\ \hline
+\endhead
+\textit{Reusability} & \centering\arraybackslash 4,20 & tinggi & Terpenuhi & \centering\arraybackslash 3,80 & \centering\arraybackslash 4,40 & \centering\arraybackslash 4,60\\ \hline
+\textit{Adaptability} & \centering\arraybackslash 4,00 & Tinggi & Terpenuhi & \centering\arraybackslash 3,88 & \centering\arraybackslash 3,88 & \centering\arraybackslash 4,50\\ \hline
+\end{longtable}
+\endgroup
+
+Keterangan: P1, P2, dan P3 adalah rata-rata per kategori pakar akademisi, praktisi, dan mitra.
+
+Tabel~\ref{tab:V.10} menunjukkan bahwa \textit{reusability} dan \textit{adaptability} terpenuhi karena rata-ratanya melampaui 3,41. \textit{Reusability} dinilai lebih tinggi daripada \textit{adaptability}. Hal ini menunjukkan bahwa DERA dinilai mudah digunakan ulang, tetapi mekanisme penyesuaiannya dan tahap adopsinya masih perlu diperjelas. Skor setiap butir disajikan pada Lampiran B.
+
+Jawaban pertanyaan terbuka menunjukkan bahwa komponen yang dinilai paling sulit digunakan ulang atau disesuaikan adalah \textit{building blocks} menurut pakar mitra, pola lintas domain untuk interoperabilitas menurut pakar praktisi, serta CRM ketika diterapkan di luar Kemhan RI dan prinsip arsitektur menurut pakar akademisi. Pakar praktisi menjelaskan bahwa alutsista setiap matra berasal dari negara dan pabrikan yang berbeda, sehingga protokol komunikasi datanya beragam. Oleh karena itu, pakar tersebut menyarankan standardisasi protokol komunikasi data Kemhan RI dan TNI di dalam DERA. Pakar akademisi menyarankan kajian lanjutan tentang integrasi DERA di luar Kemhan RI, prinsip yang lebih generik dengan dasar rujukan yang jelas, serta penambahan model kematangan (\textit{maturity model}).
+
+\section{Evaluasi Komparatif}
+\label{sec:V.4}
+
+\subsection{Rancangan Perbandingan}
+\label{sec:V.4.1}
+
+Evaluasi komparatif menilai \textit{utility} DERA dengan membandingkan dua pendekatan penyusunan EA Kemhan RI dengan ruang lingkup dan data awal yang sama, yaitu TOGAF ADM dan Referensi Arsitektur SPBE Nasional tanpa DERA \cite{TOGAF2022,Perpres132Tahun2022}, serta TOGAF ADM dengan DERA sebagaimana diterapkan pada Bab IV. Pendekatan pertama dinilai dari muatan acuan yang disediakan TOGAF dan Referensi Arsitektur SPBE Nasional, sedangkan pendekatan kedua dinilai dari keluaran Bab IV. Perbandingan dilakukan dalam dua langkah. Pertama, setiap keluaran utama pada Tabel~\ref{tab:IV.1} diklasifikasikan ke dalam tiga kelas berikut.
+
+\begin{enumerate}[label=\arabic*.]
+\item Khas DERA (K), yaitu keluaran yang tidak dihasilkan tanpa DERA, karena TOGAF dan Referensi Arsitektur SPBE Nasional tidak memuat kapabilitas C6ISR, pola lintas domain, dan \textit{building blocks} pertahanan.
+\item Distandarkan DERA (S), yaitu keluaran yang juga dihasilkan tanpa DERA, tetapi isinya diturunkan dari komponen DERA sehingga tidak disusun dari awal.
+\item Umum (U), yaitu keluaran yang dihasilkan dengan cara yang sama pada kedua pendekatan, karena ditentukan oleh kondisi Kemhan RI.
+\end{enumerate}
+
+Kedua, kedua pendekatan diberi skor pada enam dimensi rubrik dengan skala 0 = tidak tersedia, 1 = tersedia sebagian atau hanya generik, dan 2 = tersedia lengkap dengan muatan pertahanan. Klasifikasi dan penskoran dilakukan oleh peneliti berdasarkan rubrik pada Lampiran D, sehingga dapat diperiksa ulang oleh pihak lain. \textit{Utility} dinyatakan terpenuhi apabila lebih dari 50\% keluaran merupakan keluaran khas atau distandarkan DERA, dan skor DERA tidak lebih rendah pada setiap dimensi.
+
+\subsection{Klasifikasi Keluaran}
+\label{sec:V.4.2}
+
+Hasil klasifikasi keluaran EA Kemhan RI disajikan pada Tabel~\ref{tab:V.11}.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.055\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.132\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.321\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.074\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.258\linewidth}|}
+\caption{Klasifikasi Keluaran EA Kemhan RI}\label{tab:V.11}\\
+\hline
+\textbf{No.} & \textbf{Fase} & \textbf{Keluaran} & \textbf{Kelas} & \textbf{Komponen DERA}\\ \hline
+\endfirsthead
+\multicolumn{5}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{No.} & \textbf{Fase} & \textbf{Keluaran} & \textbf{Kelas} & \textbf{Komponen DERA}\\ \hline
+\endhead
+\centering\arraybackslash 1 & Preliminary & Penjabaran prinsip arsitektur (Tabel~\ref{tab:IV.2}) & \centering\arraybackslash S & Prinsip DERA\\* \hline
+\centering\arraybackslash 2 & Preliminary & Penyesuaian lapis CRM terhadap mandat (Tabel~\ref{tab:IV.3}) & \centering\arraybackslash K & CRM berbasis C6ISR dan titik variasi\\ \hline
+\centering\arraybackslash 3 & Preliminary & Pemangku kepentingan dan tata kelola arsitektur (Tabel~\ref{tab:IV.4}, \ref{tab:IV.5}) & \centering\arraybackslash U & –\\ \hline
+\centering\arraybackslash 4 & Preliminary & Repositori arsitektur (Tabel~\ref{tab:IV.6}) & \centering\arraybackslash S & Penempatan DERA dalam \textit{Architecture Repository}\\ \hline
+\centering\arraybackslash 5 & A & Tujuan strategis arsitektur dan penautan kebijakan (Tabel~\ref{tab:IV.7}) & \centering\arraybackslash S & Tujuan strategis, prinsip dan penautan kebijakan DERA\\ \hline
+\centering\arraybackslash 6 & A & Pendorong, kendala, risiko, dan \textit{Statement of Architecture Work} (Tabel~\ref{tab:IV.8}, \ref{tab:IV.10}, \ref{tab:IV.11}) & \centering\arraybackslash U & –\\ \hline
+\centering\arraybackslash 7 & A & Penilaian kapabilitas (Gambar~\ref{fig:IV.2}, Tabel~\ref{tab:IV.9}) & \centering\arraybackslash K & CRM berbasis C6ISR\\ \hline
+\centering\arraybackslash 8 & B & \textit{Value stream} dan peta kapabilitas (Gambar~\ref{fig:IV.5}, \ref{fig:IV.6}, Tabel~\ref{tab:IV.13}) & \centering\arraybackslash S & BRA dan CRM\\ \hline
+\centering\arraybackslash 9 & B & Organisasi target dan kesenjangan bisnis (Gambar~\ref{fig:IV.7}, Tabel~\ref{tab:IV.14}) & \centering\arraybackslash U & –\\ \hline
+\centering\arraybackslash 10 & C & Pemetaan entitas data ke area subjek (Tabel~\ref{tab:IV.15}) & \centering\arraybackslash S & DRA\\ \hline
+\centering\arraybackslash 11 & C & Klasifikasi data (Tabel~\ref{tab:IV.16}) & \centering\arraybackslash S & Klasifikasi tiga tingkat dan aspek keamanan\\ \hline
+\centering\arraybackslash 12 & C & Penyelenggara Satu Data Pertahanan (Tabel~\ref{tab:IV.17}) & \centering\arraybackslash U & –\\ \hline
+\centering\arraybackslash 13 & C & Rasionalisasi aplikasi khusus (Tabel~\ref{tab:IV.19}) & \centering\arraybackslash S & ARA\\ \hline
+\centering\arraybackslash 14 & C & Aplikasi bersama dan model integrasi (Tabel~\ref{tab:IV.20}, Gambar~\ref{fig:IV.11}) & \centering\arraybackslash S & ABB-01, ABB-02, ABB-03, ABB-07, pola P6\\ \hline
+\centering\arraybackslash 15 & C & TPT tingkat strategis (Tabel~\ref{tab:IV.20}) & \centering\arraybackslash K & ABB-04, pola P2\\ \hline
+\centering\arraybackslash 16 & D & Arsitektur teknologi target dengan jaringan terklasifikasi, DRC, dan PACE (Gambar~\ref{fig:IV.13}) & \centering\arraybackslash K & TRA, pola P3–P5, ABB-08, ABB-10, ABB-11\\ \hline
+\centering\arraybackslash 17 & D & Komponen keamanan per domain (Tabel~\ref{tab:IV.23}) & \centering\arraybackslash K & Aspek keamanan, pola P5, ABB-11, ABB-12\\ \hline
+\centering\arraybackslash 18 & C, D & Analisis kesenjangan data, aplikasi, dan teknologi (Tabel~\ref{tab:IV.18}, \ref{tab:IV.21}, \ref{tab:IV.24}) & \centering\arraybackslash U & –\\ \hline
+\centering\arraybackslash 19 & E & Perwujudan ABB menjadi SBB (Tabel~\ref{tab:IV.29}) & \centering\arraybackslash K & Katalog ABB\\* \hline
+\centering\arraybackslash 20 & E, F & Paket pekerjaan, arsitektur transisi, \textit{roadmap}, prioritas, dan rencana migrasi (Tabel~\ref{tab:IV.28}, \ref{tab:IV.31}, \ref{tab:IV.34}, \ref{tab:IV.35}) & \centering\arraybackslash U & –\\ \hline
+\end{longtable}
+\endgroup
+
+Keterangan: K = khas DERA; S = distandarkan DERA; U = umum.
+
+Tabel~\ref{tab:V.11} menunjukkan bahwa dari 20 keluaran, enam keluaran (30\%) merupakan keluaran khas DERA dan delapan keluaran (40\%) distandarkan DERA, sehingga 14 keluaran (70\%) memperoleh muatan dari DERA. Keluaran khas tersebar dari Fase Preliminary hingga Fase E, terutama penilaian kapabilitas berbasis CRM, arsitektur teknologi dengan pola P3–P5, komponen keamanan per domain, dan perwujudan ABB. Enam keluaran umum (30\%) bergantung pada kondisi Kemhan RI, seperti pemangku kepentingan, analisis kesenjangan, dan \textit{roadmap}, sehingga memang tidak disediakan oleh arsitektur referensi.
+
+\subsection{Penilaian Rubrik}
+\label{sec:V.4.3}
+
+Skor kedua pendekatan pada setiap dimensi rubrik disajikan pada Tabel~\ref{tab:V.12}.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.055\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.204\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.093\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.093\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.394\linewidth}|}
+\caption{Skor Rubrik Penyusunan EA Tanpa dan Dengan DERA}\label{tab:V.12}\\
+\hline
+\textbf{No.} & \textbf{Dimensi} & \textbf{Tanpa DERA} & \textbf{Dengan DERA} & \textbf{Dasar Penilaian}\\ \hline
+\endfirsthead
+\multicolumn{5}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{No.} & \textbf{Dimensi} & \textbf{Tanpa DERA} & \textbf{Dengan DERA} & \textbf{Dasar Penilaian}\\ \hline
+\endhead
+\centering\arraybackslash 1 & Muatan kapabilitas C6ISR & \centering\arraybackslash 0 & \centering\arraybackslash 2 & TOGAF dan Referensi Arsitektur SPBE Nasional tidak memuat C6ISR; DERA menyediakan CRM dan pola P1–P4.\\* \hline
+\centering\arraybackslash 2 & Keamanan dan klasifikasi informasi & \centering\arraybackslash 1 & \centering\arraybackslash 2 & Tanpa DERA tersedia domain keamanan SPBE yang bersifat umum; DERA menambahkan klasifikasi tiga tingkat, pola P5, dan gerbang lintas domain.\\ \hline
+\centering\arraybackslash 3 & Interoperabilitas lintas entitas pertahanan & \centering\arraybackslash 1 & \centering\arraybackslash 2 & Tanpa DERA tersedia interoperabilitas SPBE yang bersifat umum; DERA menambahkan kosakata, kamus data, pola P6, dan antarmuka dengan Mabes TNI.\\ \hline
+\centering\arraybackslash 4 & Keselarasan dengan Arsitektur SPBE & \centering\arraybackslash 2 & \centering\arraybackslash 2 & Kedua pendekatan menggunakan Referensi Arsitektur SPBE Nasional; DERA memetakannya pada Tabel~\ref{tab:III.18}.\\ \hline
+\centering\arraybackslash 5 & Keterkaitan dengan kebijakan dan doktrin pertahanan & \centering\arraybackslash 1 & \centering\arraybackslash 2 & Tanpa DERA hanya tersedia pendorong dan tujuan bisnis yang generik; DERA menyediakan prinsip Smart Defence Oriented dan penautan kebijakan.\\ \hline
+\centering\arraybackslash 6 & Titik awal yang dapat digunakan ulang & \centering\arraybackslash 1 & \centering\arraybackslash 2 & Tanpa DERA tersedia \textit{building blocks} generik; DERA menyediakan prinsip, kosakata, posisi teknis, dan 12 ABB pertahanan.\\* \hline
+\multicolumn{2}{|p{0.291\linewidth}|}{\textbf{Jumlah}} & \centering\arraybackslash \textbf{6} & \centering\arraybackslash \textbf{12} & \\ \hline
+\end{longtable}
+\endgroup
+
+Tabel~\ref{tab:V.12} menunjukkan bahwa penyusunan EA dengan DERA memperoleh skor 12, sedangkan tanpa DERA memperoleh skor 6. DERA unggul pada lima dimensi yang berkaitan dengan muatan pertahanan dan setara pada keselarasan dengan Arsitektur SPBE. Hal ini menunjukkan bahwa DERA menambahkan muatan pertahanan tanpa mengurangi keselarasan dengan SPBE, karena DERA memperluas, bukan menggantikan, Referensi Arsitektur SPBE Nasional. Dengan demikian, \textit{utility} terpenuhi, yaitu 70\% keluaran memperoleh muatan dari DERA dan skor DERA tidak lebih rendah pada setiap dimensi.
+
+\section{Pembahasan}
+\label{sec:V.5}
+
+Hasil evaluasi keenam kriteria dirangkum pada Tabel~\ref{tab:V.13} untuk menjawab RQ3.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.143\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.132\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.254\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.141\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.169\linewidth}|}
+\caption{Ringkasan Hasil Evaluasi DERA}\label{tab:V.13}\\
+\hline
+\textbf{Kriteria} & \textbf{Metode} & \textbf{Hasil} & \textbf{Target} & \textbf{Status}\\ \hline
+\endfirsthead
+\multicolumn{5}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kriteria} & \textbf{Metode} & \textbf{Hasil} & \textbf{Target} & \textbf{Status}\\ \hline
+\endhead
+\textit{Completeness} & Analitis & 100\% (10/10, 9/9, dan 5/5) & 100\% & Terpenuhi\\* \hline
+\textit{Consistency} & Analitis & 25\% sebelum perbaikan; 100\% setelah perbaikan & 100\% & Terpenuhi setelah perbaikan\\ \hline
+\textit{Traceability} & Analitis & Bagian A 10/10; Bagian B 14/14 & 100\% & Terpenuhi\\ \hline
+\textit{Reusability} & Penilaian pakar & 4,20 (tinggi) & ≥ 3,41 & Terpenuhi (N = 5)\\ \hline
+\textit{Adaptability} & Penilaian pakar & 4,00 (tinggi) & ≥ 3,41 & Terpenuhi (N = 5)\\* \hline
+\textit{Utility} & Komparatif & 70\% keluaran khas atau distandarkan; skor rubrik 12 dibanding 6 & > 50\%; tidak lebih rendah per dimensi & Terpenuhi\\ \hline
+\end{longtable}
+\endgroup
+
+Tabel~\ref{tab:V.13} menunjukkan bahwa DERA memenuhi keenam kriteria. Dengan demikian, jawaban RQ3 adalah bahwa DERA memenuhi \textit{completeness}, \textit{consistency}, dan \textit{traceability} secara analitis, dinilai pakar memiliki \textit{reusability} dan \textit{adaptability} yang tinggi, serta memberikan nilai tambah dibandingkan penyusunan EA tanpa DERA. \textit{Consistency} baru terpenuhi setelah perbaikan, sehingga evaluasi juga berfungsi sebagai iterasi perancangan sebagaimana siklus DSRM pada Tabel~\ref{tab:I.1}.
+
+Dibandingkan penelitian terkait pada Tabel~\ref{tab:II.12}, DERA memadukan muatan kapabilitas operasional C6ISR dengan keselarasan terhadap Arsitektur SPBE, kemudian diterapkan melalui ADM baku. Evaluasi komparatif menunjukkan bahwa kedua muatan tersebut tidak saling meniadakan, karena DERA unggul pada dimensi pertahanan dan tetap setara pada keselarasan SPBE. Evaluasi juga menghasilkan rekomendasi penyempurnaan DERA berikut.
+
+\begin{enumerate}[label=\arabic*.]
+\item Menambahkan kolom KR dan unsur C6ISR pada elemen BRA, DRA, dan ARA, agar keterlacakan tidak hanya pada tingkat komponen (\ref{sec:V.2.3}).
+\item Melengkapi posisi teknis DERA dengan profil standar protokol komunikasi data bersama Kemhan RI dan TNI sebagai acuan pola P6, selaras dengan rancangan induk jaringan \cite{Permenhan37Tahun2025}, sesuai masukan pakar praktisi.
+\item Memperjelas mekanisme penambahan dan penggantian \textit{building blocks}, yaitu kriteria ABB baru dan contoh perwujudan ABB menjadi SBB pada organisasi selain Kemhan RI, sesuai masukan pakar mitra.
+\item Menyediakan panduan penyesuaian CRM bagi organisasi di luar Kemhan RI, seperti Mabes TNI, matra, dan industri pertahanan, sesuai masukan pakar akademisi.
+\item Menyusun model kematangan penerapan DERA yang menautkan tahapan adopsi pada III.5.3 dengan tingkat kematangan arsitektur organisasi, misalnya tahap kematangan menurut \textcite{Ross2006}, sesuai masukan pakar akademisi.
+\end{enumerate}
+
+Penelitian ini memiliki keterbatasan berikut.
+
+\begin{enumerate}[label=\arabic*.]
+\item Evaluasi bersifat \textit{ex-ante} dan artifisial serta menggunakan satu kasus, sehingga \textit{reusability} dan \textit{adaptability} belum dibuktikan melalui penerapan pada organisasi pertahanan lain.
+\item Penilaian pakar melibatkan lima pakar, dengan satu pakar mitra, sehingga hasilnya belum dapat digeneralisasi.
+\item Lapis operasional C6ISR dimodelkan secara konseptual berdasarkan doktrin, kebijakan, dan sumber terbuka, serta hanya dicakup secara terbatas pada Kemhan RI (Tabel~\ref{tab:IV.3}).
+\item Lampiran dokumen kebijakan pertahanan yang tidak dipublikasikan hanya dirujuk batang tubuhnya, sehingga penautan kebijakan terbatas pada dokumen yang tersedia.
+\end{enumerate}

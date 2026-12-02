@@ -12,7 +12,7 @@ Analisis kebutuhan merumuskan kebutuhan yang harus dipenuhi oleh arsitektur refe
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Alur Analisis Kebutuhan Arsitektur Referensi.png}
+\includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_III.1_Alur_Analisis_Kebutuhan.drawio.png}
 \caption{Alur Analisis Kebutuhan Arsitektur Referensi}
 \label{fig:III.1}
 \end{figure}
@@ -26,7 +26,7 @@ Kebutuhan arsitektur referensi dirumuskan secara deduktif dari tiga sumber berik
 
 \begin{enumerate}[label=\arabic*.]
 \item Karakteristik domain pertahanan (D), berdasarkan kajian transformasi digital pertahanan, NCW, JADC2, dan C6ISR pada Bab II.
-\item Regulasi nasional (R), yaitu kewajiban SPBE dan Arsitektur SPBE Nasional \cite{Perpres95Tahun2018,Perpres132Tahun2022}, percepatan transformasi digital \cite{Perpres82Tahun2023}, Satu Data Pertahanan \cite{Permenhan1Tahun2023}, Pedoman Pertahanan Siber \cite{Permenhan82Tahun2014}, serta peta jalan pelindungan infrastruktur informasi vital sektor pertahanan \cite{Permenhan34Tahun2025}.
+\item Regulasi dan kebijakan nasional (R), yaitu kewajiban SPBE dan Arsitektur SPBE Nasional \cite{Perpres95Tahun2018,Perpres132Tahun2022}, percepatan transformasi digital \cite{Perpres82Tahun2023}, Satu Data Pertahanan \cite{Permenhan1Tahun2023}, Pedoman Pertahanan Siber \cite{Permenhan82Tahun2014}, peta jalan pelindungan infrastruktur informasi vital sektor pertahanan \cite{Permenhan34Tahun2025}, kebijakan umum, kebijakan penyelenggaraan, dan doktrin pertahanan negara \cite{Perpres111Tahun2025,Permenhan12Tahun2021,Permenhan12Tahun2023}, kedudukan TNI dalam koordinasi Kemhan RI \cite{UU3Tahun2025}, serta telekomunikasi khusus dan sistem komunikasi data Kemhan RI dan TNI \cite{Permenhan8Tahun2016,Permenhan37Tahun2025}.
 \item Praktik terbaik arsitektur referensi (P), yaitu komponen arsitektur referensi \cite{DoDCIO2010RA}, karakteristik dan metode perancangannya \cite{Cloutier2010,Angelov2012,Galster2011}, kedudukannya dalam TOGAF \cite{TOGAF2022}, serta contoh arsitektur referensi sektoral \cite{UNECECSPA2014}.
 \end{enumerate}
 
@@ -38,25 +38,21 @@ Ketiga sumber tersebut disintesiskan menjadi sepuluh kebutuhan arsitektur refere
 Karakteristik domain pertahanan yang membedakannya dari domain pemerintahan umum dirangkum pada Tabel~\ref{tab:III.1}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.057\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.194\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.370\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.286\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.055\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.187\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.355\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.275\linewidth}|}
 \caption{Karakteristik Domain Pertahanan}\label{tab:III.1}\\
-\toprule
-\textbf{No.} & \textbf{Karakteristik} & \textbf{Uraian} & \textbf{Implikasi bagi Arsitektur Referensi}\\
-\midrule
+\hline
+\textbf{No.} & \textbf{Karakteristik} & \textbf{Uraian} & \textbf{Implikasi bagi Arsitektur Referensi}\\ \hline
 \endfirsthead
-\multicolumn{4}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{No.} & \textbf{Karakteristik} & \textbf{Uraian} & \textbf{Implikasi bagi Arsitektur Referensi}\\
-\midrule
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{No.} & \textbf{Karakteristik} & \textbf{Uraian} & \textbf{Implikasi bagi Arsitektur Referensi}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-\centering\arraybackslash 1 & Banyak entitas dengan kewenangan berbeda & Kemhan RI menetapkan kebijakan dan standar, Mabes TNI mengendalikan operasi, ketiga matra melaksanakan misi, dan industri pertahanan menyediakan alutsista \cite{UU3Tahun2025,Permenhan8Tahun2016}. & Acuan bersama lintas organisasi dengan pembagian kewenangan yang jelas.\\*
-\centering\arraybackslash 2 & Siklus operasi terpadu & Efektivitas operasi bergantung pada keterpaduan ISR, komando-kendali, dan unsur penindak \cite{USDoD2022}. & Keterpaduan kapabilitas lintas domain arsitektur.\\
-\centering\arraybackslash 3 & Informasi terklasifikasi dan ancaman siber & Data pertahanan diklasifikasikan Terbuka, Terbatas, dan Rahasia \cite{Permenhan1Tahun2023}, sedangkan ancaman siber menyasar perangkat dan data pertahanan \cite{Permenhan82Tahun2014}. & Keamanan sejak perancangan dan pemisahan domain klasifikasi.\\
-\centering\arraybackslash 4 & Ketergantungan pada jaringan dan waktu nyata & NCW dan JADC2 menuntut pertukaran data yang cepat dan andal lintas domain operasi \cite{Koch2015,USDoD2022}. & Interoperabilitas, ketersediaan, dan ketahanan komunikasi.\\
-\centering\arraybackslash 5 & Sistem dan alutsista yang heterogen & Komando dan kendali serta sistem tempur dikembangkan per matra dengan standar yang berbeda (Tabel~\ref{tab:II.1}). & Standar antarmuka dan \textit{building blocks} bersama.\\*
-\centering\arraybackslash 6 & Peran ganda administratif dan operasional & Kemhan RI wajib menyusun Arsitektur SPBE sekaligus mendukung kapabilitas operasional pertahanan \cite{Perpres95Tahun2018,Perpres132Tahun2022}. & Keselarasan dengan Arsitektur SPBE tanpa kehilangan muatan operasional.\\
+\centering\arraybackslash 1 & Banyak entitas dengan kewenangan berbeda & Kemhan RI menetapkan kebijakan dan standar, Mabes TNI mengendalikan operasi, ketiga matra melaksanakan misi, dan industri pertahanan menyediakan alutsista \cite{UU3Tahun2025,Permenhan8Tahun2016}. & Acuan bersama lintas organisasi dengan pembagian kewenangan yang jelas.\\* \hline
+\centering\arraybackslash 2 & Siklus operasi terpadu & Efektivitas operasi bergantung pada keterpaduan ISR, komando-kendali, dan unsur penindak \cite{USDoD2022}. & Keterpaduan kapabilitas lintas domain arsitektur.\\ \hline
+\centering\arraybackslash 3 & Informasi terklasifikasi dan ancaman siber & Data pertahanan diklasifikasikan Terbuka, Terbatas, dan Rahasia \cite{Permenhan1Tahun2023}, sedangkan ancaman siber menyasar perangkat dan data pertahanan \cite{Permenhan82Tahun2014}. \newline Kebijakan umum pertahanan negara juga memasukkan gangguan terhadap C6ISR sebagai ancaman hibrida \cite{Perpres111Tahun2025}. & Keamanan sejak perancangan dan pemisahan domain klasifikasi.\\ \hline
+\centering\arraybackslash 4 & Ketergantungan pada jaringan dan waktu nyata & NCW dan JADC2 menuntut pertukaran data yang cepat dan andal lintas domain operasi \cite{Koch2015,USDoD2022}. & Interoperabilitas, ketersediaan, dan ketahanan komunikasi.\\ \hline
+\centering\arraybackslash 5 & Sistem dan alutsista yang heterogen & Komando dan kendali serta sistem tempur dikembangkan per matra dengan standar yang berbeda (Tabel~\ref{tab:II.1}) dan rancangan induk jaringan ditetapkan terpisah oleh setiap unit organisasi \cite{Permenhan37Tahun2025}. & Standar antarmuka dan \textit{building blocks} bersama.\\* \hline
+\centering\arraybackslash 6 & Peran ganda administratif dan operasional & Kemhan RI wajib menyusun Arsitektur SPBE sekaligus mendukung kapabilitas operasional pertahanan \cite{Perpres95Tahun2018,Perpres132Tahun2022}. & Keselarasan dengan Arsitektur SPBE tanpa kehilangan muatan operasional.\\ \hline
 \end{longtable}
 \endgroup
 
@@ -68,33 +64,29 @@ Tabel~\ref{tab:III.1} menunjukkan bahwa arsitektur referensi pertahanan harus be
 Hasil sintesis berupa sepuluh kebutuhan arsitektur referensi disajikan pada Tabel~\ref{tab:III.2}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.103\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.252\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.415\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.137\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.099\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.242\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.399\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.132\linewidth}|}
 \caption{Kebutuhan Arsitektur Referensi Pertahanan}\label{tab:III.2}\\
-\toprule
-\textbf{Kode} & \textbf{Kebutuhan} & \textbf{Deskripsi} & \textbf{Sumber}\\
-\midrule
+\hline
+\textbf{Kode} & \textbf{Kebutuhan} & \textbf{Deskripsi} & \textbf{Sumber}\\ \hline
 \endfirsthead
-\multicolumn{4}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kode} & \textbf{Kebutuhan} & \textbf{Deskripsi} & \textbf{Sumber}\\
-\midrule
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kode} & \textbf{Kebutuhan} & \textbf{Deskripsi} & \textbf{Sumber}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-KR-01 & Keterpaduan kapabilitas C6ISR & Memodelkan kapabilitas kesembilan unsur C6ISR beserta keterpaduan siklus ISR, komando-kendali, dan unsur penindak. & \centering\arraybackslash D\\*
-KR-02 & Cakupan empat domain arsitektur & Menyediakan acuan domain bisnis, data, aplikasi, dan teknologi yang saling terhubung. & \centering\arraybackslash P, R\\
-KR-03 & Keamanan sejak perancangan & Menanamkan keamanan siber dan klasifikasi informasi sejak tahap perancangan. & \centering\arraybackslash D, R\\
-KR-04 & Interoperabilitas lintas entitas & Mendukung pertukaran data antara Kemhan RI, Mabes TNI, ketiga matra, dan industri pertahanan. & \centering\arraybackslash D, R\\
-KR-05 & Keterkaitan dengan doktrin dan strategi pertahanan & Menautkan komponen arsitektur dengan doktrin dan sasaran strategis pertahanan. & \centering\arraybackslash D\\
-KR-06 & Keselarasan dengan regulasi nasional & Selaras dengan Arsitektur SPBE, Satu Data Pertahanan, dan kebijakan pertahanan siber. & \centering\arraybackslash R\\
-KR-07 & Kelengkapan komponen arsitektur referensi & Memuat tujuan strategis, prinsip, posisi teknis, pola, dan kosakata. & \centering\arraybackslash P\\
-KR-08 & Keterlacakan & Setiap komponen dapat ditelusuri ke kebutuhan dan unsur C6ISR. & \centering\arraybackslash P\\
-KR-09 & Dapat digunakan ulang dan disesuaikan & Bersifat generik bagi organisasi pertahanan dan menyediakan titik variasi untuk penyesuaian. & \centering\arraybackslash P\\*
-KR-10 & Dapat diterapkan dengan metode EA baku & Menyediakan panduan penerapan dalam TOGAF ADM dan kriteria kesesuaian arsitektur. & \centering\arraybackslash P\\
+KR-01 & Keterpaduan kapabilitas C6ISR & Memodelkan kapabilitas kesembilan unsur C6ISR beserta keterpaduan siklus ISR, komando-kendali, dan unsur penindak. & \centering\arraybackslash D\\* \hline
+KR-02 & Cakupan empat domain arsitektur & Menyediakan acuan domain bisnis, data, aplikasi, dan teknologi yang saling terhubung. & \centering\arraybackslash P, R\\ \hline
+KR-03 & Keamanan sejak perancangan & Menanamkan keamanan siber dan klasifikasi informasi sejak tahap perancangan. & \centering\arraybackslash D, R\\ \hline
+KR-04 & Interoperabilitas lintas entitas & Mendukung pertukaran data antara Kemhan RI, Mabes TNI, ketiga matra, dan industri pertahanan. & \centering\arraybackslash D, R\\ \hline
+KR-05 & Keterkaitan dengan doktrin dan strategi pertahanan & Menautkan komponen arsitektur dengan kebijakan, doktrin dan sasaran strategis pertahanan. & \centering\arraybackslash D, R\\ \hline
+KR-06 & Keselarasan dengan regulasi nasional & Selaras dengan Arsitektur SPBE, Satu Data Pertahanan, dan kebijakan pertahanan siber. & \centering\arraybackslash R\\ \hline
+KR-07 & Kelengkapan komponen arsitektur referensi & Memuat tujuan strategis, prinsip, posisi teknis, pola, dan kosakata. & \centering\arraybackslash P\\ \hline
+KR-08 & Keterlacakan & Setiap komponen dapat ditelusuri ke kebutuhan dan unsur C6ISR. & \centering\arraybackslash P\\ \hline
+KR-09 & Dapat digunakan ulang dan disesuaikan & Bersifat generik bagi organisasi pertahanan dan menyediakan titik variasi untuk penyesuaian. & \centering\arraybackslash P\\* \hline
+KR-10 & Dapat diterapkan dengan metode EA baku & Menyediakan panduan penerapan dalam TOGAF ADM dan kriteria kesesuaian arsitektur. & \centering\arraybackslash P\\ \hline
 \end{longtable}
 \endgroup
 
-Keterangan: D = domain pertahanan; R = regulasi nasional; P = praktik terbaik arsitektur referensi. Tabel~\ref{tab:III.2} menunjukkan bahwa kebutuhan terbagi dalam empat kelompok, yaitu muatan pertahanan (KR-01, KR-03, KR-04, dan KR-05), keselarasan nasional (KR-06), kualitas arsitektur referensi (KR-02, KR-07, KR-08, dan KR-09), serta penerapan (KR-10). Kelompok kualitas menjadi dasar kriteria evaluasi pada Bab V, yaitu \textit{completeness} (KR-01, KR-02, dan KR-07), \textit{consistency} (KR-02), \textit{traceability} (KR-08), serta \textit{reusability} dan \textit{adaptability} (KR-09).
+Keterangan: D = domain pertahanan; R = regulasi dan kebijakan nasional; P = praktik terbaik arsitektur referensi. Tabel~\ref{tab:III.2} menunjukkan bahwa kebutuhan terbagi dalam empat kelompok, yaitu muatan pertahanan (KR-01, KR-03, KR-04, dan KR-05), keselarasan nasional (KR-06), kualitas arsitektur referensi (KR-02, KR-07, KR-08, dan KR-09), serta penerapan (KR-10).
 
 \subsection{Evaluasi Pemenuhan Kebutuhan oleh Arsitektur Referensi yang Ada}
 \label{sec:III.1.4}
@@ -102,29 +94,25 @@ Keterangan: D = domain pertahanan; R = regulasi nasional; P = praktik terbaik ar
 Kesepuluh kebutuhan tersebut digunakan untuk mengevaluasi empat acuan yang dibahas pada Bab II, yaitu NATO C3 \textit{Taxonomy} \cite{NATOC3Taxonomy}, arsitektur referensi C2 DSTA \cite{Chang2009}, Referensi Arsitektur SPBE Nasional \cite{Perpres132Tahun2022}, dan model referensi TOGAF \cite{TOGAF2022}. Penilaian menggunakan tiga tingkat pemenuhan, yaitu terpenuhi (T), terpenuhi sebagian (TS), dan tidak terpenuhi (TT). Hasil evaluasi disajikan pada Tabel~\ref{tab:III.3}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.280\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.149\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.149\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.149\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.149\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.268\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.143\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.143\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.143\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.143\linewidth}|}
 \caption{Evaluasi Pemenuhan Kebutuhan oleh Arsitektur Referensi yang Ada}\label{tab:III.3}\\
-\toprule
-\textbf{Kebutuhan} & \textbf{NATO C3 \textit{Taxonomy}} & \textbf{Arsitektur Referensi C2 DSTA} & \textbf{Referensi Arsitektur SPBE Nasional} & \textbf{Model Referensi TOGAF}\\
-\midrule
+\hline
+\textbf{Kebutuhan} & \textbf{NATO C3 \textit{Taxonomy}} & \textbf{Arsitektur Referensi C2 DSTA} & \textbf{Referensi Arsitektur SPBE Nasional} & \textbf{Model Referensi TOGAF}\\ \hline
 \endfirsthead
-\multicolumn{5}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kebutuhan} & \textbf{NATO C3 \textit{Taxonomy}} & \textbf{Arsitektur Referensi C2 DSTA} & \textbf{Referensi Arsitektur SPBE Nasional} & \textbf{Model Referensi TOGAF}\\
-\midrule
+\multicolumn{5}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kebutuhan} & \textbf{NATO C3 \textit{Taxonomy}} & \textbf{Arsitektur Referensi C2 DSTA} & \textbf{Referensi Arsitektur SPBE Nasional} & \textbf{Model Referensi TOGAF}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-KR-01 Keterpaduan kapabilitas C6ISR & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash TT & \centering\arraybackslash TT\\*
-KR-02 Cakupan empat domain & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash T & \centering\arraybackslash TS\\
-KR-03 Keamanan sejak perancangan & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash TS\\
-KR-04 Interoperabilitas lintas entitas & \centering\arraybackslash T & \centering\arraybackslash T & \centering\arraybackslash TS & \centering\arraybackslash TS\\
-KR-05 Doktrin dan strategi pertahanan & \centering\arraybackslash TS & \centering\arraybackslash TT & \centering\arraybackslash TT & \centering\arraybackslash TT\\
-KR-06 Keselarasan dengan regulasi nasional & \centering\arraybackslash TT & \centering\arraybackslash TT & \centering\arraybackslash T & \centering\arraybackslash TS\\
-KR-07 Kelengkapan komponen & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash TS\\
-KR-08 Keterlacakan & \centering\arraybackslash TS & \centering\arraybackslash TT & \centering\arraybackslash TS & \centering\arraybackslash TS\\
-KR-09 Dapat digunakan ulang dan disesuaikan & \centering\arraybackslash T & \centering\arraybackslash T & \centering\arraybackslash T & \centering\arraybackslash T\\*
-KR-10 Dapat diterapkan dengan metode EA baku & \centering\arraybackslash TS & \centering\arraybackslash TT & \centering\arraybackslash TS & \centering\arraybackslash T\\
+KR-01 Keterpaduan kapabilitas C6ISR & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash TT & \centering\arraybackslash TT\\* \hline
+KR-02 Cakupan empat domain & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash T & \centering\arraybackslash TS\\ \hline
+KR-03 Keamanan sejak perancangan & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash TS\\ \hline
+KR-04 Interoperabilitas lintas entitas & \centering\arraybackslash T & \centering\arraybackslash T & \centering\arraybackslash TS & \centering\arraybackslash TS\\ \hline
+KR-05 Doktrin dan strategi pertahanan & \centering\arraybackslash TS & \centering\arraybackslash TT & \centering\arraybackslash TT & \centering\arraybackslash TT\\ \hline
+KR-06 Keselarasan dengan regulasi nasional & \centering\arraybackslash TT & \centering\arraybackslash TT & \centering\arraybackslash T & \centering\arraybackslash TS\\ \hline
+KR-07 Kelengkapan komponen & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash TS & \centering\arraybackslash TS\\ \hline
+KR-08 Keterlacakan & \centering\arraybackslash TS & \centering\arraybackslash TT & \centering\arraybackslash TS & \centering\arraybackslash TS\\ \hline
+KR-09 Dapat digunakan ulang dan disesuaikan & \centering\arraybackslash T & \centering\arraybackslash T & \centering\arraybackslash T & \centering\arraybackslash T\\* \hline
+KR-10 Dapat diterapkan dengan metode EA baku & \centering\arraybackslash TS & \centering\arraybackslash TT & \centering\arraybackslash TS & \centering\arraybackslash T\\ \hline
 \end{longtable}
 \endgroup
 
@@ -136,29 +124,25 @@ Keterangan: T = terpenuhi; TS = terpenuhi sebagian; TT = tidak terpenuhi. Tabel~
 Hasil evaluasi menunjukkan bahwa kebutuhan arsitektur referensi pertahanan Indonesia tidak dapat dipenuhi dengan mengadopsi salah satu acuan yang ada. Oleh karena itu, dibutuhkan arsitektur referensi baru yang memadukan muatan pertahanan, keselarasan nasional, dan kemudahan penerapan. Implikasi setiap kebutuhan terhadap perancangan DERA disajikan pada Tabel~\ref{tab:III.4}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.106\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.390\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.441\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.103\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.376\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.425\linewidth}|}
 \caption{Implikasi Kebutuhan terhadap Perancangan DERA}\label{tab:III.4}\\
-\toprule
-\textbf{Kode} & \textbf{Kesenjangan Utama} & \textbf{Implikasi Perancangan}\\
-\midrule
+\hline
+\textbf{Kode} & \textbf{Kesenjangan Utama} & \textbf{Implikasi Perancangan}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kode} & \textbf{Kesenjangan Utama} & \textbf{Implikasi Perancangan}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kode} & \textbf{Kesenjangan Utama} & \textbf{Implikasi Perancangan}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-KR-01 & Belum ada model kapabilitas yang memadukan sembilan unsur C6ISR. & \textit{Capability Reference Model} berbasis C6ISR dan pola lintas domain C6ISR.\\*
-KR-02 & Acuan pertahanan tidak mencakup empat domain secara terhubung. & Arsitektur referensi empat domain yang dihubungkan oleh metamodel DERA.\\
-KR-03 & Keamanan belum mengikat dan klasifikasi pertahanan belum dimodelkan. & Prinsip \textit{Security by Design}, posisi teknis klasifikasi data, dan pola pemisahan domain klasifikasi.\\
-KR-04 & Interoperabilitas belum diarahkan pada entitas pertahanan Indonesia. & Prinsip \textit{Interoperability} serta standar dan \textit{building blocks} interoperabilitas.\\
-KR-05 & Belum ada penautan dengan doktrin dan strategi pertahanan Indonesia. & Tujuan strategis DERA serta penautan prinsip dengan doktrin dan strategi pertahanan.\\
-KR-06 & Acuan pertahanan belum selaras dengan regulasi nasional. & Pemetaan DERA ke domain Arsitektur SPBE dan posisi teknis berbasis regulasi.\\
-KR-07 & Komponen arsitektur referensi belum lengkap. & Struktur DERA mengikuti lima komponen arsitektur referensi.\\
-KR-08 & Keterlacakan belum dinyatakan secara eksplisit. & Metamodel DERA dan matriks keterlacakan.\\
-KR-09 & Telah terpenuhi pada acuan lain dan harus dipertahankan. & Titik variasi serta mekanisme adopsi dan penyesuaian.\\*
-KR-10 & Acuan pertahanan belum memiliki panduan penerapan dalam ADM. & Panduan pemanfaatan DERA pada fase ADM dan kriteria kesesuaian arsitektur.\\
+KR-01 & Belum ada model kapabilitas yang memadukan sembilan unsur C6ISR. & \textit{Capability Reference Model} berbasis C6ISR dan pola lintas domain C6ISR.\\* \hline
+KR-02 & Acuan pertahanan tidak mencakup empat domain secara terhubung. & Arsitektur referensi empat domain yang dihubungkan oleh metamodel DERA.\\ \hline
+KR-03 & Keamanan belum mengikat dan klasifikasi pertahanan belum dimodelkan. & Prinsip \textit{Security by Design}, posisi teknis klasifikasi data, dan pola pemisahan domain klasifikasi.\\ \hline
+KR-04 & Interoperabilitas belum diarahkan pada entitas pertahanan Indonesia. & Prinsip \textit{Interoperability} serta standar dan \textit{building blocks} interoperabilitas.\\ \hline
+KR-05 & Belum ada penautan dengan doktrin dan strategi pertahanan Indonesia. & Tujuan strategis DERA serta penautan prinsip dan komponen dengan kebijakan, doktrin dan strategi pertahanan.\\ \hline
+KR-06 & Acuan pertahanan belum selaras dengan regulasi nasional. & Pemetaan DERA ke domain Arsitektur SPBE dan posisi teknis berbasis regulasi.\\ \hline
+KR-07 & Komponen arsitektur referensi belum lengkap. & Struktur DERA mengikuti lima komponen arsitektur referensi.\\ \hline
+KR-08 & Keterlacakan belum dinyatakan secara eksplisit. & Metamodel DERA dan matriks keterlacakan.\\ \hline
+KR-09 & Telah terpenuhi pada acuan lain dan harus dipertahankan. & Titik variasi serta mekanisme adopsi dan penyesuaian.\\* \hline
+KR-10 & Acuan pertahanan belum memiliki panduan penerapan dalam ADM. & Panduan pemanfaatan DERA pada fase ADM dan kriteria kesesuaian arsitektur.\\ \hline
 \end{longtable}
 \endgroup
 
@@ -175,60 +159,60 @@ Subbab ini menguraikan strategi perancangan DERA, sintesis sumber rancangan, pem
 DERA dirancang dengan mengadaptasi enam langkah perancangan arsitektur referensi menurut \textcite{Galster2011}. Penerapan setiap langkah dalam penelitian ini disajikan pada Tabel~\ref{tab:III.5}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.272\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.524\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.142\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.262\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.505\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.137\linewidth}|}
 \caption{Langkah Perancangan DERA}\label{tab:III.5}\\
-\toprule
-\textbf{Langkah} & \textbf{Penerapan dalam Penelitian Ini} & \textbf{Lokasi}\\
-\midrule
+\hline
+\textbf{Langkah} & \textbf{Penerapan dalam Penelitian Ini} & \textbf{Lokasi}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Langkah} & \textbf{Penerapan dalam Penelitian Ini} & \textbf{Lokasi}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Langkah} & \textbf{Penerapan dalam Penelitian Ini} & \textbf{Lokasi}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-1. Menentukan jenis arsitektur referensi & DERA ditetapkan sebagai arsitektur referensi sektoral tingkat \textit{enterprise} (\textit{Industry Architecture}) untuk menstandarkan dan memfasilitasi interoperabilitas antarorganisasi pertahanan. & III.2.1\\*
-2. Memilih strategi perancangan & DERA dirancang dari awal dengan menyintesis konsep dan praktik yang ada, bukan dari arsitektur yang telah berjalan. & III.2.2\\
-3. Menghimpun data empiris & Literatur, regulasi, dokumen Kemhan RI, serta hasil wawancara dengan unit kerja Kemhan RI. & III.1\\
-4. Menyusun arsitektur referensi & Fondasi dan model referensi DERA. & III.3–III.4\\
-5. Menambahkan variabilitas & Mekanisme adopsi dan penyesuaian. & III.5\\*
-6. Mengevaluasi arsitektur referensi & Demonstrasi pada Kemhan RI serta evaluasi lima kriteria. & Bab IV–V\\
+1. Menentukan jenis arsitektur referensi & DERA ditetapkan sebagai arsitektur referensi sektoral tingkat \textit{enterprise} (\textit{Industry Architecture}) untuk menstandarkan dan memfasilitasi interoperabilitas antarorganisasi pertahanan. & III.2.1\\* \hline
+2. Memilih strategi perancangan & DERA dirancang dari awal dengan menyintesis konsep dan praktik yang ada, bukan dari arsitektur yang telah berjalan. & III.2.2\\ \hline
+3. Menghimpun data empiris & Literatur, regulasi, kebijakan pertahanan, dan dokumen resmi Kemhan RI sebagai data sekunder. & III.1\\ \hline
+4. Menyusun arsitektur referensi & Fondasi dan model referensi DERA. & III.3–III.4\\ \hline
+5. Menambahkan variabilitas & Mekanisme adopsi dan penyesuaian. & III.5\\* \hline
+6. Mengevaluasi arsitektur referensi & Demonstrasi pada Kemhan RI serta evaluasi enam kriteria. & Bab IV–V\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:III.5} menunjukkan bahwa DERA dirancang dari awal. Untuk arsitektur referensi yang dirancang dari awal, Galster dan Avgeriou menyarankan evaluasi melalui penerapan bertahap dan daftar periksa \cite{Galster2011}. Saran tersebut sejalan dengan demonstrasi pada Kemhan RI dan evaluasi analitis pada Bab V.
+Tabel~\ref{tab:III.5} menunjukkan bahwa DERA dirancang dari awal, setiap komponen DERA disintesis dari model acuan yang telah ada. Untuk arsitektur referensi yang dirancang dari awal, Galster dan Avgeriou menyarankan evaluasi melalui penerapan bertahap dan daftar periksa \cite{Galster2011}.
 
-\subsection{Sintesis C6ISR, Framework Pertahanan, TOGAF, dan Regulasi Nasional}
+\subsection{Sintesis dan Acuan Komponen DERA}
 \label{sec:III.2.2}
 
-DERA disusun dengan menyintesis beberapa sumber yang masing-masing memberikan kontribusi berbeda, sebagaimana disajikan pada Tabel~\ref{tab:III.6}.
+DERA disusun dengan menyintesis beberapa sumber. Setiap komponen mengambil struktur dari model acuan yang telah ada, kemudian diisi dengan muatan C6ISR, kebijakan pertahanan, dan regulasi nasional. Acuan setiap komponen disajikan pada Tabel~\ref{tab:III.6}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.318\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.651\linewidth}@{}}
-\caption{Sumber dan Kontribusi bagi DERA}\label{tab:III.6}\\
-\toprule
-\textbf{Sumber} & \textbf{Kontribusi bagi DERA}\\
-\midrule
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.143\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.228\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.196\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.175\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.099\linewidth}|}
+\caption{Acuan Komponen DERA}\label{tab:III.6}\\
+\hline
+\textbf{Komponen} & \textbf{Acuan Struktur} & \textbf{Sumber Muatan} & \textbf{Kekhasan DERA} & \textbf{Sifat}\\ \hline
 \endfirsthead
-\multicolumn{2}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Sumber} & \textbf{Kontribusi bagi DERA}\\
-\midrule
+\multicolumn{5}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Komponen} & \textbf{Acuan Struktur} & \textbf{Sumber Muatan} & \textbf{Kekhasan DERA} & \textbf{Sifat}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-C6ISR \cite{Petrovski2023,Todorovic2025} & Unsur kapabilitas dan siklus ISR, komando-kendali, dan unsur penindak sebagai muatan \textit{Capability Reference Model}.\\*
-DoDAF, NAF, MODAF, dan UAF \cite{DoDAF2010v202,NAFv41,MODAF2012,OMGUAF2022} & \textit{Viewpoint} kapabilitas dan operasional serta konsep meta-model pertahanan.\\
-NATO C3 \textit{Taxonomy} \cite{NATOC3Taxonomy} & Pola taksonomi kapabilitas dan layanan sebagai acuan struktur model kapabilitas.\\
-TOGAF \cite{TOGAF2022} & Empat domain arsitektur, \textit{building blocks}, \textit{enterprise metamodel}, \textit{Enterprise Continuum}, dan ADM.\\
-\textit{DoD Reference Architecture Description} \cite{DoDCIO2010RA} & Lima komponen arsitektur referensi.\\
-CSPA \cite{UNECECSPA2014} & Struktur arsitektur referensi sektoral, yaitu prinsip berkategori, perspektif arsitektur, dan komponen yang dapat digunakan ulang.\\*
-Regulasi nasional \cite{Perpres95Tahun2018,Permenhan1Tahun2023,Permenhan82Tahun2014,Perpres132Tahun2022} & Posisi teknis dan keselarasan dengan SPBE, Satu Data Pertahanan, klasifikasi informasi, dan keamanan siber.\\
+Tujuan strategis dan ruang lingkup & Komponen arsitektur referensi DoD \cite{DoDCIO2010RA} & Kebijakan Umum Pertahanan Negara \cite{Perpres111Tahun2025} & Pembagian peran Kemhan RI, Mabes TNI, matra, dan industri pertahanan & Diadaptasi\\* \hline
+Prinsip arsitektur & Prinsip berkategori CSPA \cite{UNECECSPA2014}; prinsip arsitektur TOGAF \cite{TOGAF2022} & Kebijakan pertahanan dan regulasi nasional & Sembilan prinsip pertahanan, antara lain Integrated Command \& Control dan Smart Defence Oriented & Diadaptasi\\ \hline
+Kosakata dan metamodel & Kosakata arsitektur referensi \cite{DoDCIO2010RA}; \textit{content metamodel} TOGAF \cite{TOGAF2022}; metamodel DoDAF, NAF, MODAF, dan UAF \cite{DoDAF2010v202,NAFv41,MODAF2012,OMGUAF2022}; ArchiMate \cite{ArchiMate2019} & C6ISR \cite{Petrovski2023,Todorovic2025}; K4IPP \cite{Permenhan8Tahun2016} & Entitas unsur C6ISR dan padanan istilah nasional & Diadaptasi\\ \hline
+CRM\label{sk:CRM} & Peta kapabilitas TOGAF \cite{TOGAF2022}; JCA\label{sk:JCA} \cite{CJCSM512301A}; NATO C3 Taxonomy \cite{NATOC3Taxonomy} & Siklus C6ISR \cite{USDoD2022,Todorovic2025}; fungsi kementerian pertahanan \cite{UU3Tahun2002} & Lapis operasional yang tersusun mengikuti siklus C6ISR; kapabilitas tata kelola arsitektur dan manajemen perubahan & Dirancang\\ \hline
+BRA\label{sk:BRA} & Arsitektur bisnis TOGAF \cite{TOGAF2022}; Referensi Arsitektur Proses Bisnis dan Layanan SPBE \cite{Perpres132Tahun2022} & UU\label{sk:UU} Pertahanan Negara \cite{UU3Tahun2002}; UU TNI \cite{UU3Tahun2025}; OTK\label{sk:OTK} Kemhan RI \cite{Permenhan30Tahun2025} & Pemisahan peran penetap kebijakan dan pengendali operasi & Diadaptasi\\ \hline
+DRA\label{sk:DRA} & Referensi Arsitektur Data dan Informasi SPBE \cite{Perpres132Tahun2022}; Satu Data Indonesia \cite{Perpres39Tahun2019} & Satu Data Pertahanan \cite{Permenhan1Tahun2023} & Area subjek data pertahanan dengan klasifikasi tiga tingkat & Diadaptasi\\ \hline
+ARA\label{sk:ARA} & Referensi Arsitektur Aplikasi SPBE \cite{Perpres95Tahun2018,Perpres132Tahun2022}; aplikasi pengguna pada NATO C3 Taxonomy \cite{NATOC3Taxonomy} & Fungsi unsur C6ISR & Kategori aplikasi operasional C6ISR per domain klasifikasi & Diadaptasi\\ \hline
+TRA\label{sk:TRA} & Referensi Arsitektur Infrastruktur dan Keamanan SPBE \cite{Perpres132Tahun2022}; layanan teknis dan komunikasi pada NATO C3 Taxonomy \cite{NATOC3Taxonomy} & Telekomunikasi khusus \cite{Permenhan8Tahun2016}; sistem komunikasi data Kemhan RI dan TNI \cite{Permenhan37Tahun2025} & Pemisahan jaringan administrasi dan jaringan operasional terklasifikasi & Diadaptasi\\ \hline
+Pola lintas domain & Pola pada komponen arsitektur referensi \cite{DoDCIO2010RA} & JADC2 \cite{USDoD2022}; NCW \cite{Koch2015}; PACE\label{sk:PACE} \cite{CISAPACE2023}; \textit{cross-domain solution} \cite{ASD2021}; \textit{federated SOA} \cite{Chang2009} & Enam pola yang memadukan keempat domain untuk fungsi C6ISR & Dirancang\\ \hline
+Aspek lintas domain & Domain keamanan SPBE \cite{Perpres132Tahun2022}; ISO/IEC 27001 \cite{ISO27001} & Pedoman pertahanan siber \cite{Permenhan82Tahun2014}; pelindungan IIV \cite{Permenhan34Tahun2025}; Satu Data \cite{Permenhan1Tahun2023,Perpres39Tahun2019} & Kendali keamanan per domain klasifikasi & Diadaptasi\\ \hline
+Standar dan ABB & \textit{Building blocks} TOGAF \cite{TOGAF2022}; NISP\label{sk:NISP} \cite{NATONISP} & Regulasi nasional dan standar SPBE \cite{Perpres132Tahun2022} & Dua belas ABB pertahanan & Diadaptasi\\ \hline
+Penautan kebijakan & – & Kebijakan Umum Pertahanan Negara dan ringkasan Doktrin Sishankamrata \cite{Perpres111Tahun2025} & Penautan pokok kebijakan ke prinsip, pola, dan ABB & Dirancang\\* \hline
+Panduan penerapan & \textit{Enterprise Continuum} dan \textit{Architecture Repository} TOGAF \cite{TOGAF2022}; variabilitas arsitektur referensi \cite{Galster2011} & – & Mekanisme adopsi bertahap dan kriteria kesesuaian & Diadaptasi\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:III.6} menunjukkan bahwa C6ISR berperan sebagai sumber muatan, TOGAF sebagai struktur dan metode, \textit{framework} pertahanan dan NATO C3 \textit{Taxonomy} sebagai rujukan pola, serta regulasi nasional sebagai batasan rancangan.
+Keterangan: Diadaptasi = struktur acuan digunakan dan isinya disesuaikan dengan muatan pertahanan; Dirancang = disusun baru dengan memadukan beberapa acuan.
+
+Tabel~\ref{tab:III.6} menunjukkan bahwa sebagian besar komponen DERA diadaptasi dari model acuan yang telah ada, terutama TOGAF, Referensi Arsitektur SPBE Nasional, NATO C3 Taxonomy, dan komponen arsitektur referensi DoD. Tiga komponen dirancang, yaitu CRM, pola lintas domain, dan penautan kebijakan, karena keterpaduan C6ISR dan kebijakan pertahanan Indonesia belum tersedia pada acuan tersebut. Secara keseluruhan, C6ISR berperan sebagai sumber muatan, TOGAF sebagai struktur dan metode, kebijakan pertahanan negara sebagai arah, serta regulasi nasional sebagai batasan rancangan.
 
 \subsection{Pemetaan Unsur C6ISR terhadap Domain Arsitektur}
 \label{sec:III.2.3}
@@ -236,25 +220,21 @@ Tabel~\ref{tab:III.6} menunjukkan bahwa C6ISR berperan sebagai sumber muatan, TO
 Pemetaan dilakukan untuk menentukan cara setiap unsur C6ISR diterjemahkan ke dalam empat domain arsitektur. Unsur C6ISR dikelompokkan menjadi enam kelompok, yaitu \textit{command \& control}, ISR, \textit{combat systems}, \textit{communications}, \textit{computers}, dan \textit{cyber-defense}. Hasil pemetaan disajikan pada Tabel~\ref{tab:III.7}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.155\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.180\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.180\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.180\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.180\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.148\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.173\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.173\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.173\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.173\linewidth}|}
 \caption{Pemetaan Unsur C6ISR terhadap Domain Arsitektur}\label{tab:III.7}\\
-\toprule
-\textbf{Unsur C6ISR} & \textbf{Bisnis} & \textbf{Data} & \textbf{Aplikasi} & \textbf{Teknologi}\\
-\midrule
+\hline
+\textbf{Unsur C6ISR} & \textbf{Bisnis} & \textbf{Data} & \textbf{Aplikasi} & \textbf{Teknologi}\\ \hline
 \endfirsthead
-\multicolumn{5}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Unsur C6ISR} & \textbf{Bisnis} & \textbf{Data} & \textbf{Aplikasi} & \textbf{Teknologi}\\
-\midrule
+\multicolumn{5}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Unsur C6ISR} & \textbf{Bisnis} & \textbf{Data} & \textbf{Aplikasi} & \textbf{Teknologi}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-\textit{Command \& Control} & Kewenangan komando berjenjang serta proses perencanaan dan pengendalian operasi & Data situasi operasional dan rencana operasi & Aplikasi komando-kendali dan tampilan pemantauan terpusat & Infrastruktur pusat komando\\*
-ISR & Proses pengumpulan dan analisis intelijen & Data sensor dan intelijen terklasifikasi & Aplikasi fusi data dan kesadaran situasi & Antarmuka sensor dan platform ISR\\
-\textit{Combat Systems} & Kebijakan dan persyaratan pengadaan alutsista yang interoperabel & Data status kekuatan dan hasil penindakan & Antarmuka komando-kendali dengan sistem tempur & Standar antarmuka alutsista\\
-\textit{Communications} & Kebijakan komunikasi strategis & Format pertukaran data dan pesan & Layanan pertukaran pesan & Jaringan, satelit, dan jalur komunikasi cadangan\\
-\textit{Computers} & Tata kelola layanan TIK dan data & Tata kelola dan fusi data & Analitik dan dukungan keputusan & Pusat data, pemulihan bencana, dan komputasi \textit{edge}\\*
-\textit{Cyber-Defense} & Kebijakan dan organisasi pertahanan siber & Klasifikasi dan pelindungan data & Keamanan aplikasi dan manajemen identitas & Pemisahan jaringan terklasifikasi dan pusat operasi keamanan\\
+\textit{Command \& Control} & Kewenangan komando berjenjang serta proses perencanaan dan pengendalian operasi & Data situasi operasional dan rencana operasi & Aplikasi komando-kendali dan tampilan pemantauan terpusat & Infrastruktur pusat komando\\* \hline
+ISR & Proses pengumpulan dan analisis intelijen & Data sensor dan intelijen terklasifikasi & Aplikasi fusi data dan kesadaran situasi & Antarmuka sensor dan platform ISR\\ \hline
+\textit{Combat Systems} & Kebijakan dan persyaratan pengadaan alutsista yang interoperabel & Data status kekuatan dan hasil penindakan & Antarmuka komando-kendali dengan sistem tempur & Standar antarmuka alutsista\\ \hline
+\textit{Communications} & Kebijakan komunikasi strategis & Format pertukaran data dan pesan & Layanan pertukaran pesan & Jaringan, satelit, dan jalur komunikasi cadangan\\ \hline
+\textit{Computers} & Tata kelola layanan TIK dan data & Tata kelola dan fusi data & Analitik dan dukungan keputusan & Pusat data, pemulihan bencana, dan komputasi \textit{edge}\\* \hline
+\textit{Cyber-Defense} & Kebijakan dan organisasi pertahanan siber & Klasifikasi dan pelindungan data & Keamanan aplikasi dan manajemen identitas & Pemisahan jaringan terklasifikasi dan pusat operasi keamanan\\ \hline
 \end{longtable}
 \endgroup
 
@@ -267,7 +247,7 @@ Berdasarkan implikasi perancangan pada Tabel~\ref{tab:III.4}, DERA disusun dalam
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Struktur DERA.png}
+\includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_III.2_Struktur_DERA.drawio.png}
 \caption{Struktur DERA}
 \label{fig:III.2}
 \end{figure}
@@ -277,37 +257,45 @@ Gambar~\ref{fig:III.2} menunjukkan bahwa lapisan fondasi memuat tujuan strategis
 Komponen DERA dihubungkan oleh metamodel DERA, yaitu model yang mendefinisikan jenis entitas dan hubungan antarentitas, sebagaimana dianjurkan TOGAF melalui \textit{enterprise metamodel} \cite{TOGAF2022}. Entitas dan hubungan utama metamodel DERA disajikan pada Tabel~\ref{tab:III.8}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.313\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.284\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.341\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.302\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.273\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.329\linewidth}|}
 \caption{Entitas dan Hubungan Utama Metamodel DERA}\label{tab:III.8}\\
-\toprule
-\textbf{Entitas Asal} & \textbf{Hubungan} & \textbf{Entitas Tujuan}\\
-\midrule
+\hline
+\textbf{Entitas Asal} & \textbf{Hubungan} & \textbf{Entitas Tujuan}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Entitas Asal} & \textbf{Hubungan} & \textbf{Entitas Tujuan}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Entitas Asal} & \textbf{Hubungan} & \textbf{Entitas Tujuan}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Unsur C6ISR & diwujudkan oleh & Kapabilitas\\*
-Kapabilitas & direalisasikan oleh & Proses dan layanan bisnis\\
-Proses bisnis & dijalankan oleh & Peran dan unit organisasi\\
-Proses bisnis & menggunakan dan menghasilkan & Entitas data\\
-Proses dan layanan bisnis & didukung oleh & Layanan aplikasi\\
-Komponen aplikasi & mengelola & Entitas data\\
-Komponen aplikasi & berjalan pada & Layanan teknologi\\
-Prinsip & mengarahkan & Seluruh komponen DERA\\
-Standar (posisi teknis) & membatasi & \textit{Building block}\\
-Pola & memadukan & Elemen lintas domain\\
-Kebutuhan arsitektur referensi & dipenuhi oleh & Komponen DERA\\
-Aliran nilai & didukung oleh & Kapabilitas\\
-Area subjek data & mengelompokkan & Entitas data\\*
-Layanan teknologi & mewujudkan & Unsur C6ISR (\textit{communications}, \textit{computers}, \textit{cyber-defense})\\
+Unsur C6ISR & diwujudkan oleh & Kapabilitas\\* \hline
+Kapabilitas & direalisasikan oleh & Proses dan layanan bisnis\\ \hline
+Proses bisnis & dijalankan oleh & Peran dan unit organisasi\\ \hline
+Proses bisnis & menggunakan dan menghasilkan & Entitas data\\ \hline
+Proses dan layanan bisnis & didukung oleh & Layanan aplikasi\\ \hline
+Komponen aplikasi & mengelola & Entitas data\\ \hline
+Komponen aplikasi & menyediakan & Layanan aplikasi\\ \hline
+Komponen aplikasi & berjalan pada & Layanan teknologi\\ \hline
+Prinsip & mengarahkan & Seluruh komponen DERA\\ \hline
+Standar (posisi teknis) & membatasi & \textit{Building block}\\ \hline
+Pola & memadukan & Elemen lintas domain\\ \hline
+Kebutuhan arsitektur referensi & dipenuhi oleh & Komponen DERA\\ \hline
+Aliran nilai & didukung oleh & Kapabilitas\\ \hline
+Area subjek data & mengelompokkan & Entitas data\\* \hline
+Layanan teknologi & mewujudkan & Unsur C6ISR (\textit{communications}, \textit{computers}, \textit{cyber-defense})\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:III.8} menunjukkan bahwa metamodel DERA menghubungkan unsur C6ISR hingga layanan teknologi dalam satu rantai, serta menautkan setiap komponen dengan kebutuhan arsitektur referensi. Metamodel tersebut menjadi dasar aturan konsistensi dan matriks keterlacakan pada evaluasi Bab V.
+Tabel~\ref{tab:III.8} menunjukkan bahwa metamodel DERA menghubungkan unsur C6ISR hingga layanan teknologi dalam satu rantai, serta menautkan setiap komponen dengan kebutuhan arsitektur referensi.
+
+Hubungan antarentitas pada Tabel~\ref{tab:III.8} divisualisasikan pada Gambar~\ref{fig:III.3}.
+
+Gambar~\ref{fig:III.3} menunjukkan bahwa rantai utama metamodel DERA berawal dari unsur C6ISR yang diwujudkan oleh kapabilitas, kemudian direalisasikan oleh proses dan layanan bisnis, didukung oleh layanan aplikasi, dan berjalan pada layanan teknologi. Prinsip, standar, pola, dan kebutuhan arsitektur referensi untuk mengarahkan, membatasi, dan mengikat elemen-elemennya.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.81\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_Metamodel_DERA.drawio.png}
+\caption{Metamodel DERA}
+\label{fig:III.3}
+\end{figure}
 
 \section{Fondasi DERA}
 \label{sec:III.3}
@@ -322,7 +310,7 @@ Tujuan strategis DERA adalah menjadi acuan bersama dalam pengembangan EA di ling
 \begin{enumerate}[label=\arabic*.]
 \item Menyatukan arah pengembangan EA lintas organisasi pertahanan agar \textit{silo} tidak berpindah ke tingkat arsitektur.
 \item Menjamin interoperabilitas dan keamanan sejak tahap perancangan.
-\item Menautkan investasi digital dengan kapabilitas C6ISR serta doktrin dan strategi pertahanan.
+\item Menautkan investasi digital dengan kapabilitas C6ISR serta kebijakan, doktrin, dan strategi pertahanan.
 \item Menyelaraskan arsitektur pertahanan dengan Arsitektur SPBE dan regulasi nasional.
 \end{enumerate}
 
@@ -331,31 +319,27 @@ Ruang lingkup DERA ditetapkan sebagai berikut. Dari sisi pengguna, Kemhan RI ber
 \subsection{Prinsip Arsitektur Pertahanan}
 \label{sec:III.3.2}
 
-Prinsip arsitektur mengarahkan keputusan perancangan pada seluruh arsitektur turunan agar konsisten. Prinsip dikembangkan dari sembilan prinsip pertahanan dan dilengkapi rasional, implikasi, serta keterlacakan terhadap kebutuhan arsitektur referensi, sebagaimana disajikan pada Tabel~\ref{tab:III.9}.
+Prinsip arsitektur mengarahkan keputusan perancangan pada seluruh arsitektur turunan agar konsisten. Setiap prinsip DERA dirumuskan dalam format pernyataan, rasional, dan implikasi menurut TOGAF \cite{TOGAF2022}, dengan mengacu pada CSPA yang menetapkan prinsip bersama bagi satu sektor \cite{UNECECSPA2014}. Isi prinsip diturunkan dari kebutuhan arsitektur referensi (Tabel~\ref{tab:III.2}), sedangkan rasionalnya bersumber dari kebijakan pertahanan dan regulasi nasional. Jumlah prinsip dibatasi pada sembilan prinsip tingkat tinggi agar tetap mengarahkan tanpa mengurangi fleksibilitas arsitektur turunan. Prinsip DERA beserta keterlacakannya terhadap kebutuhan arsitektur referensi disajikan pada Tabel~\ref{tab:III.9}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.182\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.204\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.188\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.208\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.094\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.175\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.196\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.180\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.199\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.090\linewidth}|}
 \caption{Prinsip Arsitektur Pertahanan}\label{tab:III.9}\\
-\toprule
-\textbf{Prinsip} & \textbf{Pernyataan} & \textbf{Rasional} & \textbf{Implikasi} & \textbf{KR}\\
-\midrule
+\hline
+\textbf{Prinsip} & \textbf{Pernyataan} & \textbf{Rasional} & \textbf{Implikasi} & \textbf{KR}\\ \hline
 \endfirsthead
-\multicolumn{5}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Prinsip} & \textbf{Pernyataan} & \textbf{Rasional} & \textbf{Implikasi} & \textbf{KR}\\
-\midrule
+\multicolumn{5}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Prinsip} & \textbf{Pernyataan} & \textbf{Rasional} & \textbf{Implikasi} & \textbf{KR}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-1. \textit{Interoperability} & Sistem organisasi pertahanan dapat bertukar data dan layanan melalui standar bersama. & Perencanaan dan operasi pertahanan melibatkan banyak entitas. & Pengembangan sistem wajib mengikuti standar antarmuka dan pertukaran data DERA. & KR-04\\*
-2. \textit{Security by Design} & Keamanan siber dan klasifikasi informasi ditetapkan sejak perancangan. & Data dan sistem pertahanan menjadi sasaran ancaman siber. & Setiap komponen memiliki klasifikasi dan kendali keamanan sejak tahap desain. & KR-03\\
-3. \textit{Data as Strategic Asset} & Data pertahanan dikelola sebagai aset strategis. & Keunggulan informasi menentukan keunggulan operasi. & Setiap entitas data memiliki pemilik, kamus data, metadata, dan klasifikasi. & KR-02, KR-06\\
-4. \textit{Integrated Command \& Control} & Arsitektur mendukung komando dan kendali yang terpadu lintas tingkat dan lintas matra. & Efektivitas operasi bergantung pada keterpaduan siklus C6ISR. & Kapabilitas dan aplikasi komando-kendali berbagi gambaran situasi yang sama. & KR-01\\
-5. \textit{Availability \& Reliability} & Layanan pertahanan kritis tetap tersedia ketika terjadi gangguan. & Operasi tidak boleh bergantung pada satu titik kegagalan. & Diperlukan redundansi pusat data, jalur komunikasi berlapis, dan kemampuan beroperasi terputus. & KR-01, KR-03\\
-6. \textit{Scalability \& Flexibility} & Arsitektur dapat berkembang mengikuti perubahan ancaman, teknologi, dan organisasi. & Lingkungan strategis dan teknologi berubah cepat. & Komponen dirancang modular dengan titik variasi yang jelas. & KR-09\\
-7. \textit{Governance \& Compliance} & Arsitektur tunduk pada tata kelola arsitektur dan regulasi nasional. & Organisasi pertahanan wajib memenuhi SPBE, Satu Data, dan ketentuan keamanan siber. & Arsitektur turunan diperiksa kesesuaiannya terhadap DERA dan regulasi. & KR-06, KR-10\\
-8. \textit{Smart Defence Oriented} & Transformasi digital diarahkan untuk mendukung doktrin, strategi, dan pertahanan cerdas. & Investasi digital harus mendukung tujuan pertahanan, bukan kebutuhan unit semata. & Setiap inisiatif ditelusuri ke sasaran strategis pertahanan. & KR-05\\*
-9. \textit{User-Centric Service} & Layanan digital dirancang berdasarkan kebutuhan pengguna. & Efektivitas personel menentukan keberhasilan transformasi. & Layanan bersama dan akses tunggal diutamakan dibandingkan aplikasi per unit. & KR-02\\
+1. \textit{Interoperability} & Sistem organisasi pertahanan dapat bertukar data dan layanan melalui standar bersama. & Perencanaan dan operasi pertahanan melibatkan banyak entitas \cite{Permenhan37Tahun2025,Perpres111Tahun2025}. & Pengembangan sistem wajib mengikuti standar antarmuka dan pertukaran data DERA. & KR-04\\* \hline
+2. \textit{Security by Design} & Keamanan siber dan klasifikasi informasi ditetapkan sejak perancangan. & Data dan sistem pertahanan menjadi sasaran ancaman siber \cite{Permenhan82Tahun2014,Permenhan34Tahun2025,Perpres111Tahun2025}. & Setiap komponen memiliki klasifikasi dan kendali keamanan sejak tahap desain. & KR-03\\ \hline
+3. \textit{Data as Strategic Asset} & Data pertahanan dikelola sebagai aset strategis. & Keunggulan informasi menentukan keunggulan operasi \cite{Koch2015}, dan data dikelola melalui kebijakan Satu Data \cite{Permenhan1Tahun2023,Perpres39Tahun2019}. & Setiap entitas data memiliki pemilik, kamus data, metadata, dan klasifikasi. & KR-02, KR-06\\ \hline
+4. \textit{Integrated Command \& Control} & Arsitektur mendukung komando dan kendali yang terpadu lintas tingkat dan lintas matra. & Efektivitas operasi bergantung pada keterpaduan siklus C6ISR \cite{USDoD2022}. C6ISR \cite{Perpres111Tahun2025,Permenhan12Tahun2021}. & Kapabilitas dan aplikasi komando-kendali berbagi gambaran situasi yang sama. & KR-01\\ \hline
+5. \textit{Availability \& Reliability} & Layanan pertahanan kritis tetap tersedia ketika terjadi gangguan. & Operasi tidak boleh bergantung pada satu titik kegagalan \cite{Permenhan37Tahun2025,Permenhan34Tahun2025}. & Diperlukan redundansi pusat data, jalur komunikasi berlapis, dan kemampuan beroperasi terputus. & KR-01, KR-03\\ \hline
+6. \textit{Scalability \& Flexibility} & Arsitektur dapat berkembang mengikuti perubahan ancaman, teknologi, dan organisasi. & Lingkungan strategis dan teknologi berubah cepat \cite{Galster2011,Perpres111Tahun2025}. & Komponen dirancang modular dengan titik variasi yang jelas. & KR-09\\ \hline
+7. \textit{Governance \& Compliance} & Arsitektur tunduk pada tata kelola arsitektur dan regulasi nasional. & Organisasi pertahanan wajib memenuhi SPBE, Satu Data, dan ketentuan keamanan siber \cite{Perpres95Tahun2018,Permenhan82Tahun2014,Perpres132Tahun2022,Perpres39Tahun2019}. & Arsitektur turunan diperiksa kesesuaiannya terhadap DERA dan regulasi. & KR-06, KR-10\\ \hline
+8. \textit{Smart Defence Oriented} & Transformasi digital diarahkan untuk mendukung kebijakan, doktrin, strategi, dan pertahanan cerdas. & Investasi digital harus mendukung tujuan pertahanan, bukan kebutuhan unit semata \cite{Perpres111Tahun2025,Permenhan12Tahun2023}. & Setiap inisiatif ditelusuri ke sasaran strategis pertahanan. & KR-05\\* \hline
+9. \textit{User-Centric Service} & Layanan digital dirancang berdasarkan kebutuhan pengguna. & Efektivitas personel menentukan keberhasilan transformasi, sejalan dengan keterpaduan layanan digital nasional \cite{Perpres82Tahun2023}. & Layanan bersama dan akses tunggal diutamakan dibandingkan aplikasi per unit. & KR-06\\ \hline
 \end{longtable}
 \endgroup
 
@@ -367,82 +351,80 @@ Tabel~\ref{tab:III.9} menunjukkan bahwa setiap prinsip dapat ditelusuri ke kebut
 Kosakata DERA menyamakan pemahaman istilah antara penyusun dan pengguna arsitektur turunan. Istilah utama DERA disajikan pada Tabel~\ref{tab:III.10}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.281\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.688\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.271\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.665\linewidth}|}
 \caption{Kosakata Utama DERA}\label{tab:III.10}\\
-\toprule
-\textbf{Istilah} & \textbf{Definisi}\\
-\midrule
+\hline
+\textbf{Istilah} & \textbf{Definisi}\\ \hline
 \endfirsthead
-\multicolumn{2}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Istilah} & \textbf{Definisi}\\
-\midrule
+\multicolumn{2}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Istilah} & \textbf{Definisi}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Arsitektur referensi & Arsitektur generik yang mengarahkan dan membatasi arsitektur organisasi dalam satu kelas organisasi.\\*
-Arsitektur turunan & Arsitektur organisasi pertahanan yang disusun dengan mengacu pada DERA.\\
-Kapabilitas & Kemampuan organisasi untuk mencapai hasil tertentu, terlepas dari unit atau sistem yang melaksanakannya.\\
-Unsur C6ISR & Salah satu dari sembilan unsur dalam definisi operasional C6ISR.\\
-Siklus C6ISR & Rangkaian pengindraan, pemahaman situasi, keputusan, penindakan, dan penilaian.\\
-Gambaran situasi bersama & Tampilan situasi operasional yang sama bagi seluruh tingkat komando sesuai hak aksesnya.\\
-Pola lintas domain & Solusi generik yang memadukan elemen bisnis, data, aplikasi, dan teknologi untuk satu fungsi C6ISR.\\
-Posisi teknis & Standar atau ketentuan teknis yang wajib diikuti arsitektur turunan.\\
-\textit{Building block} & Komponen arsitektur yang dapat digunakan ulang dan memiliki antarmuka yang jelas.\\
-Titik variasi & Bagian DERA yang dapat disesuaikan oleh arsitektur turunan.\\
-Domain klasifikasi & Lingkungan jaringan dan sistem yang memproses informasi dengan tingkat klasifikasi yang sama.\\
-Proses dan layanan bisnis & Aktivitas dan layanan organisasi yang merealisasikan kapabilitas.\\
-Peran dan unit organisasi & Pihak yang menjalankan proses bisnis.\\
-Entitas data & Objek data yang digunakan dan dihasilkan proses bisnis serta dikelola komponen aplikasi.\\
-Layanan aplikasi & Fungsi aplikasi yang mendukung proses dan layanan bisnis.\\
-Komponen aplikasi & Satuan perangkat lunak yang menyediakan layanan aplikasi dan mengelola entitas data.\\
-Layanan teknologi & Layanan infrastruktur tempat komponen aplikasi berjalan.\\
-Prinsip arsitektur & Ketentuan umum yang mengarahkan keputusan perancangan arsitektur.\\
-Kebutuhan arsitektur referensi (KR) & Kebutuhan yang harus dipenuhi DERA sebagai arsitektur referensi pertahanan.\\
-Aliran nilai & Rangkaian tahapan yang menghasilkan nilai bagi pemangku kepentingan.\\
-Area subjek data & Kelompok entitas data dengan pokok bahasan yang sama.\\*
-Gerbang lintas domain & Komponen yang mengendalikan pertukaran data antardomain klasifikasi.\\
+Arsitektur referensi & Arsitektur generik yang mengarahkan dan membatasi arsitektur organisasi dalam satu kelas organisasi.\\* \hline
+Arsitektur turunan & Arsitektur organisasi pertahanan yang disusun dengan mengacu pada DERA.\\ \hline
+Kapabilitas & Kemampuan organisasi untuk mencapai hasil tertentu, terlepas dari unit atau sistem yang melaksanakannya.\\ \hline
+Unsur C6ISR & Salah satu dari sembilan unsur dalam definisi operasional C6ISR.\\ \hline
+Siklus C6ISR & Rangkaian pengindraan, pemahaman situasi, keputusan, penindakan, dan penilaian.\\ \hline
+Gambaran situasi bersama & Tampilan situasi operasional yang sama bagi seluruh tingkat komando sesuai hak aksesnya.\\ \hline
+Pola lintas domain & Solusi generik yang memadukan elemen bisnis, data, aplikasi, dan teknologi untuk satu fungsi C6ISR.\\ \hline
+Posisi teknis & Standar atau ketentuan teknis yang wajib diikuti arsitektur turunan.\\ \hline
+\textit{Building block} & Komponen arsitektur yang dapat digunakan ulang dan memiliki antarmuka yang jelas.\\ \hline
+Titik variasi & Bagian DERA yang dapat disesuaikan oleh arsitektur turunan.\\ \hline
+Domain klasifikasi & Lingkungan jaringan dan sistem yang memproses informasi dengan tingkat klasifikasi yang sama.\\ \hline
+Proses dan layanan bisnis & Aktivitas dan layanan organisasi yang merealisasikan kapabilitas.\\ \hline
+Peran dan unit organisasi & Pihak yang menjalankan proses bisnis.\\ \hline
+Entitas data & Objek data yang digunakan dan dihasilkan proses bisnis serta dikelola komponen aplikasi.\\ \hline
+Layanan aplikasi & Fungsi aplikasi yang mendukung proses dan layanan bisnis.\\ \hline
+Komponen aplikasi & Satuan perangkat lunak yang menyediakan layanan aplikasi dan mengelola entitas data.\\ \hline
+Layanan teknologi & Layanan infrastruktur tempat komponen aplikasi berjalan.\\ \hline
+Prinsip arsitektur & Ketentuan umum yang mengarahkan keputusan perancangan arsitektur.\\ \hline
+Kebutuhan arsitektur referensi (KR) & Kebutuhan yang harus dipenuhi DERA sebagai arsitektur referensi pertahanan.\\ \hline
+Aliran nilai & Rangkaian tahapan yang menghasilkan nilai bagi pemangku kepentingan.\\ \hline
+Area subjek data & Kelompok entitas data dengan pokok bahasan yang sama.\\ \hline
+Gerbang lintas domain & Komponen yang mengendalikan pertukaran data antardomain klasifikasi.\\ \hline
+Interoperabilitas & Kemampuan sistem elektronik dengan karakteristik yang berbeda untuk berbagi pakai data dan informasi secara terintegrasi.\\ \hline
+K4IPP & Sistem yang memadukan komando, kendali, komunikasi, komputerisasi, informasi, pengamatan, dan pengintaian; dalam DERA menjadi padanan istilah nasional bagi unsur C6ISR selain \textit{cyber-defense} dan \textit{combat systems}.\\ \hline
+Pertahanan cerdas & Pemanfaatan teknologi digital, data, dan sistem terintegrasi untuk meningkatkan efektivitas pertahanan.\\* \hline
+Rancangan induk jaringan & Rancangan induk konsep jaringan komputer dengan kurun waktu, peta jalan, proses migrasi, dan standar yang ditetapkan.\\ \hline
 \end{longtable}
 \endgroup
+
+Tabel~\ref{tab:III.10} menunjukkan bahwa kosakata DERA mencakup istilah arsitektur referensi, istilah C6ISR, dan jenis entitas metamodel. Dengan demikian, setiap entitas pada Tabel~\ref{tab:III.8} memiliki definisi yang sama bagi seluruh arsitektur turunan.
 
 \section{Model Referensi DERA}
 \label{sec:III.4}
 
-Model referensi DERA menerjemahkan fondasi DERA ke dalam kapabilitas, empat domain arsitektur, pola lintas domain, aspek lintas domain, serta standar dan \textit{building blocks}.
+Model referensi DERA menerjemahkan fondasi DERA ke dalam kapabilitas, empat domain arsitektur, pola lintas domain, aspek lintas domain, serta standar dan \textit{building blocks}, kemudian menautkannya dengan kebijakan pertahanan negara.
 
 \subsection{Capability Reference Model Berbasis C6ISR}
 \label{sec:III.4.1}
 
-\textit{Capability Reference Model} (CRM\label{sk:CRM}) memetakan kapabilitas yang dibutuhkan organisasi pertahanan, tanpa bergantung pada unit atau sistem yang melaksanakannya. CRM menggabungkan kapabilitas operasional C6ISR dengan kapabilitas strategis dan pengelolaan sumber daya, karena kementerian pertahanan menjalankan fungsi kebijakan, pengadaan, dan pengelolaan sumber daya nasional \cite{UU3Tahun2002}. Struktur CRM ditunjukkan pada Gambar~\ref{fig:III.3}.
+\textit{Capability Reference Model} (CRM) memetakan kapabilitas yang dibutuhkan organisasi pertahanan, tanpa bergantung pada unit atau sistem yang melaksanakannya. CRM menggabungkan kapabilitas operasional C6ISR dengan kapabilitas strategis dan pengelolaan sumber daya, karena kementerian pertahanan menjalankan fungsi kebijakan, pengadaan, dan pengelolaan sumber daya nasional \cite{UU3Tahun2002}. Strukturnya mengadaptasi peta kapabilitas dalam TOGAF \cite{TOGAF2022}, sedangkan cakupannya diselaraskan dengan \textit{Joint Capability Areas} (JCA) Departemen Pertahanan Amerika Serikat \cite{CJCSM512301A} dan NATO C3 Taxonomy \cite{NATOC3Taxonomy}. Lapis operasional C6ISR disusun mengikuti siklus \textit{sense}, \textit{make sense}, dan \textit{act} pada JADC2 \cite{USDoD2022}. Struktur CRM ditunjukkan pada Gambar~\ref{fig:III.4}.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Capability Reference Model DERA.png}
 \caption{\textit{Capability Reference Model} DERA}
-\label{fig:III.3}
+\label{fig:III.4}
 \end{figure}
 
-Gambar~\ref{fig:III.3} menunjukkan bahwa CRM terdiri atas lima lapis. Lapis operasional C6ISR disusun mengikuti siklus pengindraan, pemahaman situasi, keputusan, penindakan, dan penilaian, sehingga keterpaduan siklus C6ISR terjaga sebagai rantai kapabilitas. Peran setiap lapis dan unsur C6ISR terkait disajikan pada Tabel~\ref{tab:III.11}.
+Gambar~\ref{fig:III.4} menunjukkan bahwa CRM terdiri atas lima lapis. Lapis operasional C6ISR disusun mengikuti siklus pengindraan, pemahaman situasi, keputusan, penindakan, dan penilaian, sehingga keterpaduan siklus C6ISR terjaga sebagai rantai kapabilitas. Peran setiap lapis dan unsur C6ISR terkait disajikan pada Tabel~\ref{tab:III.11}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.272\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.406\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.260\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.262\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.391\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.251\linewidth}|}
 \caption{Lapis \textit{Capability Reference Model} dan Unsur C6ISR}\label{tab:III.11}\\
-\toprule
-\textbf{Lapis} & \textbf{Peran} & \textbf{Unsur C6ISR Terkait}\\
-\midrule
+\hline
+\textbf{Lapis} & \textbf{Peran} & \textbf{Unsur C6ISR Terkait}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Lapis} & \textbf{Peran} & \textbf{Unsur C6ISR Terkait}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Lapis} & \textbf{Peran} & \textbf{Unsur C6ISR Terkait}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Strategis dan tata kelola & Menetapkan arah, perencanaan kapabilitas, dan tata kelola arsitektur. & \textit{Command} (tingkat strategis)\\*
-Operasional C6ISR & Menjalankan siklus operasi dari pengindraan hingga penilaian. & \textit{Intelligence}, \textit{Surveillance}, \textit{Reconnaissance}, \textit{Command}, \textit{Control}, \textit{Combat Systems}\\
-Pengelolaan sumber daya pertahanan & Mengelola personel, anggaran, materiil, dan pengadaan. & \textit{Combat Systems} (pengadaan alutsista)\\
-Bersama & Menyediakan data, analitik, aplikasi, dan komputasi bagi seluruh lapis. & \textit{Computers}\\*
-Pendukung & Menyediakan komunikasi, pertahanan siber, dan kesiapan perubahan. & \textit{Communications}, \textit{Cyber-Defense}\\
+Strategis dan tata kelola & Menetapkan arah, perencanaan kapabilitas, dan tata kelola arsitektur. & \textit{Command} (tingkat strategis)\\* \hline
+Operasional C6ISR & Menjalankan siklus operasi dari pengindraan hingga penilaian. & \textit{Intelligence}, \textit{Surveillance}, \textit{Reconnaissance}, \textit{Command}, \textit{Control}, \textit{Combat Systems}\\ \hline
+Pengelolaan sumber daya pertahanan & Mengelola personel, anggaran, materiil, dan pengadaan. & \textit{Combat Systems} (pengadaan alutsista)\\ \hline
+Bersama & Menyediakan data, analitik, aplikasi, dan komputasi bagi seluruh lapis. & \textit{Computers}\\* \hline
+Pendukung & Menyediakan komunikasi, pertahanan siber, dan kesiapan perubahan. & \textit{Communications}, \textit{Cyber-Defense}\\ \hline
 \end{longtable}
 \endgroup
 
@@ -451,27 +433,23 @@ Tabel~\ref{tab:III.11} menunjukkan bahwa kesembilan unsur C6ISR terwakili dalam 
 \subsection{Business Reference Architecture}
 \label{sec:III.4.2}
 
-\textit{Business Reference Architecture} (BRA\label{sk:BRA}) menyediakan acuan entitas, aliran nilai, layanan bisnis, dan tata kelola yang digunakan arsitektur turunan untuk menyusun arsitektur bisnis. Elemen BRA disajikan pada Tabel~\ref{tab:III.12}.
+\textit{Business Reference Architecture} (BRA) menyediakan acuan entitas, aliran nilai, layanan bisnis, dan tata kelola yang digunakan arsitektur turunan untuk menyusun arsitektur bisnis. BRA mengadaptasi konsep arsitektur bisnis TOGAF, yaitu aliran nilai, kapabilitas, dan organisasi \cite{TOGAF2022}, serta Referensi Arsitektur Proses Bisnis dan Layanan SPBE \cite{Perpres132Tahun2022}. Pembagian peran antarentitas diturunkan dari UU Pertahanan Negara \cite{UU3Tahun2002} dan UU TNI \cite{UU3Tahun2025}. Elemen BRA disajikan pada Tabel~\ref{tab:III.12}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.257\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.712\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.248\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.688\linewidth}|}
 \caption{Elemen \textit{Business Reference Architecture}}\label{tab:III.12}\\
-\toprule
-\textbf{Elemen} & \textbf{Isi Acuan}\\
-\midrule
+\hline
+\textbf{Elemen} & \textbf{Isi Acuan}\\ \hline
 \endfirsthead
-\multicolumn{2}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Elemen} & \textbf{Isi Acuan}\\
-\midrule
+\multicolumn{2}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Elemen} & \textbf{Isi Acuan}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Entitas dan peran & Kementerian pertahanan sebagai penetap kebijakan dan standar; markas besar angkatan bersenjata sebagai pengendali operasi; matra sebagai pelaksana; industri pertahanan sebagai mitra penyedia alutsista.\\*
-Aliran nilai & Perumusan kebijakan dan strategi; pengembangan kekuatan dan kapabilitas; pelaksanaan operasional dan dukungan; tata kelola, pengawasan, dan kepatuhan; serta pengelolaan sumber daya dan aset pertahanan.\\
-Layanan bisnis & Layanan kebijakan dan perencanaan, layanan pengelolaan sumber daya, layanan dukungan operasi, layanan informasi pertahanan, serta layanan pengembangan organisasi dan talenta digital.\\
-Tata kelola komando & Komando dan kendali berjenjang pada tingkat strategis, operasional, dan pelaksana (pola P2).\\*
-Tata kelola arsitektur & Fungsi pemilik arsitektur di tingkat kementerian, dewan arsitektur, dan tinjauan kesesuaian arsitektur turunan.\\
+Entitas dan peran & Kementerian pertahanan sebagai penetap kebijakan dan standar; markas besar angkatan bersenjata sebagai pengendali operasi; matra sebagai pelaksana; industri pertahanan sebagai mitra penyedia alutsista.\\* \hline
+Aliran nilai & Perumusan kebijakan dan strategi; pengembangan kekuatan dan kapabilitas; pelaksanaan operasional dan dukungan; tata kelola, pengawasan, dan kepatuhan; serta pengelolaan sumber daya dan aset pertahanan.\\ \hline
+Layanan bisnis & Layanan kebijakan dan perencanaan, layanan pengelolaan sumber daya, layanan dukungan operasi, layanan informasi pertahanan, serta layanan pengembangan organisasi dan talenta digital.\\ \hline
+Tata kelola komando & Komando dan kendali berjenjang pada tingkat strategis, operasional, dan pelaksana (pola P2).\\* \hline
+Tata kelola arsitektur & Fungsi pemilik arsitektur di tingkat kementerian, dewan arsitektur, dan tinjauan kesesuaian arsitektur turunan.\\ \hline
 \end{longtable}
 \endgroup
 
@@ -480,61 +458,53 @@ Tabel~\ref{tab:III.12} menunjukkan bahwa BRA memisahkan peran penetap kebijakan 
 \subsection{Data Reference Architecture}
 \label{sec:III.4.3}
 
-\textit{Data Reference Architecture} (DRA\label{sk:DRA}) menyediakan acuan area subjek data, klasifikasi, dan tata kelola data. Area subjek data pertahanan disajikan pada Tabel~\ref{tab:III.13}.
+\textit{Data Reference Architecture} (DRA) menyediakan acuan area subjek data, klasifikasi, dan tata kelola data. DRA mengadaptasi Referensi Arsitektur Data dan Informasi SPBE \cite{Perpres132Tahun2022} dan prinsip Satu Data Indonesia \cite{Perpres39Tahun2019}, kemudian disesuaikan dengan Satu Data Pertahanan \cite{Permenhan1Tahun2023}. Area subjek data pertahanan disajikan pada Tabel~\ref{tab:III.13}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.248\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.418\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.272\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.239\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.403\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.262\linewidth}|}
 \caption{Area Subjek Data Pertahanan}\label{tab:III.13}\\
-\toprule
-\textbf{Area Subjek} & \textbf{Contoh Entitas Data} & \textbf{Klasifikasi Acuan}\\
-\midrule
+\hline
+\textbf{Area Subjek} & \textbf{Entitas Data} & \textbf{Klasifikasi Acuan}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Area Subjek} & \textbf{Contoh Entitas Data} & \textbf{Klasifikasi Acuan}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Area Subjek} & \textbf{Entitas Data} & \textbf{Klasifikasi Acuan}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Kebijakan dan strategi & Kebijakan, rencana strategis, sasaran kapabilitas & Terbatas–Rahasia\\*
-Personel & Data personel, kompetensi, penugasan & Terbatas\\
-Anggaran dan keuangan & Pagu, realisasi, aset keuangan & Terbuka–Terbatas\\
-Materiil dan alutsista & Inventaris, status kesiapan, pemeliharaan & Terbatas–Rahasia\\
-Operasi dan situasi & Rencana operasi, laporan situasi, status kekuatan & Rahasia\\
-Intelijen dan ISR & Data sensor, produk intelijen, penilaian ancaman & Rahasia\\
-Geospasial & Peta dasar, wilayah pertahanan, titik pantau & Terbuka–Rahasia\\
-Infrastruktur dan TIK & Aset TIK, konfigurasi, log keamanan & Terbatas\\
-Industri pertahanan & Penyedia, kontrak, kemampuan produksi & Terbuka–Terbatas\\*
-Informasi publik & Informasi dan layanan publik pertahanan & Terbuka\\
+Kebijakan dan strategi & Kebijakan, rencana strategis, sasaran kapabilitas & Terbatas–Rahasia\\* \hline
+Personel & Data personel, kompetensi, penugasan & Terbatas\\ \hline
+Anggaran dan keuangan & Pagu, realisasi, aset keuangan & Terbuka–Terbatas\\ \hline
+Materiil dan alutsista & Inventaris, status kesiapan, pemeliharaan & Terbatas–Rahasia\\ \hline
+Operasi dan situasi & Rencana operasi, laporan situasi, status kekuatan & Rahasia\\ \hline
+Intelijen dan ISR & Data sensor, produk intelijen, penilaian ancaman & Rahasia\\ \hline
+Geospasial & Peta dasar, wilayah pertahanan, titik pantau & Terbuka–Rahasia\\ \hline
+Infrastruktur dan TIK & Aset TIK, konfigurasi, log keamanan & Terbatas\\ \hline
+Industri pertahanan & Penyedia, kontrak, kemampuan produksi & Terbuka–Terbatas\\* \hline
+Informasi publik & Informasi dan layanan publik pertahanan & Terbuka\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:III.13} menunjukkan klasifikasi acuan setiap area subjek berdasarkan tiga tingkat klasifikasi, yaitu Terbuka, Terbatas, dan Rahasia. Klasifikasi akhir setiap entitas ditetapkan oleh pemilik data pada arsitektur turunan. Tata kelola data mengikuti peran penyelenggara Satu Data Pertahanan, yaitu pengarah, walidata, produsen data, pengolah data, dan pengaman sistem data. Setiap area subjek dilengkapi kamus data yang mendefinisikan entitas dan atributnya, sedangkan metadata melekat pada setiap \textit{dataset}.
+Tabel~\ref{tab:III.13} menunjukkan klasifikasi acuan setiap area subjek berdasarkan tiga tingkat klasifikasi, yaitu Terbuka, Terbatas, dan Rahasia \cite{Permenhan1Tahun2023}. Klasifikasi akhir setiap entitas ditetapkan oleh pemilik data pada arsitektur turunan. Tata kelola data mengikuti peran penyelenggara Satu Data Pertahanan, yaitu pengarah, walidata, produsen data, pengolah data, dan pengaman sistem data. Setiap area subjek dilengkapi kamus data yang mendefinisikan entitas dan atributnya, sedangkan metadata melekat pada setiap \textit{dataset}.
 
 \subsection{Application Reference Architecture}
 \label{sec:III.4.4}
 
-\textit{Application Reference Architecture} (ARA\label{sk:ARA}) mengelompokkan aplikasi berdasarkan fungsi dan domain klasifikasinya, sebagaimana disajikan pada Tabel~\ref{tab:III.14}.
+\textit{Application Reference Architecture} (ARA) mengelompokkan aplikasi berdasarkan fungsi dan domain klasifikasinya. ARA mengadaptasi Referensi Arsitektur Aplikasi SPBE yang membedakan aplikasi umum dan aplikasi khusus \cite{Perpres95Tahun2018,Perpres132Tahun2022}, serta lapis aplikasi pengguna pada NATO C3 Taxonomy \cite{NATOC3Taxonomy} untuk kategori aplikasi operasional. Kategori ARA disajikan pada Tabel~\ref{tab:III.14}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.260\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.453\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.225\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.251\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.437\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.217\linewidth}|}
 \caption{Kategori \textit{Application Reference Architecture}}\label{tab:III.14}\\
-\toprule
-\textbf{Kategori} & \textbf{Layanan Aplikasi Acuan} & \textbf{Domain Klasifikasi}\\
-\midrule
+\hline
+\textbf{Kategori} & \textbf{Layanan Aplikasi Acuan} & \textbf{Domain Klasifikasi}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kategori} & \textbf{Layanan Aplikasi Acuan} & \textbf{Domain Klasifikasi}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kategori} & \textbf{Layanan Aplikasi Acuan} & \textbf{Domain Klasifikasi}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Aplikasi umum SPBE & Aplikasi nasional yang digunakan bersama instansi pemerintah & Administrasi\\*
-Aplikasi administrasi pertahanan & Personel, keuangan, materiil dan logistik, serta pengadaan & Administrasi\\
-Aplikasi operasional C6ISR & Komando-kendali, gambaran situasi bersama, fusi data, perencanaan operasi, dan pengelolaan sensor & Operasional\\
-Aplikasi bersama pertahanan & Identitas tunggal, kolaborasi, portal dan katalog data, serta analitik dan dasbor & Administrasi\\*
-Layanan integrasi & Pertukaran data, antarmuka pemrograman aplikasi, dan gerbang lintas domain & Administrasi dan operasional\\
+Aplikasi umum SPBE & Aplikasi nasional yang digunakan bersama instansi pemerintah & Administrasi\\* \hline
+Aplikasi administrasi pertahanan & Personel, keuangan, materiil dan logistik, serta pengadaan & Administrasi\\ \hline
+Aplikasi operasional C6ISR & Komando-kendali, gambaran situasi bersama, fusi data, perencanaan operasi, dan pengelolaan sensor & Operasional\\ \hline
+Aplikasi bersama pertahanan & Identitas tunggal, kolaborasi, portal dan katalog data, serta analitik dan dasbor & Administrasi\\* \hline
+Layanan integrasi & Pertukaran data, antarmuka pemrograman aplikasi, dan gerbang lintas domain & Administrasi dan operasional\\ \hline
 \end{longtable}
 \endgroup
 
@@ -543,73 +513,67 @@ Tabel~\ref{tab:III.14} menunjukkan bahwa aplikasi umum SPBE digunakan sesuai ket
 \subsection{Technology Reference Architecture}
 \label{sec:III.4.5}
 
-\textit{Technology Reference Architecture} (TRA\label{sk:TRA}) menyediakan acuan kategori layanan teknologi yang menopang aplikasi dan data, sebagaimana disajikan pada Tabel~\ref{tab:III.15}.
+\textit{Technology Reference Architecture} (TRA) menyediakan acuan kategori layanan teknologi yang menopang aplikasi dan data. TRA mengadaptasi Referensi Arsitektur Infrastruktur dan Referensi Arsitektur Keamanan SPBE \cite{Perpres132Tahun2022} serta layanan teknis dan layanan komunikasi pada NATO C3 Taxonomy \cite{NATOC3Taxonomy}. Kategori TRA disajikan pada Tabel~\ref{tab:III.15}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.272\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.441\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.225\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.262\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.425\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.217\linewidth}|}
 \caption{Kategori \textit{Technology Reference Architecture}}\label{tab:III.15}\\
-\toprule
-\textbf{Kategori} & \textbf{Layanan Teknologi Acuan} & \textbf{Unsur C6ISR}\\
-\midrule
+\hline
+\textbf{Kategori} & \textbf{Layanan Teknologi Acuan} & \textbf{Unsur C6ISR}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kategori} & \textbf{Layanan Teknologi Acuan} & \textbf{Unsur C6ISR}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kategori} & \textbf{Layanan Teknologi Acuan} & \textbf{Unsur C6ISR}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Pusat data dan pemulihan bencana & Pusat data utama dan pusat pemulihan bencana dengan mode aktif-aktif & \textit{Computers}\\*
-Komputasi \textit{edge} dan platform & Komputasi di pangkalan, pusat komando wilayah, dan platform & \textit{Computers}\\
-Jaringan administrasi & Jaringan untuk informasi Terbuka dan Terbatas & \textit{Communications}\\
-Jaringan operasional terklasifikasi & Jaringan terpisah untuk informasi Rahasia & \textit{Communications}, \textit{Cyber-Defense}\\
-Komunikasi strategis dan taktis & Serat optik, satelit, radio, dan jalur cadangan & \textit{Communications}\\
-Layanan platform bersama & Identitas, integrasi, dan platform data & \textit{Computers}\\
-Keamanan teknologi & Pusat operasi keamanan, persandian, dan gerbang lintas domain & \textit{Cyber-Defense}\\*
-Manajemen layanan TI & Pemantauan, manajemen insiden, dan manajemen konfigurasi & \textit{Computers}\\
+Pusat data dan pemulihan bencana & Pusat data utama dan pusat pemulihan bencana dengan mode aktif-aktif & \textit{Computers}\\* \hline
+Komputasi \textit{edge} dan platform & Komputasi di pangkalan, pusat komando wilayah, dan platform & \textit{Computers}\\ \hline
+Jaringan administrasi & Jaringan untuk informasi Terbuka dan Terbatas & \textit{Communications}\\ \hline
+Jaringan operasional terklasifikasi & Jaringan terpisah untuk informasi Rahasia & \textit{Communications}, \textit{Cyber-Defense}\\ \hline
+Komunikasi strategis dan taktis & Serat optik, satelit, radio, dan jalur cadangan & \textit{Communications}\\ \hline
+Layanan platform bersama & Identitas, integrasi, dan platform data & \textit{Computers}\\ \hline
+Keamanan teknologi & Pusat operasi keamanan, persandian, dan gerbang lintas domain & \textit{Cyber-Defense}\\* \hline
+Manajemen layanan TI & Pemantauan, manajemen insiden, dan manajemen konfigurasi & \textit{Computers}\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:III.15} menunjukkan bahwa TRA memisahkan jaringan administrasi dan jaringan operasional terklasifikasi. Pemisahan tersebut merupakan dasar pola pemisahan domain klasifikasi pada III.4.6.
+Tabel~\ref{tab:III.15} menunjukkan bahwa TRA memisahkan jaringan administrasi dan jaringan operasional terklasifikasi. Pemisahan tersebut merupakan dasar pola pemisahan domain klasifikasi pada III.4.6. TRA juga menjadi acuan bersama bagi rancangan induk jaringan yang ditetapkan oleh setiap unit organisasi Kemhan RI dan TNI dengan asas ketersediaan, efektif, efisien, aman, dan interoperabilitas \cite{Permenhan37Tahun2025}.
 
 \subsection{Pola Arsitektur Lintas Domain C6ISR}
 \label{sec:III.4.6}
 
-Pola lintas domain memadukan elemen keempat domain untuk setiap fungsi C6ISR, sehingga keterpaduan siklus C6ISR tetap terjaga. Keenam pola DERA ditunjukkan pada Gambar~\ref{fig:III.4}.
+Pola lintas domain memadukan elemen keempat domain untuk setiap fungsi C6ISR, sehingga keterpaduan siklus C6ISR tetap terjaga. Keenam pola DERA ditunjukkan pada Gambar~\ref{fig:III.5}.
+
+Gambar~\ref{fig:III.5} menunjukkan bahwa seluruh unsur C6ISR berada pada domain operasional terklasifikasi, sedangkan pertukaran dengan domain administrasi dilakukan melalui gerbang lintas domain. Uraian setiap pola disajikan pada Tabel~\ref{tab:III.16}.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Pola Arsitektur Lintas Domain C6ISR.png}
+\includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_III.4_Pola_Arsitektur_Lintas_Domain.drawio.png}
 \caption{Pola Arsitektur Lintas Domain C6ISR}
-\label{fig:III.4}
+\label{fig:III.5}
 \end{figure}
 
-Gambar~\ref{fig:III.4} menunjukkan bahwa seluruh unsur C6ISR berada pada domain operasional terklasifikasi, sedangkan pertukaran dengan domain administrasi dilakukan melalui gerbang lintas domain. Uraian setiap pola disajikan pada Tabel~\ref{tab:III.16}.
-
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.177\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.238\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.303\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.189\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.170\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.229\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.291\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.181\linewidth}|}
 \caption{Pola Arsitektur Lintas Domain C6ISR}\label{tab:III.16}\\
-\toprule
-\textbf{Pola} & \textbf{Masalah} & \textbf{Solusi Acuan} & \textbf{Unsur C6ISR}\\
-\midrule
+\hline
+\textbf{Pola} & \textbf{Masalah} & \textbf{Solusi Acuan} & \textbf{Unsur C6ISR}\\ \hline
 \endfirsthead
-\multicolumn{4}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Pola} & \textbf{Masalah} & \textbf{Solusi Acuan} & \textbf{Unsur C6ISR}\\
-\midrule
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Pola} & \textbf{Masalah} & \textbf{Solusi Acuan} & \textbf{Unsur C6ISR}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-P1 Siklus C6ISR tertutup & Data sensor, keputusan, dan penindakan terputus antarsistem. & Data ISR dialirkan melalui komunikasi dan komputasi ke komando-kendali, perintah diteruskan ke unsur penindak, dan hasilnya menjadi umpan balik. & Seluruh unsur\\*
-P2 Komando dan kendali berjenjang & Setiap tingkat komando memiliki gambaran situasi yang berbeda. & Tingkat strategis, operasional, dan pelaksana menggunakan gambaran situasi yang sama sesuai hak aksesnya. & \textit{Command}, \textit{Control}\\
-P3 Komputasi terdistribusi & Pengolahan terpusat gagal ketika koneksi terputus. & Komputasi pada tingkat platform, \textit{edge}, dan pusat yang dapat beroperasi mandiri dalam waktu terbatas. & \textit{Computers}\\
-P4 Komunikasi berlapis & Gangguan pada satu media memutus komunikasi. & Skema PACE\label{sk:PACE}, yaitu jalur \textit{primary}, \textit{alternate}, \textit{contingency}, dan \textit{emergency} yang digunakan berurutan ketika jalur sebelumnya tidak tersedia \cite{CISAPACE2023}. & \textit{Communications}\\
-P5 Pemisahan domain klasifikasi & Informasi Rahasia bercampur dengan informasi administrasi. & Jaringan operasional terklasifikasi terpisah, dengan pertukaran melalui gerbang lintas domain dan pertahanan siber pada seluruh lapisan. & \textit{Cyber-Defense}\\*
-P6 Pertukaran data lintas entitas & Data terkotak per aplikasi dan per organisasi. & Layanan pertukaran data dengan kamus data bersama, portal dan katalog data, serta antarmuka standar. & \textit{Computers}, \textit{Communications}\\
+P1 Siklus C6ISR tertutup & Data sensor, keputusan, dan penindakan terputus antarsistem. & Data ISR dialirkan melalui komunikasi dan komputasi ke komando-kendali, perintah diteruskan ke unsur penindak, dan hasilnya menjadi umpan balik. & Seluruh unsur\\* \hline
+P2 Komando dan kendali berjenjang & Setiap tingkat komando memiliki gambaran situasi yang berbeda. & Tingkat strategis, operasional, dan pelaksana menggunakan gambaran situasi yang sama sesuai hak aksesnya. & \textit{Command}, \textit{Control}\\ \hline
+P3 Komputasi terdistribusi & Pengolahan terpusat gagal ketika koneksi terputus. & Komputasi pada tingkat platform, \textit{edge}, dan pusat yang dapat beroperasi mandiri dalam waktu terbatas. & \textit{Computers}\\ \hline
+P4 Komunikasi berlapis & Gangguan pada satu media memutus komunikasi. & Skema PACE, yaitu jalur \textit{primary}, \textit{alternate}, \textit{contingency}, dan \textit{emergency} yang digunakan berurutan ketika jalur sebelumnya tidak tersedia \cite{CISAPACE2023}. & \textit{Communications}\\ \hline
+P5 Pemisahan domain klasifikasi & Informasi Rahasia bercampur dengan informasi administrasi. & Jaringan operasional terklasifikasi terpisah, dengan pertukaran melalui gerbang lintas domain dan pertahanan siber pada seluruh lapisan. & \textit{Cyber-Defense}\\* \hline
+P6 Pertukaran data lintas entitas & Data terkotak per aplikasi dan per organisasi. & Layanan pertukaran data dengan kamus data bersama, portal dan katalog data, serta antarmuka standar. & \textit{Computers}, \textit{Communications}\\ \hline
 \end{longtable}
 \endgroup
 
 Tabel~\ref{tab:III.16} menunjukkan bahwa setiap pola memadukan elemen lebih dari satu domain. Pola P1 menjadi pengikat utama keterpaduan C6ISR, sedangkan pola lainnya menjamin kondisi yang dibutuhkan P1, yaitu keputusan berjenjang, komputasi yang tangguh, komunikasi berlapis, keamanan, dan pertukaran data.
+
+Pola tersebut mengikuti pengertian pola pada komponen arsitektur referensi, yaitu representasi arsitektur yang digeneralisasi untuk menunjukkan hubungan antarelemen \cite{DoDCIO2010RA}. Setiap pola dirumuskan dari acuan yang berbeda. P1 diturunkan dari siklus \textit{sense}, \textit{make sense}, dan \textit{act} pada JADC2 \cite{USDoD2022}. P2 diturunkan dari komando dan kendali berjenjang pada sistem informasi komando dan kendali \cite{Todorovic2025} serta konsep NCW \cite{Koch2015}. P3 diturunkan dari kebutuhan untuk tetap beroperasi ketika jaringan terganggu pada lingkungan \textit{anti-access/area-denial} \cite{Koch2015}. P4 mengadopsi skema PACE \cite{CISAPACE2023}. P5 diturunkan dari konsep \textit{cross-domain solution}, yaitu kendali pertukaran informasi antardomain keamanan yang berbeda \cite{ASD2021}. P6 diturunkan dari \textit{federated SOA} untuk interoperabilitas \textit{system of systems} \cite{Chang2009} dan prinsip Satu Data Indonesia \cite{Perpres39Tahun2019}.
 
 \subsection{Aspek Keamanan, Interoperabilitas, Tata Kelola, dan Kepatuhan}
 \label{sec:III.4.7}
@@ -617,48 +581,42 @@ Tabel~\ref{tab:III.16} menunjukkan bahwa setiap pola memadukan elemen lebih dari
 Aspek lintas domain berlaku pada seluruh komponen DERA, sebagaimana disajikan pada Tabel~\ref{tab:III.17}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.201\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.524\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.213\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.194\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.505\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.205\linewidth}|}
 \caption{Aspek Lintas Domain DERA}\label{tab:III.17}\\
-\toprule
-\textbf{Aspek} & \textbf{Ketentuan Acuan} & \textbf{Dasar}\\
-\midrule
+\hline
+\textbf{Aspek} & \textbf{Ketentuan Acuan} & \textbf{Dasar}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Aspek} & \textbf{Ketentuan Acuan} & \textbf{Dasar}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Aspek} & \textbf{Ketentuan Acuan} & \textbf{Dasar}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Keamanan & Klasifikasi tiga tingkat, kendali keamanan per domain klasifikasi, sistem manajemen keamanan informasi, dan target kematangan keamanan siber sesuai peta jalan pelindungan infrastruktur informasi vital. & \cite{Permenhan1Tahun2023,Permenhan82Tahun2014,Permenhan34Tahun2025,ISO27001}\\*
-Interoperabilitas & Kosakata bersama, kamus data bersama, standar pertukaran data, dan antarmuka terbuka antarorganisasi pertahanan. & \cite{Permenhan1Tahun2023,Perpres132Tahun2022}\\
-Tata kelola & Pemilik DERA di tingkat kementerian, dewan arsitektur, pengelolaan versi DERA, dan tinjauan kesesuaian arsitektur turunan. & \cite{TOGAF2022}\\*
-Kepatuhan & Keselarasan dengan Arsitektur SPBE, Satu Data Indonesia dan Satu Data Pertahanan, serta pelindungan infrastruktur informasi vital. & \cite{Perpres132Tahun2022,Perpres39Tahun2019,Permenhan1Tahun2023,Permenhan34Tahun2025}\\
+Keamanan & Klasifikasi tiga tingkat, kendali keamanan per domain klasifikasi, sistem manajemen keamanan informasi, dan target kematangan keamanan siber sesuai peta jalan pelindungan infrastruktur informasi vital. & \cite{Permenhan1Tahun2023,Permenhan82Tahun2014,Permenhan34Tahun2025,ISO27001,Perpres111Tahun2025}\\* \hline
+Interoperabilitas & Kosakata bersama, kamus data bersama, standar pertukaran data, dan antarmuka terbuka antarorganisasi pertahanan, serta rancangan induk jaringan yang mengacu pada TRA. & \cite{Permenhan1Tahun2023,Perpres132Tahun2022}\textbf{,} \cite{Permenhan37Tahun2025}\\ \hline
+Tata kelola & Pemilik DERA di tingkat kementerian, dewan arsitektur, pengelolaan versi DERA, dan tinjauan kesesuaian arsitektur turunan. & \cite{TOGAF2022,UU3Tahun2025}\\* \hline
+Kepatuhan & Keselarasan dengan Arsitektur SPBE, Satu Data Indonesia dan Satu Data Pertahanan, pelindungan infrastruktur informasi vital, serta Kebijakan Umum Pertahanan Negara 2025\textit{–}2029. & \cite{Perpres132Tahun2022,Perpres39Tahun2019,Permenhan1Tahun2023,Permenhan34Tahun2025,Perpres111Tahun2025}\\ \hline
 \end{longtable}
 \endgroup
+
+Tabel~\ref{tab:III.17} menunjukkan bahwa keempat aspek berlaku pada seluruh komponen DERA, sehingga ketentuan keamanan, interoperabilitas, tata kelola, dan kepatuhan tidak perlu diatur ulang pada setiap domain. Aspek keamanan juga menetapkan target kematangan keamanan siber sesuai peta jalan pelindungan infrastruktur informasi vital sektor pertahanan \cite{Permenhan34Tahun2025}.
 
 Untuk memenuhi KR-06, setiap domain DERA juga dipetakan ke domain Arsitektur SPBE, sebagaimana disajikan pada Tabel~\ref{tab:III.18}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.403\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.566\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.389\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.547\linewidth}|}
 \caption{Pemetaan Komponen DERA dan Domain Arsitektur SPBE}\label{tab:III.18}\\
-\toprule
-\textbf{Komponen DERA} & \textbf{Domain Arsitektur SPBE}\\
-\midrule
+\hline
+\textbf{Komponen DERA} & \textbf{Domain Arsitektur SPBE}\\ \hline
 \endfirsthead
-\multicolumn{2}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Komponen DERA} & \textbf{Domain Arsitektur SPBE}\\
-\midrule
+\multicolumn{2}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Komponen DERA} & \textbf{Domain Arsitektur SPBE}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-\textit{Business Reference Architecture} & Proses Bisnis dan Layanan\\*
-\textit{Data Reference Architecture} & Data dan Informasi\\
-\textit{Application Reference Architecture} & Aplikasi\\
-\textit{Technology Reference Architecture} & Infrastruktur\\
-Aspek keamanan & Keamanan\\*
-\textit{Capability Reference Model} dan pola lintas domain & Tidak memiliki padanan (muatan khas pertahanan)\\
+\textit{Business Reference Architecture} & Proses Bisnis dan Layanan\\* \hline
+\textit{Data Reference Architecture} & Data dan Informasi\\ \hline
+\textit{Application Reference Architecture} & Aplikasi\\ \hline
+\textit{Technology Reference Architecture} & Infrastruktur\\ \hline
+Aspek keamanan & Keamanan\\* \hline
+\textit{Capability Reference Model} dan pola lintas domain & Tidak memiliki padanan (muatan khas pertahanan)\\ \hline
 \end{longtable}
 \endgroup
 
@@ -670,185 +628,193 @@ Tabel~\ref{tab:III.18} menunjukkan bahwa keempat domain dan aspek keamanan DERA 
 Posisi teknis DERA menetapkan standar yang wajib diikuti arsitektur turunan, sebagaimana disajikan pada Tabel~\ref{tab:III.19}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.236\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.441\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.260\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.228\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.425\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.251\linewidth}|}
 \caption{Posisi Teknis DERA}\label{tab:III.19}\\
-\toprule
-\textbf{Kategori} & \textbf{Ketentuan} & \textbf{Acuan}\\
-\midrule
+\hline
+\textbf{Kategori} & \textbf{Ketentuan} & \textbf{Acuan}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kategori} & \textbf{Ketentuan} & \textbf{Acuan}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kategori} & \textbf{Ketentuan} & \textbf{Acuan}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Arsitektur & Pengembangan dan pemodelan arsitektur turunan & TOGAF \cite{TOGAF2022}, ArchiMate \cite{ArchiMate2019}\\*
-Data & Kamus data, metadata, dan klasifikasi data & Satu Data Indonesia \cite{Perpres39Tahun2019}, Satu Data Pertahanan \cite{Permenhan1Tahun2023}\\
-Keamanan & Sistem manajemen keamanan informasi dan pertahanan siber & ISO/IEC 27001 \cite{ISO27001}, Pedoman Pertahanan Siber \cite{Permenhan82Tahun2014}\\
-Pemerintahan digital & Keselarasan arsitektur dan aplikasi umum & Arsitektur SPBE Nasional \cite{Perpres132Tahun2022}\\*
-Interoperabilitas pertahanan & Standar pertukaran data dan antarmuka yang ditetapkan bersama antarorganisasi pertahanan & NISP\label{sk:NISP} sebagai pembanding \cite{NATONISP}\\
+Arsitektur & Pengembangan dan pemodelan arsitektur turunan & TOGAF \cite{TOGAF2022}, ArchiMate \cite{ArchiMate2019}\\* \hline
+Data & Kamus data, metadata, dan klasifikasi data & Satu Data Indonesia \cite{Perpres39Tahun2019}, Satu Data Pertahanan \cite{Permenhan1Tahun2023}\\ \hline
+Keamanan & Sistem manajemen keamanan informasi, pertahanan siber, dan pelindungan infrastruktur informasi vital dengan target kematangan level 3 & Permenhan 34/2025\cite{Permenhan34Tahun2025}, ISO/IEC 27001 \cite{ISO27001}, Pedoman Pertahanan Siber \cite{Permenhan82Tahun2014}\\ \hline
+Pemerintahan digital & Keselarasan arsitektur dan aplikasi umum & Arsitektur SPBE Nasional \cite{Perpres132Tahun2022}\\* \hline
+Interoperabilitas pertahanan & Standar pertukaran data dan antarmuka yang ditetapkan bersama antarorganisasi pertahanan & Sistem Komunikasi Data Kemhan dan TNI \cite{Permenhan37Tahun2025}; NISP sebagai pembanding \cite{NATONISP}\\ \hline
 \end{longtable}
 \endgroup
+
+Tabel~\ref{tab:III.19} menunjukkan bahwa ketentuan data, keamanan, pemerintahan digital, dan interoperabilitas mengacu pada regulasi nasional, sedangkan standar internasional digunakan sebagai pelengkap.
 
 Posisi teknis tersebut diwujudkan dalam \textit{Architecture Building Blocks} (ABB) yang dapat digunakan ulang oleh arsitektur turunan, sebagaimana disajikan pada Tabel~\ref{tab:III.20}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.099\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.368\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.144\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.133\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.133\linewidth}@{}}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.095\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.353\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.138\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.127\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.127\linewidth}|}
 \caption{Katalog \textit{Architecture Building Blocks} DERA}\label{tab:III.20}\\
-\toprule
-\textbf{Kode} & \textbf{\textit{Building Block}} & \textbf{Domain} & \textbf{Pola} & \textbf{KR}\\
-\midrule
+\hline
+\textbf{Kode} & \textbf{\textit{Building Block}} & \textbf{Domain} & \textbf{Pola} & \textbf{KR}\\ \hline
 \endfirsthead
-\multicolumn{5}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kode} & \textbf{\textit{Building Block}} & \textbf{Domain} & \textbf{Pola} & \textbf{KR}\\
-\midrule
+\multicolumn{5}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kode} & \textbf{\textit{Building Block}} & \textbf{Domain} & \textbf{Pola} & \textbf{KR}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-ABB-01 & Layanan identitas dan akses tunggal & Aplikasi & P5 & KR-03\\*
-ABB-02 & Layanan pertukaran data lintas entitas & Aplikasi & P6 & KR-04\\
-ABB-03 & Portal dan katalog data & Data & P6 & KR-06\\
-ABB-04 & Gambaran situasi bersama & Aplikasi & P1, P2 & KR-01\\
-ABB-05 & Fusi data multi-sensor & Aplikasi & P1 & KR-01\\
-ABB-06 & Antarmuka komando-kendali dengan sistem tempur & Aplikasi & P1 & KR-01\\
-ABB-07 & Analitik dan dukungan keputusan & Aplikasi & P1 & KR-01\\
-ABB-08 & Pusat data dan pemulihan bencana aktif-aktif & Teknologi & P3 & KR-01\\
-ABB-09 & \textit{Node} komputasi \textit{edge} & Teknologi & P3 & KR-01\\
-ABB-10 & Komunikasi berlapis PACE & Teknologi & P4 & KR-01\\
-ABB-11 & Jaringan operasional terklasifikasi dan gerbang lintas domain & Teknologi & P5 & KR-03\\*
-ABB-12 & Pusat operasi keamanan & Teknologi & P5 & KR-03\\
+ABB-01 & Layanan identitas dan akses tunggal & Aplikasi & P5 & KR-03\\* \hline
+ABB-02 & Layanan pertukaran data lintas entitas & Aplikasi & P6 & KR-04\\ \hline
+ABB-03 & Portal dan katalog data & Data & P6 & KR-06\\ \hline
+ABB-04 & Gambaran situasi bersama & Aplikasi & P1, P2 & KR-01\\ \hline
+ABB-05 & Fusi data multi-sensor & Aplikasi & P1 & KR-01\\ \hline
+ABB-06 & Antarmuka komando-kendali dengan sistem tempur & Aplikasi & P1 & KR-01\\ \hline
+ABB-07 & Analitik dan dukungan keputusan & Aplikasi & P1 & KR-01\\ \hline
+ABB-08 & Pusat data dan pemulihan bencana aktif-aktif & Teknologi & P3 & KR-01\\ \hline
+ABB-09 & \textit{Node} komputasi \textit{edge} & Teknologi & P3 & KR-01\\ \hline
+ABB-10 & Komunikasi berlapis PACE & Teknologi & P4 & KR-01\\ \hline
+ABB-11 & Jaringan operasional terklasifikasi dan gerbang lintas domain & Teknologi & P5 & KR-03\\* \hline
+ABB-12 & Pusat operasi keamanan & Teknologi & P5 & KR-03\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:III.20} menunjukkan bahwa setiap ABB terhubung dengan pola dan kebutuhan arsitektur referensi. Kedudukan ABB terhadap posisi teknis dan arsitektur turunan ditunjukkan pada Gambar~\ref{fig:III.5}.
+Tabel~\ref{tab:III.20} menunjukkan bahwa setiap ABB terhubung dengan pola dan kebutuhan arsitektur referensi. Kedudukan ABB terhadap posisi teknis dan arsitektur turunan ditunjukkan pada Gambar~\ref{fig:III.6}.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Architecture Building Blocks DERA.png}
-\caption{\textit{Architecture Building Blocks} DERA}
-\label{fig:III.5}
+\includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_ABB_DERA.drawio.png}
+\caption{Architecture Building Blocks DERA}
+\label{fig:III.6}
 \end{figure}
 
-Gambar~\ref{fig:III.5} menunjukkan bahwa ABB DERA tersebar pada domain data, aplikasi, dan teknologi, dan setiap ABB menerapkan satu atau dua pola lintas domain. Posisi teknis membatasi spesifikasi setiap ABB, sedangkan arsitektur turunan, yaitu EA Kemhan RI, EA Mabes TNI, dan EA matra, mewujudkan ABB menjadi \textit{Solution Building Block} (SBB) sesuai kondisi organisasinya.
+Gambar~\ref{fig:III.6} menunjukkan bahwa ABB DERA tersebar pada domain data, aplikasi, dan teknologi, dan setiap ABB menerapkan satu atau dua pola lintas domain. Posisi teknis membatasi spesifikasi setiap ABB, sedangkan arsitektur turunan, yaitu EA Kemhan RI, EA Mabes TNI, dan EA matra, mewujudkan ABB menjadi \textit{Solution Building Block} (SBB) sesuai kondisi organisasinya.
+
+\subsection{Penautan DERA dengan Kebijakan Umum Pertahanan Negara}
+\label{sec:III.4.9}
+
+Penautan menghubungkan pokok kebijakan pertahanan negara dengan komponen DERA yang mendukungnya (KR-05). Seluruh pokok kebijakan diambil dari lampiran Kebijakan Umum Pertahanan Negara 2025–2029 \cite{Perpres111Tahun2025}. Karena lampiran Doktrin Pertahanan Negara tidak dipublikasikan \cite{Permenhan12Tahun2023}, doktrin ditautkan melalui ringkasan Doktrin Sishankamrata dalam lampiran Perpres tersebut. Hasil penautan disajikan pada Tabel~\ref{tab:III.21}. Halaman lampiran Perpres yang dikutip disajikan pada Lampiran E.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.050\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.390\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.203\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.229\linewidth}|}
+\caption{Penautan Pokok Kebijakan Pertahanan dengan Komponen DERA}\label{tab:III.21}\\
+\hline
+\textbf{No.} & \textbf{Pokok Kebijakan (Halaman Lampiran)} & \textbf{Prinsip DERA} & \textbf{Komponen Pendukung}\\ \hline
+\endfirsthead
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{No.} & \textbf{Pokok Kebijakan (Halaman Lampiran)} & \textbf{Prinsip DERA} & \textbf{Komponen Pendukung}\\ \hline
+\endhead
+\centering\arraybackslash 1 & Doktrin Sishankamrata: Pertahanan terintegrasi antara pertahanan militer dan nirmiliter (hlm.~7) & Interoperability & Lapis bersama CRM; P6; ABB-02\\* \hline
+\centering\arraybackslash 2 & Doktrin Sishankamrata: Kewilayahan, yaitu gelar kekuatan di seluruh wilayah sesuai kondisi geografi (hlm.~7) & Availability \& Reliability & P3, P4; ABB-08, ABB-09, ABB-10\\ \hline
+\centering\arraybackslash 3 & Ancaman hibrida, termasuk serangan siber dan gangguan terhadap C6ISR (hlm.~6) & Security by Design; Integrated Command \& Control & Lapis operasional C6ISR CRM; P1, P5; ABB-11, ABB-12\\ \hline
+\centering\arraybackslash 4 & Alpalhankam interoperabel untuk ketiga matra; sistem pertahanan siber terpadu dan pelindungan IIV (hlm.~11 dan 13) & Interoperability; Security by Design & ABB-06, ABB-11, ABB-12\\ \hline
+\centering\arraybackslash 5 & Dukungan data dan informasi; interoperabilitas kementerian/lembaga dalam menghadapi ancaman nonmiliter (hlm.~16 dan 19) & Data as Strategic Asset & DRA; P6; ABB-02, ABB-03\\ \hline
+\centering\arraybackslash 6 & TIK berbasis jejaring dengan interoperabilitas komando dan kendali; komunikasi dan intelijen berbasis satelit; kecerdasan buatan dan \textit{big data} (hlm.~21) & Integrated Command \& Control & P1, P2, P4; ABB-04, ABB-05, ABB-07, ABB-10\\* \hline
+\centering\arraybackslash 7 & Anggaran Alpalhankam yang mengutamakan sustainabilitas, \textit{commonality}, dan interoperabilitas (hlm.~24) & Scalability \& Flexibility; Governance \& Compliance & Katalog ABB yang dapat digunakan ulang\\ \hline
+\end{longtable}
+\endgroup
+
+Tabel~\ref{tab:III.21} menunjukkan bahwa setiap pokok kebijakan yang berkaitan dengan C6ISR dan teknologi informasi didukung oleh minimal satu prinsip dan satu komponen DERA.
 
 \section{Panduan Penerapan DERA}
 \label{sec:III.5}
 
 Panduan penerapan menjelaskan cara organisasi pertahanan menggunakan DERA untuk menyusun arsitektur turunan.
 
-\subsection{Kedudukan DERA dalam Enterprise Continuum dan Architecture Repository}
+\subsection{Kedudukan DERA dalam \textit{Enterprise Continuum} dan \textit{Architecture Repository}}
 \label{sec:III.5.1}
 
-Dalam \textit{Enterprise Continuum}, DERA berada pada tingkat \textit{Industry Architecture}, yaitu arsitektur yang memuat komponen khusus suatu sektor \cite{TOGAF2022}. DERA diselaraskan dengan Arsitektur SPBE Nasional sebagai acuan arsitektur pemerintahan, dan mengarahkan arsitektur organisasi pertahanan pada tingkat \textit{Organization-Specific Architecture}, sebagaimana ditunjukkan pada Gambar~\ref{fig:III.6}.
+Dalam \textit{Enterprise Continuum}, DERA berada pada tingkat \textit{Industry Architecture}, yaitu arsitektur yang memuat komponen khusus suatu sektor \cite{TOGAF2022}. DERA diselaraskan dengan Arsitektur SPBE Nasional sebagai acuan arsitektur pemerintahan, dan mengarahkan arsitektur organisasi pertahanan pada tingkat \textit{Organization-Specific Architecture}, sebagaimana ditunjukkan pada Gambar~\ref{fig:III.7}.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Kedudukan DERA dalam Enterprise Continuum.png}
 \caption{Kedudukan DERA dalam \textit{Enterprise Continuum}}
-\label{fig:III.6}
+\label{fig:III.7}
 \end{figure}
 
-Gambar~\ref{fig:III.6} menunjukkan bahwa satu DERA dapat diturunkan menjadi beberapa arsitektur organisasi, yaitu EA Kemhan RI, EA Mabes TNI, dan EA matra. Dengan demikian, keterpaduan lintas organisasi pertahanan dibangun dari acuan yang sama. Di dalam \textit{Architecture Repository}, komponen DERA disimpan pada kelas yang sesuai, sebagaimana disajikan pada Tabel~\ref{tab:III.21}.
+Gambar~\ref{fig:III.7} menunjukkan bahwa satu DERA dapat diturunkan menjadi beberapa arsitektur organisasi, yaitu EA Kemhan RI, EA Mabes TNI, dan EA matra. Dengan demikian, keterpaduan lintas organisasi pertahanan dibangun dari acuan yang sama. Di dalam \textit{Architecture Repository}, komponen DERA disimpan pada kelas yang sesuai, sebagaimana disajikan pada Tabel~\ref{tab:III.22}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.354\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.615\linewidth}@{}}
-\caption{Penempatan Komponen DERA dalam \textit{Architecture Repository}}\label{tab:III.21}\\
-\toprule
-\textbf{Kelas \textit{Architecture Repository}} & \textbf{Komponen DERA}\\
-\midrule
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.342\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.594\linewidth}|}
+\caption{Penempatan Komponen DERA dalam \textit{Architecture Repository}}\label{tab:III.22}\\
+\hline
+\textbf{Kelas \textit{Architecture Repository}} & \textbf{Komponen DERA}\\ \hline
 \endfirsthead
-\multicolumn{2}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kelas \textit{Architecture Repository}} & \textbf{Komponen DERA}\\
-\midrule
+\multicolumn{2}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kelas \textit{Architecture Repository}} & \textbf{Komponen DERA}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-\textit{Architecture Metamodel} & \textit{Metamodel} dan kosakata DERA\\*
-\textit{Reference Library} & Tujuan strategis, prinsip, CRM, BRA, DRA, ARA, TRA, pola lintas domain, dan katalog ABB\\
-\textit{Standards Library} & Posisi teknis DERA\\
-\textit{Architecture Requirements Repository} & Kebutuhan arsitektur referensi (KR-01 hingga KR-10)\\
-\textit{Governance Repository} & Kriteria kesesuaian, hasil tinjauan kesesuaian, dan catatan dispensasi\\*
-\textit{Architecture Landscape} & Arsitektur turunan setiap organisasi pertahanan\\
+\textit{Architecture Metamodel} & \textit{Metamodel} dan kosakata DERA\\* \hline
+\textit{Reference Library} & Tujuan strategis, prinsip, CRM, BRA, DRA, ARA, TRA, pola lintas domain, dan katalog ABB\\ \hline
+\textit{Standards Library} & Posisi teknis DERA\\ \hline
+\textit{Architecture Requirements Repository} & Kebutuhan arsitektur referensi (KR-01 hingga KR-10)\\ \hline
+\textit{Governance Repository} & Kriteria kesesuaian, hasil tinjauan kesesuaian, dan catatan dispensasi\\* \hline
+\textit{Architecture Landscape} & Arsitektur turunan setiap organisasi pertahanan\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:III.21} menunjukkan bahwa sebagian besar komponen DERA berada pada \textit{Reference Library}, sedangkan posisi teknis berada pada \textit{Standards Library} karena bersifat wajib. Dengan penempatan tersebut, DERA dapat digunakan pada setiap fase ADM tanpa mengubah struktur TOGAF.
+Tabel~\ref{tab:III.22} menunjukkan bahwa sebagian besar komponen DERA berada pada \textit{Reference Library}, sedangkan posisi teknis berada pada \textit{Standards Library} karena bersifat wajib. Dengan penempatan tersebut, DERA dapat digunakan pada setiap fase ADM tanpa mengubah struktur TOGAF.
 
 \subsection{Pemanfaatan DERA pada Fase ADM}
 \label{sec:III.5.2}
 
-DERA digunakan melalui siklus ADM baku tanpa fase tambahan. Titik masuk utamanya adalah langkah \textit{Select Reference Models, Viewpoints, and Tools} pada awal Fase B, C, dan D \cite{TOGAF2022}. Komponen DERA yang digunakan pada setiap fase ditunjukkan pada Gambar~\ref{fig:III.7}.
+DERA digunakan melalui siklus ADM baku tanpa fase tambahan. Titik masuk utamanya adalah langkah \textit{Select Reference Models, Viewpoints, and Tools} pada awal Fase B, C, dan D \cite{TOGAF2022}. Komponen DERA yang digunakan pada setiap fase ditunjukkan pada Gambar~\ref{fig:III.8}.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.94\linewidth,height=0.8\textheight,keepaspectratio]{images/TOGAF_ADM_Standar_dengan_Kotak_DERA.drawio.png}
+\includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/TOGAF_ADM_Standar_dengan_Kotak_DERA.drawio.png}
 \caption{Pemanfaatan DERA pada Siklus ADM}
-\label{fig:III.7}
+\label{fig:III.8}
 \end{figure}
 
-Gambar~\ref{fig:III.7} menunjukkan bahwa setiap fase ADM memiliki komponen DERA sebagai masukannya. Cara pemanfaatan komponen tersebut disajikan pada Tabel~\ref{tab:III.22}.
+Gambar~\ref{fig:III.8} menunjukkan bahwa setiap fase ADM memiliki komponen DERA sebagai masukannya. Cara pemanfaatan komponen tersebut disajikan pada Tabel~\ref{tab:III.23}.
 
-\FloatBarrier % cegah longtable menabrak footer saat ada gambar tertunda
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.236\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.236\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.465\linewidth}@{}}
-\caption{Pemanfaatan DERA pada Fase ADM}\label{tab:III.22}\\
-\toprule
-\textbf{Fase ADM} & \textbf{Komponen DERA} & \textbf{Pemanfaatan}\\
-\midrule
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.228\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.228\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.448\linewidth}|}
+\caption{Pemanfaatan DERA pada Fase ADM}\label{tab:III.23}\\
+\hline
+\textbf{Fase ADM} & \textbf{Komponen DERA} & \textbf{Pemanfaatan}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Fase ADM} & \textbf{Komponen DERA} & \textbf{Pemanfaatan}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Fase ADM} & \textbf{Komponen DERA} & \textbf{Pemanfaatan}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-\textit{Preliminary} & Prinsip, kosakata, \textit{metamodel}, dan tata kelola arsitektur & Menetapkan DERA sebagai acuan, mengadopsi prinsip dan \textit{metamodel}, serta membentuk tata kelola arsitektur.\\*
-A. \textit{Architecture Vision} & Tujuan strategis, CRM, dan KR & Menetapkan ruang lingkup berdasarkan lapis CRM yang sesuai mandat organisasi dan menautkan visi dengan sasaran strategis pertahanan.\\
-B. \textit{Business Architecture} & BRA dan CRM & Menurunkan peta kapabilitas, aliran nilai, dan peran organisasi.\\
-C. \textit{Information Systems Architectures} & DRA dan ARA & Menurunkan area subjek data, klasifikasi data, dan kategori aplikasi.\\
-D. \textit{Technology Architecture} & TRA dan posisi teknis & Menurunkan layanan teknologi dan menerapkan standar wajib.\\
-E. \textit{Opportunities and Solutions} & Pola lintas domain dan ABB & Mewujudkan ABB menjadi SBB dan menyusun paket solusi berdasarkan pola.\\
-F. \textit{Migration Planning} & CRM dan tahapan adopsi & Menetapkan prioritas berdasarkan kapabilitas C6ISR yang paling dibutuhkan dan tahapan adopsi DERA.\\
-G. \textit{Implementation Governance} & Kriteria kesesuaian & Melaksanakan \textit{Architecture Compliance Review} terhadap proyek dan arsitektur turunan.\\
-H. \textit{Architecture Change Management} & Mekanisme penyesuaian & Mengelola perubahan arsitektur turunan dan mengusulkan pemutakhiran DERA.\\*
-\textit{Requirements Management} & KR dan matriks keterlacakan & Mengelola kebutuhan dan menelusurinya ke komponen DERA.\\
+\textit{Preliminary} & Prinsip, kosakata, \textit{metamodel}, dan tata kelola arsitektur & Menetapkan DERA sebagai acuan, mengadopsi prinsip dan \textit{metamodel}, serta membentuk tata kelola arsitektur.\\* \hline
+A. \textit{Architecture Vision} & Tujuan strategis, CRM, dan KR & Menetapkan ruang lingkup berdasarkan lapis CRM yang sesuai mandat organisasi dan menautkan visi dengan sasaran strategis pertahanan.\\ \hline
+B. \textit{Business Architecture} & BRA dan CRM & Menurunkan peta kapabilitas, aliran nilai, dan peran organisasi.\\ \hline
+C. \textit{Information Systems Architectures} & DRA dan ARA & Menurunkan area subjek data, klasifikasi data, dan kategori aplikasi.\\ \hline
+D. \textit{Technology Architecture} & TRA dan posisi teknis & Menurunkan layanan teknologi dan menerapkan standar wajib.\\ \hline
+E. \textit{Opportunities and Solutions} & Pola lintas domain dan ABB & Mewujudkan ABB menjadi SBB dan menyusun paket solusi berdasarkan pola.\\ \hline
+F. \textit{Migration Planning} & CRM dan tahapan adopsi & Menetapkan prioritas berdasarkan kapabilitas C6ISR yang paling dibutuhkan dan tahapan adopsi DERA.\\ \hline
+G. \textit{Implementation Governance} & Kriteria kesesuaian & Melaksanakan \textit{Architecture Compliance Review} terhadap proyek dan arsitektur turunan.\\ \hline
+H. \textit{Architecture Change Management} & Mekanisme penyesuaian & Mengelola perubahan arsitektur turunan dan mengusulkan pemutakhiran DERA.\\* \hline
+\textit{Requirements Management} & KR dan matriks keterlacakan & Mengelola kebutuhan dan menelusurinya ke komponen DERA.\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:III.22} menunjukkan bahwa DERA digunakan pada seluruh fase ADM. Selain itu, pola lintas domain digunakan sejak Fase B hingga D untuk menjaga keterpaduan siklus C6ISR, kemudian menjadi dasar paket solusi pada Fase E. Dengan demikian, keterpaduan C6ISR dicapai melalui model referensi dan pola yang digunakan pada fase ADM baku.
+Tabel~\ref{tab:III.23} menunjukkan bahwa DERA digunakan pada seluruh fase ADM. Selain itu, pola lintas domain digunakan sejak Fase B hingga D untuk menjaga keterpaduan siklus C6ISR, kemudian menjadi dasar paket solusi pada Fase E. Dengan demikian, keterpaduan C6ISR dicapai melalui model referensi dan pola yang digunakan pada fase ADM baku.
 
 \subsection{Mekanisme Adopsi dan Penyesuaian}
 \label{sec:III.5.3}
 
-DERA disesuaikan melalui titik variasi, yaitu bagian yang dapat diubah tanpa melanggar inti arsitektur referensi \cite{Galster2011}. Tingkat keterikatan dan mekanisme penyesuaian setiap komponen disajikan pada Tabel~\ref{tab:III.23}.
+DERA disesuaikan melalui titik variasi, yaitu bagian yang dapat diubah tanpa melanggar inti arsitektur referensi \cite{Galster2011}. Tingkat keterikatan dan mekanisme penyesuaian setiap komponen disajikan pada Tabel~\ref{tab:III.24}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.272\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.166\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.501\linewidth}@{}}
-\caption{Tingkat Keterikatan dan Mekanisme Penyesuaian Komponen DERA}\label{tab:III.23}\\
-\toprule
-\textbf{Komponen} & \textbf{Keterikatan} & \textbf{Mekanisme Penyesuaian}\\
-\midrule
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.262\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.160\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.482\linewidth}|}
+\caption{Tingkat Keterikatan dan Mekanisme Penyesuaian Komponen DERA}\label{tab:III.24}\\
+\hline
+\textbf{Komponen} & \textbf{Keterikatan} & \textbf{Mekanisme Penyesuaian}\\ \hline
 \endfirsthead
-\multicolumn{3}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Komponen} & \textbf{Keterikatan} & \textbf{Mekanisme Penyesuaian}\\
-\midrule
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Komponen} & \textbf{Keterikatan} & \textbf{Mekanisme Penyesuaian}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-Prinsip, kosakata, dan \textit{metamodel} & Wajib & Diadopsi utuh. Prinsip dapat ditambah sesuai mandat organisasi tanpa bertentangan dengan prinsip DERA.\\*
-Posisi teknis dan pola P5 & Wajib & Diterapkan utuh. Penyimpangan hanya diperbolehkan melalui dispensasi yang tercatat.\\
-CRM dan BRA & Disesuaikan & Seleksi lapis dan kapabilitas sesuai mandat, lalu spesialisasi menjadi kapabilitas yang lebih rinci.\\
-DRA, ARA, dan TRA & Disesuaikan & Seleksi area dan kategori yang relevan, perluasan dengan elemen baru yang terlacak ke KR, serta penetapan klasifikasi akhir oleh pemilik data.\\*
-Pola P1–P4, P6, dan ABB & Acuan & Diwujudkan menjadi SBB sesuai kondisi organisasi, teknologi, dan anggaran.\\
+Prinsip, kosakata, dan \textit{metamodel} & Wajib & Diadopsi utuh. Prinsip dapat ditambah sesuai mandat organisasi tanpa bertentangan dengan prinsip DERA.\\* \hline
+Posisi teknis dan pola P5 & Wajib & Diterapkan utuh. Penyimpangan hanya diperbolehkan melalui dispensasi yang tercatat.\\ \hline
+CRM dan BRA & Disesuaikan & Seleksi lapis dan kapabilitas sesuai mandat, lalu spesialisasi menjadi kapabilitas yang lebih rinci.\\ \hline
+DRA, ARA, dan TRA & Disesuaikan & Seleksi area dan kategori yang relevan, perluasan dengan elemen baru yang terlacak ke KR, serta penetapan klasifikasi akhir oleh pemilik data.\\* \hline
+Pola P1–P4, P6, dan ABB & Acuan & Diwujudkan menjadi SBB sesuai kondisi organisasi, teknologi, dan anggaran.\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:III.23} menunjukkan tiga tingkat keterikatan. Komponen wajib menjaga interoperabilitas dan keamanan lintas organisasi. Komponen yang disesuaikan memberi ruang bagi perbedaan mandat, misalnya Kemhan RI yang berfokus pada lapis strategis dan pengelolaan sumber daya, sedangkan matra berfokus pada lapis operasional. Komponen acuan memberi keleluasaan dalam memilih solusi.
+Tabel~\ref{tab:III.24} menunjukkan tiga tingkat keterikatan. Komponen wajib menjaga interoperabilitas dan keamanan lintas organisasi. Komponen yang disesuaikan memberi ruang bagi perbedaan mandat, misalnya Kemhan RI yang berfokus pada lapis strategis dan pengelolaan sumber daya, sedangkan matra berfokus pada lapis operasional. Komponen acuan memberi keleluasaan dalam memilih solusi.
 
 Adopsi DERA dapat dilakukan bertahap sesuai kematangan arsitektur organisasi, sebagai berikut.
 
@@ -863,35 +829,31 @@ Pengalaman penerapan pada arsitektur turunan menjadi umpan balik bagi pemutakhir
 \subsection{Kriteria Kesesuaian Arsitektur}
 \label{sec:III.5.4}
 
-Kriteria kesesuaian digunakan untuk menilai apakah arsitektur turunan telah mengikuti DERA, baik pada tinjauan kesesuaian di Fase G maupun pada demonstrasi di Bab IV. Kriteria tersebut disajikan pada Tabel~\ref{tab:III.24}.
+Kriteria kesesuaian digunakan untuk menilai apakah arsitektur turunan telah mengikuti DERA, baik pada tinjauan kesesuaian di Fase G maupun pada demonstrasi di Bab IV. Kriteria tersebut disajikan pada Tabel~\ref{tab:III.25}.
 
 \begingroup\small\setstretch{1.0}
-\begin{longtable}{@{}>{\raggedright\arraybackslash\hspace{0pt}}p{0.103\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.189\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.467\linewidth}>{\raggedright\arraybackslash\hspace{0pt}}p{0.149\linewidth}@{}}
-\caption{Kriteria Kesesuaian Arsitektur Turunan terhadap DERA}\label{tab:III.24}\\
-\toprule
-\textbf{Kode} & \textbf{Aspek} & \textbf{Kriteria} & \textbf{Sifat}\\
-\midrule
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.099\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.181\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.449\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.143\linewidth}|}
+\caption{Kriteria Kesesuaian Arsitektur Turunan terhadap DERA}\label{tab:III.25}\\
+\hline
+\textbf{Kode} & \textbf{Aspek} & \textbf{Kriteria} & \textbf{Sifat}\\ \hline
 \endfirsthead
-\multicolumn{4}{@{}l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
-\toprule
-\textbf{Kode} & \textbf{Aspek} & \textbf{Kriteria} & \textbf{Sifat}\\
-\midrule
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Kode} & \textbf{Aspek} & \textbf{Kriteria} & \textbf{Sifat}\\ \hline
 \endhead
-\bottomrule
-\endlastfoot
-KK-01 & Prinsip & Arsitektur turunan mengadopsi seluruh prinsip DERA. & Wajib\\*
-KK-02 & Kosakata dan \textit{metamodel} & Elemen dan hubungannya menggunakan istilah dan hubungan \textit{metamodel} DERA. & Wajib\\
-KK-03 & Kapabilitas & Peta kapabilitas dipetakan ke CRM, dan unsur C6ISR yang relevan dengan mandat organisasi terwakili. & Wajib\\
-KK-04 & Data & Setiap entitas data memiliki pemilik, klasifikasi tiga tingkat, dan definisi dalam kamus data. & Wajib\\
-KK-05 & Aplikasi & Aplikasi dikelompokkan sesuai kategori ARA, aplikasi umum SPBE tidak dikembangkan ulang, dan pertukaran data dilakukan melalui layanan integrasi. & Wajib\\
-KK-06 & Teknologi dan keamanan & Domain klasifikasi dipisahkan, dan pertukaran lintas domain dilakukan melalui gerbang lintas domain. & Wajib\\
-KK-07 & Standar & Posisi teknis DERA diterapkan, atau penyimpangannya tercatat sebagai dispensasi. & Wajib\\
-KK-08 & Solusi & ABB diwujudkan menjadi SBB dengan mengacu pada pola lintas domain. & Dianjurkan\\*
-KK-09 & Keterlacakan & Setiap elemen arsitektur turunan dapat ditelusuri ke komponen DERA atau kebutuhan organisasi. & Wajib\\
+KK-01 & Prinsip & Arsitektur turunan mengadopsi seluruh prinsip DERA. & Wajib\\* \hline
+KK-02 & Kosakata dan \textit{metamodel} & Elemen dan hubungannya menggunakan istilah dan hubungan \textit{metamodel} DERA. & Wajib\\ \hline
+KK-03 & Kapabilitas & Peta kapabilitas dipetakan ke CRM, dan unsur C6ISR yang relevan dengan mandat organisasi terwakili. & Wajib\\ \hline
+KK-04 & Data & Setiap entitas data memiliki pemilik, klasifikasi tiga tingkat, dan definisi dalam kamus data. & Wajib\\ \hline
+KK-05 & Aplikasi & Aplikasi dikelompokkan sesuai kategori ARA, aplikasi umum SPBE tidak dikembangkan ulang, dan pertukaran data dilakukan melalui layanan integrasi. & Wajib\\ \hline
+KK-06 & Teknologi dan keamanan & Domain klasifikasi dipisahkan, dan pertukaran lintas domain dilakukan melalui gerbang lintas domain. & Wajib\\ \hline
+KK-07 & Standar & Posisi teknis DERA diterapkan, atau penyimpangannya tercatat sebagai dispensasi. & Wajib\\ \hline
+KK-08 & Solusi & ABB diwujudkan menjadi SBB dengan mengacu pada pola lintas domain. & Dianjurkan\\* \hline
+KK-09 & Keterlacakan & Setiap elemen arsitektur turunan dapat ditelusuri ke komponen DERA atau kebutuhan organisasi. & Wajib\\ \hline
 \end{longtable}
 \endgroup
 
-Hasil pemeriksaan kriteria pada Tabel~\ref{tab:III.24} menentukan tingkat kesesuaian arsitektur turunan. Tingkat kesesuaian disederhanakan dari enam tingkat kesesuaian arsitektur pada TOGAF \cite{TOGAF2022} menjadi empat tingkat berikut.
+Hasil pemeriksaan kriteria pada Tabel~\ref{tab:III.25} menentukan tingkat kesesuaian arsitektur turunan. Tingkat kesesuaian disederhanakan dari enam tingkat kesesuaian arsitektur pada TOGAF \cite{TOGAF2022} menjadi empat tingkat berikut.
 
 \begin{enumerate}[label=\arabic*.]
 \item Sesuai penuh, yaitu seluruh kriteria wajib dan anjuran terpenuhi.

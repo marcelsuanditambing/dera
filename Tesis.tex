@@ -160,6 +160,12 @@
   december     = {Desember},
 }
 
+% --- Regulasi (entri dengan field shorthand) disitasi dengan labelnya,
+%     mis. (Permenhan 30/2025), bukan (Kementerian Pertahanan RI 2025a).
+%     Di Daftar Pustaka tetap ditulis lengkap tanpa label dan tanpa huruf a/b.
+\renewbibmacro*{cite:shorthand}{\printtext[bibhyperref]{\printfield{shorthand}}}
+\AtEveryBibitem{\iffieldundef{shorthand}{}{\clearfield{extradate}}\clearfield{shorthand}}
+
 % --- ubah format sitasi menjadi (Author Year) ---
 \let\oldcite\cite
 \renewcommand{\cite}{\parencite}
@@ -396,6 +402,7 @@
 
 
 \input{6 Daftar Isi.tex}
+\input{6a Daftar Lampiran.tex}
 \input{7 Daftar Gambar.tex}
 \input{8 Daftar Tabel.tex}
 % \input{9 Daftar Persamaan.tex} % docx tidak memuat persamaan
@@ -422,7 +429,7 @@
 \input{Bab IV - Implementasi.tex}
 
 \input{Bab V - Evaluasi.tex}
-% Bab VI (Kesimpulan dan Saran) belum ada di docx
+\input{Bab VI - Kesimpulan dan Saran.tex}
 
 
 % ==========================================
@@ -445,8 +452,7 @@
 \addtocontents{toc}{\protect\renewcommand{\protect\cftchappresnum}{}}
 \addtocontents{toc}{\protect\settowidth{\protect\cftchapnumwidth}{A\quad}}
 
-% \input{Lampiran-A.tex} % lampiran instrumen evaluasi menyusul
-% \input{Lampiran-B.tex}
+\input{Lampiran.tex}
 \end{appendices}
 \backmatter
 
