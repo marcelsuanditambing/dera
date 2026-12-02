@@ -1,10 +1,17 @@
 \cleardoublepage
-% Judul ditulis langsung dalam huruf kapital (tanpa \MakeUppercase) karena
-% \MakeUppercase pada judul tocloft memicu error "Missing \endcsname inserted"
-% di MiKTeX/LaTeX terbaru.
-\renewcommand{\listfigurename}{DAFTAR GAMBAR}
-\renewcommand{\cftloftitlefont}{\hfill\large\bfseries}
-\renewcommand{\cftafterloftitle}{\hfill}
+% Judul dibuat manual dan diratakan tengah (sama seperti Daftar Isi).
+% Judul bawaan tocloft dengan \hfill sempat tampil rata kanan di MiKTeX,
+% dan \MakeUppercase pada judul tocloft memicu error "Missing \endcsname inserted".
 \phantomsection
 \addcontentsline{toc}{chapter}{DAFTAR GAMBAR}
-\listoffigures
+\vspace{2cm}
+\begin{center}
+      {\fontsize{14}{16.8}\selectfont\textbf{DAFTAR GAMBAR}}\\[1em]
+\end{center}
+\vspace{1em}
+
+{\singlespacing\setlength{\parskip}{0pt}
+      \makeatletter
+     \@starttoc{lof}
+      \makeatother
+}

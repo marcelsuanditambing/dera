@@ -108,6 +108,19 @@
 
 \setmainfont{Times New Roman} % set main font to Times New Roman
 \onehalfspacing % spasi 1.5
+% Halaman tidak dipaksa rata bawah: mencegah celah lebar setelah tabel/gambar
+% (book bolak-balik memakai \flushbottom yang meregangkan spasi vertikal).
+\raggedbottom
+% Jarak sebelum/sesudah tabel panjang setara satu jarak antarparagraf
+\setlength{\LTpre}{12pt}
+\setlength{\LTpost}{0pt}
+% Halaman khusus gambar: gambar disusun dari atas dengan jarak tetap,
+% bukan disebar merata sehingga muncul celah lebar di antaranya
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{24pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
 
 % --- Bibliography menggunakan BibLaTeX dengan gaya Chicago ---
 \usepackage[
@@ -224,6 +237,9 @@
 \setlength{\cftsubsecnumwidth}{3.2em} % 3.2
 \setlength{\cftsubsubsecindent}{7.6em} % 8.2
 \setlength{\cftsubsubsecnumwidth}{3.2em} % 3.2
+% Lebar nomor di Daftar Gambar/Tabel agar "III.10" tidak menempel ke judul
+\setlength{\cftfignumwidth}{4em}
+\setlength{\cfttabnumwidth}{4em}
 
 % --- Ubah nama bulan ke Bahasa Indonesia ---
 \renewcommand*{\DTMbahasaimonthname}[1]{%
