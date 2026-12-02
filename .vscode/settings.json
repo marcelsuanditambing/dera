@@ -40,7 +40,7 @@
   "latex-workshop.latex.rootFile": "Tesis.tex",
   "latex-workshop.latex.recipe.default": "first",
   "latex-workshop.latex.autoClean.run": "never",
-  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.autoBuild.run": "never",
   "latex-workshop.view.pdf.viewer": "tab",
   "latex-workshop.latex.clean.method": "glob"
 }
