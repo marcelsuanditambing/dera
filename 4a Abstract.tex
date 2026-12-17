@@ -1,5 +1,5 @@
-% ABSTRACT (template Mei 2019). Belum dipakai: \input dikomentari di Tesis.tex
-% sampai judul bahasa Inggris dan abstrak final tersedia.
+% ABSTRACT (template Mei 2019): judul kapital 14 pt tebal miring, "By" tebal
+% miring, isi 12 pt miring spasi 1, kata kunci berjarak dua spasi.
 \chapter*{\textit{ABSTRACT}}
 \addcontentsline{toc}{chapter}{\textit{ABSTRACT}}
 
@@ -7,7 +7,7 @@
 \singlespacing
 {\fontsize{14}{16}\selectfont\bfseries\itshape \MakeUppercase{\judulInggris}\par}
 \vspace{\baselineskip}
-\textit{By}\par
+\textbf{\textit{By}}\par
 {\fontsize{14}{16}\selectfont\bfseries Marcel Suandi Tambing\\
 NIM: 23524316\\
 \textit{(Master's Program in Informatics)}\par}
@@ -18,8 +18,14 @@ NIM: 23524316\\
 \begin{spacing}{1.0}
 \setlength{\parskip}{\baselineskip}
 \itshape
-% Isi ABSTRACT menyusul.
+The digital transformation of the Ministry of Defense of the Republic of Indonesia (Kemhan RI) must align with the Electronic-Based Government System (SPBE) Architecture and the direction of Digital Government while meeting operational defense capability needs. However, systems within Kemhan RI are still developed separately (in silos), and Enterprise Architectures (EA) developed separately by each defense organization risk moving these silos to the architecture level. Existing references, such as DoDAF, NAF, the NATO C3 Taxonomy, and TOGAF, do not yet provide defense content aligned with Indonesian regulations.
+
+This research uses the Design Science Research Methodology (DSRM) to design a C6ISR-based (Command, Control, Communications, Computers, Cyber-Defense, Combat Systems, Intelligence, Surveillance, and Reconnaissance) defense reference architecture, called the Defense Enterprise Reference Architecture (DERA), based on ten requirements derived from nine defense domain characteristics, national regulations, and best practices. DERA consists of a foundation containing strategic goals, nine principles, and a vocabulary; reference models containing a five-layer C6ISR-based Capability Reference Model (CRM), reference architectures for four domains, six cross-domain patterns, technical positions, and twelve Architecture Building Blocks (ABB); and application guidance within the TOGAF Architecture Development Method (ADM) with conformance criteria.
+
+DERA was demonstrated at Kemhan RI through TOGAF ADM from the Preliminary Phase to the Migration Planning Phase without modifying its phases. The result is an EA of Kemhan RI that includes a Digital Transformation Office (DTO), Defense One Data (Satu Data Pertahanan), a Defense Integration Platform, and active-active data centers, while 27 gaps are addressed in seven work packages and a 2026–2030 roadmap. Nine of the twelve ABBs are realized as Solution Building Blocks.
+
+The analytical evaluation shows 100\% completeness, consistency increasing from 91\% to 100\% after corrections, and 100\% traceability. Five experts gave average ratings of 4.20 for reusability and 4.00 for adaptability, both in the high category, while the comparative evaluation shows that 70\% of the Kemhan RI EA outputs draw content from DERA, with a rubric score of 12 compared to 6 without DERA. These results show that DERA meets all six evaluation criteria and can be applied to develop the Kemhan RI EA through TOGAF ADM.
 
 \vspace{\baselineskip}
-\noindent\textup{Keywords:} % kata kunci menyusul
+\noindent Keywords: Reference Architecture, C6ISR, Enterprise Architecture, Ministry of Defense, TOGAF ADM
 \end{spacing}
