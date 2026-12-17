@@ -26,7 +26,7 @@
 %
 % Catatan:
 % - Pastikan Anda telah menginstal paket-paket LaTeX yang diperlukan, termasuk
-%   biblatex-chicago dan fontspec.
+%   biblatex (gaya authoryear bawaan) dan fontspec.
 % - Gunakan editor LaTeX yang mendukung XeLaTeX, seperti TeXstudio, Overleaf, atau lainnya.
 % - Jika meenggunakan Visual Studio Code sebagai editor, pastikan mengatur "latex-workshop.latex.tools" dan
 %   "latex-workshop.latex.recipes" untuk mendukung XeLaTeX dan Biber dengan cara menambahkan konfigurasi berikut:
@@ -60,8 +60,8 @@
 %           ]
 %       }
 %   ]
-% - Untuk referensi lebih lanjut tentang penggunaan BibLaTeX dengan gaya Chicago, silakan merujuk ke dokumentasi resmi BibLaTeX.
-%   https://ctan.org/pkg/biblatex-chicago
+% - Gaya daftar pustaka disesuaikan dengan CSL "Institut Teknologi Bandung - Sekolah Pascasarjana";
+%   dokumentasi BibLaTeX: https://ctan.org/pkg/biblatex
 % - Untuk referensi lebih lanjut tentang penggunaan XeLaTeX dan fontspec, silakan merujuk ke dokumentasi resmi fontspec.
 %   https://ctan.org/pkg/fontspec
 % - Selamat menyusun dokumen tesis Anda!
@@ -122,14 +122,26 @@
 \setlength{\@fpbot}{0pt plus 1fil}
 \makeatother
 
-% --- Bibliography menggunakan BibLaTeX dengan gaya Chicago ---
+% --- Bibliography: gaya penulis-tahun Sekolah Pascasarjana ITB ---
+%     Mengikuti CSL "Institut Teknologi Bandung - Sekolah Pascasarjana" yang
+%     ditunjuk Juknis Tesis Mei 2019: sitasi (Penulis, Tahun), "dkk." mulai
+%     tiga penulis; daftar pustaka "Nama, I., dan Nama, I. (Tahun): Judul, ...".
 \usepackage[
     backend=biber,
-    authordate,
-    ibidtracker=false, % gaya author-date tidak memakai "ibid."
+    style=authoryear,
+    maxcitenames=2,  % tiga penulis atau lebih -> "dkk."
+    mincitenames=1,
+    maxbibnames=99,  % daftar pustaka memuat semua penulis
+    giveninits=true, % nama depan disingkat
+    uniquename=false,
+    uniquelist=false,
+    dashed=false,    % penulis yang sama ditulis ulang, bukan garis
+    mergedate=compact,
+    sorting=nyt,
+    urldate=long,    % "Diunduh pada tanggal 1 Desember 2026"
     language=english,
     autolang=other
-]{biblatex-chicago}
+]{biblatex}
 \addbibresource{daftar-pustaka.bib}
 
 % --- Tata letak: cegah baris melampaui margin kanan ---
@@ -140,11 +152,19 @@
 \setcounter{biburlucpenalty}{8000}
 % Daftar pustaka rata kiri agar URL panjang tidak membuat spasi renggang
 \appto{\bibsetup}{\raggedright}
+% Spasi 1, tanpa jarak antarentri, menggantung 1,27 cm (Juknis Mei 2019)
+\setlength{\bibitemsep}{0pt}
+\setlength{\bibhang}{1.27cm}
+\appto{\bibsetup}{\singlespacing}
+% URL ditulis dengan huruf biasa, bukan huruf mesin ketik
+\AtBeginBibliography{\urlstyle{same}}
+% Jenis laporan bawaan biblatex ("tech. rep.") tidak ditulis, sesuai CSL ITB-SPs
+\AtEveryBibitem{\iffieldequalstr{type}{techreport}{\clearfield{type}}{}}
 
 % --- Terjemahan istilah daftar pustaka ke Bahasa Indonesia ---
 \DefineBibliographyStrings{english}{
   and          = {dan},
-  andothers    = {dkk.},
+  andothers    = {dkk\adddot},
   editor       = {penyunting},
   editors      = {penyunting},
   translator   = {penerjemah},
@@ -152,13 +172,13 @@
   bytranslator = {diterjemahkan oleh},
   in           = {dalam},
   edition      = {edisi},
-  pages        = {hal.},
-  page         = {hal.},
-  volume       = {vol.},
-  number       = {no.},
-  urlseen      = {diakses pada},
+  pages        = {hal\adddot},
+  page         = {hal\adddot},
+  volume       = {vol\adddot},
+  number       = {no\adddot},
+  urlseen      = {Diunduh pada tanggal},
   url          = {tautan},
-  nodate       = {t.t.},
+  nodate       = {t\adddot t\adddot},
   january      = {Januari},
   february     = {Februari},
   march        = {Maret},
@@ -172,19 +192,87 @@
   november     = {November},
   december     = {Desember},
 }
+% Tanggal ditulis "1 Desember 2026"
+\DefineBibliographyExtras{english}{%
+  \protected\def\mkbibdatelong#1#2#3{%
+    \iffieldundef{#3}{}{\stripzeros{\thefield{#3}}\addnbspace}%
+    \iffieldundef{#2}{}{\mkbibmonth{\thefield{#2}}\iffieldundef{#1}{}{\space}}%
+    \iffieldbibstring{#1}{\bibstring{\thefield{#1}}}{\stripzeros{\thefield{#1}}}}%
+}
+
+% --- Sitasi: (Penulis, Tahun); beberapa rujukan dipisah titik koma ---
+\DeclareDelimFormat{nameyeardelim}{\addcomma\space}
+\DeclareDelimFormat[textcite]{nameyeardelim}{\addspace}
+
+% --- Daftar pustaka ---
+% Semua nama dibalik: "Angelov, S., Grefen, P., dan Greefhorst, D."
+\DeclareNameAlias{sortname}{family-given}
+% Tahun dalam kurung diikuti titik dua: "Angelov, S. (2009): Judul"
+\renewcommand*{\labelnamepunct}{\addcolon\space}
+% Unsur entri dipisah koma; titik hanya di akhir entri
+\renewcommand*{\newunitpunct}{\addcomma\space}
+% Judul artikel, makalah, bab, dan laman tanpa tanda kutip;
+% judul buku, laporan, dan tesis miring
+\DeclareFieldFormat{title}{\mkbibemph{#1}}
+\DeclareFieldFormat[article,inproceedings,incollection,inbook,online,misc]{title}{#1}
+% Jurnal: nama miring, volume tebal, nomor dalam kurung -> Jurnal, 30(1), 47-70
+\DeclareFieldFormat[article]{volume}{\mkbibbold{#1}}
+\DeclareFieldFormat[article]{number}{\mkbibparens{#1}}
+\renewbibmacro*{volume+number+eid}{%
+  \printfield{volume}%
+  \setunit*{}%
+  \printfield{number}%
+  \setunit{\addcomma\space}%
+  \printfield{eid}}
+\renewbibmacro*{journal+issuetitle}{%
+  \usebibmacro{journal}%
+  \setunit*{\addcomma\space}%
+  \usebibmacro{volume+number+eid}%
+  \newunit}
+\DeclareFieldFormat{pages}{#1}
+% "dalam" hanya untuk bab buku
+\renewbibmacro*{in:}{%
+  \ifboolexpr{test {\ifentrytype{incollection}} or test {\ifentrytype{inbook}}}
+    {\bibstring{in}\space}
+    {}}
+% Penerbit lalu kota: "Oxford Press, Oxford"
+\renewbibmacro*{publisher+location+date}{%
+  \printlist{publisher}%
+  \setunit*{\addcomma\space}%
+  \printlist{location}%
+  \newunit}
+\renewbibmacro*{institution+location+date}{%
+  \printlist{institution}%
+  \setunit*{\addcomma\space}%
+  \printlist{location}%
+  \newunit}
+\renewbibmacro*{organization+location+date}{%
+  \printlist{organization}%
+  \setunit*{\addcomma\space}%
+  \printlist{location}%
+  \newunit}
+% Tautan: "diperoleh melalui situs internet: URL. Diunduh pada tanggal ..."
+% DOI ditulis https://doi.org/...; bila ada DOI, URL tidak ditulis lagi
+\DeclareFieldFormat{url}{diperoleh melalui situs internet: \url{#1}}
+\DeclareFieldFormat{urldate}{\bibstring{urlseen}\space#1}
+\DeclareFieldFormat{doi}{\url{https://doi.org/#1}}
+\renewbibmacro*{url+urldate}{%
+  \usebibmacro{url}%
+  \iffieldundef{urlyear}
+    {}
+    {\setunit{\adddot\space}%
+     \usebibmacro{urldate}}}
+\AtEveryBibitem{\iffieldundef{doi}{}{\clearfield{url}\clearfield{urlyear}}}
 
 % --- Regulasi (entri dengan field shorthand) disitasi dengan labelnya,
-%     mis. (Permenhan 30/2025), bukan (Kementerian Pertahanan RI 2025a).
+%     mis. (Permenhan 30/2025), bukan (Kementerian Pertahanan RI, 2025a).
 %     Di Daftar Pustaka tetap ditulis lengkap tanpa label dan tanpa huruf a/b.
 \renewbibmacro*{cite:shorthand}{\printtext[bibhyperref]{\printfield{shorthand}}}
 \AtEveryBibitem{\iffieldundef{shorthand}{}{\clearfield{extradate}}\clearfield{shorthand}}
 
-% --- ubah format sitasi menjadi (Author Year) ---
+% --- ubah format sitasi menjadi (Penulis, Tahun) ---
 \let\oldcite\cite
 \renewcommand{\cite}{\parencite}
-
-% --- hilangkan koma sebelum 'dan' pada daftar pustaka ---
-\renewcommand*{\finalandcomma}{} 
 
 % --- hyperlinks setup ---
 \hypersetup{
@@ -226,20 +314,29 @@
 \makeatother
 
 \renewcommand \cftchapdotsep{4.5} % Atur jarak titik-titik pada daftar isi
+\renewcommand \cftsecdotsep{4.5}
+\renewcommand \cftsubsecdotsep{4.5}
+\renewcommand \cftsubsubsecdotsep{4.5}
 
-%\cftsetrmarg{4em}  % agar judul subbab tidak mepet ke nomor halaman di daftar isi (optional)
-% -- Atur indentasi judul bab, subbab, dan subsubbab di daftar isi ---
+% -- Daftar Isi mengikuti template Mei 2019: "Bab I    Pendahuluan",
+%    nomor anak bab sejajar dengan awal judul bab di atasnya ---
 \setlength{\cftchapindent}{0em}
-\setlength{\cftchapnumwidth}{4.4em}
-\setlength{\cftsecindent}{1.6em} % 2.2
-\setlength{\cftsecnumwidth}{2.8em} % 2.8
-\setlength{\cftsubsecindent}{4.4em} % 5 cftsubsecindent = cftsecindent + cftsecnumwidth, agar nomor subbab sejajar dengan nomor bab di daftar isi
-\setlength{\cftsubsecnumwidth}{3.2em} % 3.2
-\setlength{\cftsubsubsecindent}{7.6em} % 8.2
-\setlength{\cftsubsubsecnumwidth}{3.2em} % 3.2
-% Lebar nomor di Daftar Gambar/Tabel agar "III.10" tidak menempel ke judul
-\setlength{\cftfignumwidth}{4em}
-\setlength{\cfttabnumwidth}{4em}
+\setlength{\cftchapnumwidth}{4.2em}
+\setlength{\cftsecindent}{4.2em}
+\setlength{\cftsecnumwidth}{3.0em}
+\setlength{\cftsubsecindent}{7.2em}
+\setlength{\cftsubsecnumwidth}{3.8em}
+\setlength{\cftsubsubsecindent}{11.0em}
+\setlength{\cftsubsubsecnumwidth}{4.6em}
+% Daftar Gambar/Tabel: entri diawali "Gambar II.1" / "Tabel II.1"
+\renewcommand{\cftfigpresnum}{Gambar~}
+\renewcommand{\cfttabpresnum}{Tabel~}
+\setlength{\cftfigindent}{0em}
+\setlength{\cfttabindent}{0em}
+\setlength{\cftfignumwidth}{6.6em}
+\setlength{\cfttabnumwidth}{6.0em}
+\renewcommand \cftfigdotsep{4.5}
+\renewcommand \cfttabdotsep{4.5}
 
 % --- Ubah nama bulan ke Bahasa Indonesia ---
 \renewcommand*{\DTMbahasaimonthname}[1]{%
@@ -259,13 +356,17 @@
   \fi
 }
 
-% --- Atur margin halaman untuk single-sided format (satu muka) ---
+% --- Margin bolak-balik (Juknis Mei 2019): halaman ganjil kiri 4 cm,
+%     halaman genap kanan 4 cm; atas dan bawah 3 cm; nomor halaman
+%     1,5 cm dari tepi bawah kertas ---
 \geometry{
+      twoside,
       a4paper,
       inner=4cm,
       outer=3cm,
       top=3cm,
-      bottom=3cm
+      bottom=3cm,
+      footskip=1.5cm
 }
 
 % --- LISTINGS STYLE FOR PYTHON CODE ---
@@ -302,13 +403,17 @@
 % --- FORMAT TAMPILAN JUDUL BAB, SUBBAB, JUDUL GAMBAR DAN TABEL ---
 \setcounter{tocdepth}{4} % kedalaman daftar isi sampai subsubbab
 \setcounter{secnumdepth}{4} % kedalaman penomoran sampai subsubbab
-% --- Judul Bab ---
-\titleformat{\chapter}[display]
-      {\centering\normalfont\large\bfseries} % Commands for the entire chapter title
-      {\MakeUppercase \chaptertitlename\ \thechapter}{0pt}{\large} % Chapter number format
-      \renewcommand\thechapter{\Roman{chapter}}
+% --- Judul Bab (Juknis Mei 2019): "Bab I    Pendahuluan" dalam satu baris,
+%     14 pt tebal di tengah, spasi 1,5, tepat di batas atas halaman.
+%     Judul bagian awal (ABSTRAK, DAFTAR ISI, ...) memakai format yang sama.
+\titleformat{\chapter}[block]
+      {\centering\normalfont\fontsize{14}{21}\selectfont\bfseries}
+      {\chaptertitlename\ \thechapter\hspace{1em}}{0pt}{}
+\renewcommand\thechapter{\Roman{chapter}}
 % --- Atur spasi sebelum dan sesudah judul bab/chapter ---  
-\titlespacing{\chapter}{0pt}{0pt}{5pt}
+% Nilai negatif menghapus jarak bawaan titlesec (topskip + parskip + strut)
+% sehingga judul bab tepat di batas atas 3 cm.
+\titlespacing*{\chapter}{0pt}{-36pt}{6pt}
 \titlespacing{\section}{0pt}{6pt}{6pt}
 \titlespacing{\subsection}{0pt}{6pt}{6pt}
 \titlespacing{\subsubsection}{0pt}{6pt}{6pt}
@@ -342,8 +447,12 @@
   objectset=centering, 
   captionskip=6pt
 } 
-% --- Tabel hasil konversi docx: isi \small, judul tetap ukuran normal ---
-\captionsetup[table]{justification=raggedright,singlelinecheck=false,font=normalsize}
+% --- Judul tabel (Juknis Mei 2019): judul satu baris di tengah, judul
+%     panjang rata kiri-kanan dan menggantung; isi tabel 12 pt spasi 1 ---
+\captionsetup[table]{justification=justified,singlelinecheck=true,font=normalsize}
+\setlength{\LTcapwidth}{\textwidth}
+% --- Judul gambar dan tabel spasi 1 ---
+\captionsetup{font={stretch=1}}
 % --- Listing ---
 \captionsetup[lstlisting]{
   labelsep=space, 
@@ -365,6 +474,11 @@
   capposition=top
 }
 
+% --- Paragraf tidak dimulai dengan satu baris di dasar halaman dan baris
+%     terakhirnya tidak sendirian di halaman baru (Juknis Mei 2019) ---
+\clubpenalty=10000
+\widowpenalty=10000
+
 % --- Atur indentasi paragraf ---
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{12pt plus 2pt minus 1pt}
@@ -372,8 +486,11 @@
 \setlist[enumerate]{nosep, topsep=-10pt} % mengurangi spasi antar item dan atas bawah daftar
 \setlist[itemize]{nosep, topsep=-10pt} % mengurangi spasi antar item dan atas bawah daftar
 
-\renewcommand{\cftchappresnum}{BAB~}
-\settowidth{\cftchapnumwidth}{BAB~12\quad}
+\renewcommand{\cftchappresnum}{Bab~}
+
+% --- Judul Inggris (dipakai di ABSTRACT dan Pedoman Penggunaan Tesis).
+%     SEMENTARA: diambil dari ABSTRACT di Abstrak_revisi_lacak.docx; ganti di sini bila sudah final.
+\newcommand{\judulInggris}{Design of a C6ISR-Based Defense Reference Architecture and Its Application to the Ministry of Defense of the Republic of Indonesia}
 
 
 
@@ -386,36 +503,29 @@
 % HALAMAN AWAL (FRONTMATTER)
 % ==========================================
 \frontmatter
-% --- Atur format daftar isi untuk bagian frontmatter ---
+% --- Daftar Isi: semua entri huruf biasa (tidak tebal), sesuai template Mei 2019 ---
 \addtocontents{toc}{\protect\setlength{\cftbeforechapskip}{0pt}}
-\addtocontents{toc}{\protect\renewcommand{\protect\cftchapfont}{\protect\normalfont}}
-\addtocontents{toc}{\protect\renewcommand{\protect\cftchappagefont}{\protect\normalfont}}
+\renewcommand{\cftchapfont}{\normalfont}
+\renewcommand{\cftchappagefont}{\normalfont}
 \renewcommand{\cftchapleader}{\cftdotfill{\cftchapdotsep}}
 
-
 % ==========================================
-
+% Urutan bagian awal mengikuti template Mei 2019. Halaman judul tidak
+% bernomor dan tidak dihitung; nomor romawi dimulai dari ABSTRAK (i).
 \input{1 Halaman Judul.tex}
-\input{2 Lembar Pengesahan.tex}
-\input{3 Pernyataan Orisinalitas.tex}
-\input{3a Pernyataan Penggunaan AI.tex}
+\thispagestyle{empty}\null
+\cleardoublepage
+\pagenumbering{roman}
+
 \input{4 Abstrak.tex}
-% \input{5 Kata Pengantar.tex} % Kata Pengantar di docx masih kosong
+% \input{4a Abstract.tex} % ABSTRACT: menunggu judul bahasa Inggris dan abstrak final
+\input{2 Lembar Pengesahan.tex}
+\input{2a Pedoman Penggunaan Tesis.tex}
+% \input{3 Pernyataan Orisinalitas.tex} % tidak dipakai (template Mei 2019)
+% \input{3a Pernyataan Penggunaan AI.tex} % tidak dipakai (template Mei 2019)
+% \input{5a Halaman Peruntukan.tex} % opsional, belum dipakai
+% \input{5 Kata Pengantar.tex} % isi menyusul
 % ==========================================
-% --- Atur margin halaman untuk double-sided format (bolak-balik) ---
-% --- Comment baris di bawah ini jika ingin tetap menggunakan single-sided format ---
-% --- atau pindahkan ke bagian setelah \mainmatter jika hanya ingin halaman utama saja yang bolak-balik ---
-
-\newgeometry{
-      twoside,
-      a4paper,
-      inner=4cm,
-      outer=3cm,
-      top=3cm,
-      bottom=3cm
-}
-% ==========================================
-
 
 \input{6 Daftar Isi.tex}
 \input{6a Daftar Lampiran.tex}
@@ -431,11 +541,8 @@
 % BAGIAN UTAMA DOKUMEN
 % ==========================================
 \mainmatter
-% --- Atur format daftar isi untuk bagian mainmatter ---
-\addtocontents{toc}{\protect\setlength{\cftbeforechapskip}{10pt}}
-\addtocontents{toc}{\protect\renewcommand{\protect\cftchapfont}{\protect\bfseries}}
-\addtocontents{toc}{\protect\renewcommand{\protect\cftchappagefont}{\protect\bfseries}}
-\renewcommand{\cftchapleader}{\bfseries\cftdotfill{\cftchapdotsep}}
+% --- Daftar Isi: satu baris kosong sebelum setiap bab ---
+\addtocontents{toc}{\protect\setlength{\cftbeforechapskip}{12pt}}
 % ==========================================
 
 \input{Bab I - Pendahuluan.tex}
@@ -452,24 +559,41 @@
 % DAFTAR PUSTAKA
 % ==========================================
 \cleardoublepage
-\printbibliography[title={DAFTAR PUSTAKA}]
+\printbibliography[heading=bibintoc,title={DAFTAR PUSTAKA}]
 
 % ==========================================
-% LAMPIRAN (optional)
+% LAMPIRAN (Juknis Mei 2019)
+% - didahului satu halaman berisi "LAMPIRAN" di tengah halaman;
+% - Daftar Isi hanya memuat entri LAMPIRAN, rinciannya di Daftar Lampiran;
+% - judul "Lampiran A Judul" rata kiri 12 pt tebal, setiap lampiran di
+%   halaman baru (tidak harus halaman ganjil); anak lampiran "E1.".
 % ==========================================
+\cleardoublepage
+\phantomsection
+\addcontentsline{toc}{chapter}{LAMPIRAN}
+\thispagestyle{plain}
+\vspace*{\fill}
+\begin{center}
+  {\fontsize{14}{17}\selectfont\bfseries LAMPIRAN}
+\end{center}
+\vspace*{\fill}
+\cleardoublepage
+
 \appendix
-%\renewcommand{\cftchappresnum}{}%
-%\settowidth{\cftchapnumwidth}{A\quad}
-% Uncomment baris di bawah ini jika ada lampiran
-\begin{appendices}
-  %\makeatletter 
-  %\renewcommand{\thechapter}{\@Alph\c@chapter} 
-  %\makeatother
-\addtocontents{toc}{\protect\renewcommand{\protect\cftchappresnum}{}}
-\addtocontents{toc}{\protect\settowidth{\protect\cftchapnumwidth}{A\quad}}
+\addtocontents{toc}{\protect\setcounter{tocdepth}{-1}}
+\makeatletter
+\@openrightfalse
+\makeatother
+\titleformat{\chapter}[block]
+      {\raggedright\normalfont\normalsize\bfseries}
+      {\appendixname\ \thechapter\hspace{0.5em}}{0pt}{}
+\titlespacing*{\chapter}{0pt}{-30pt}{6pt}
+\renewcommand{\thesection}{\thechapter\arabic{section}}
+\titleformat{\section}
+	{\normalfont\bfseries}
+	{\thesection.}{0.5em}{}
 
 \input{Lampiran.tex}
-\end{appendices}
 \backmatter
 
 \end{document}

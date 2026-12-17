@@ -1,19 +1,24 @@
-\cleardoublepage
-\phantomsection
+\chapter*{DAFTAR LAMPIRAN}
 \addcontentsline{toc}{chapter}{DAFTAR LAMPIRAN}
-\vspace{2cm}
-\begin{center}
-      {\fontsize{14}{16.8}\selectfont\textbf{DAFTAR LAMPIRAN}}\\[1em]
-\end{center}
-\vspace{1em}
 
-% Nomor halaman diambil otomatis dari label app:A, app:B, ... di Lampiran.tex
-{\singlespacing\setlength{\parskip}{8pt}
-\noindent\hangindent=2.4cm\makebox[2.4cm][l]{Lampiran A}Surat Izin Penelitian dan Ringkasan Data \dotfill\ \pageref{app:A}\par
-\noindent\hangindent=2.4cm\makebox[2.4cm][l]{Lampiran B}Instrumen dan Rekapitulasi Penilaian Pakar \dotfill\ \pageref{app:B}\par
-\noindent\hangindent=2.4cm\makebox[2.4cm][l]{Lampiran C}Daftar Periksa Konsistensi \dotfill\ \pageref{app:C}\par
-\noindent\hangindent=2.4cm\makebox[2.4cm][l]{Lampiran D}Rubrik Evaluasi Komparatif \dotfill\ \pageref{app:D}\par
-\noindent\hangindent=2.4cm\makebox[2.4cm][l]{Lampiran E}Halaman Regulasi yang Dikutip \dotfill\ \pageref{app:E}\par
-\noindent\hangindent=2.4cm\makebox[2.4cm][l]{Lampiran F}Dasar Penilaian Acuan Arsitektur Referensi \dotfill\ \pageref{app:F}\par
-\noindent\hangindent=2.4cm\makebox[2.4cm][l]{Lampiran G}Matriks Keterlacakan Tingkat Elemen \dotfill\ \pageref{app:G}\par
+% Daftar Lampiran (template Mei 2019): spasi 1, tanpa jarak antarentri;
+% anak lampiran ikut didaftar. Nomor halaman diambil otomatis dari label
+% app:A, app:B, ... dan sec:E.1, ... di Lampiran.tex.
+\makeatletter
+\newcommand{\entrilampiran}[3]{\@dottedtocline{1}{0pt}{2.4cm}{\numberline{Lampiran #1}#2}{\pageref{#3}}}
+\newcommand{\entrianaklampiran}[3]{\@dottedtocline{2}{2.4cm}{1cm}{\numberline{#1}#2}{\pageref{#3}}}
+\makeatother
+{\singlespacing\setlength{\parskip}{0pt}
+      % rata kiri tanpa pemenggalan kata; nomor halaman tetap di margin kanan
+      \hyphenpenalty=10000\exhyphenpenalty=10000\cftsetrmarg{2.55em plus 1fil}
+\entrilampiran{A}{Surat Izin Penelitian dan Ringkasan Data}{app:A}
+\entrilampiran{B}{Instrumen dan Rekapitulasi Penilaian Pakar}{app:B}
+\entrilampiran{C}{Daftar Periksa Konsistensi}{app:C}
+\entrilampiran{D}{Rubrik Evaluasi Komparatif}{app:D}
+\entrilampiran{E}{Halaman Regulasi yang Dikutip}{app:E}
+\entrianaklampiran{E1.}{Kebijakan Umum Pertahanan Negara Tahun 2025–2029}{sec:E.1}
+\entrianaklampiran{E2.}{Peta Jalan Pelindungan Infrastruktur Informasi Vital Sektor Pertahanan}{sec:E.2}
+\entrianaklampiran{E3.}{Sistem Komunikasi Data di Lingkungan Kemhan dan TNI}{sec:E.3}
+\entrilampiran{F}{Dasar Penilaian Acuan Arsitektur Referensi}{app:F}
+\entrilampiran{G}{Matriks Keterlacakan Tingkat Elemen}{app:G}
 }

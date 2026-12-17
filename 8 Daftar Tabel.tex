@@ -1,16 +1,12 @@
-\cleardoublepage
-% Judul dibuat manual dan diratakan tengah (sama seperti Daftar Isi).
-% Judul bawaan tocloft dengan \hfill sempat tampil rata kanan di MiKTeX,
-% dan \MakeUppercase pada judul tocloft memicu error "Missing \endcsname inserted".
-\phantomsection
+\chapter*{DAFTAR TABEL}
 \addcontentsline{toc}{chapter}{DAFTAR TABEL}
-\vspace{2cm}
-\begin{center}
-      {\fontsize{14}{16.8}\selectfont\textbf{DAFTAR TABEL}}\\[1em]
-\end{center}
-\vspace{1em}
 
+% Template Mei 2019: entri "Tabel II.1 ...", spasi 1, tanpa jarak antarbab
+% (jarak 10 pt per bab dari kelas book diabaikan dengan \addvspace kosong).
 {\singlespacing\setlength{\parskip}{0pt}
+      % rata kiri tanpa pemenggalan kata; nomor halaman tetap di margin kanan
+      \hyphenpenalty=10000\exhyphenpenalty=10000\cftsetrmarg{2.55em plus 1fil}
+      \renewcommand{\addvspace}[1]{}
       \makeatletter
      \@starttoc{lot}
       \makeatother

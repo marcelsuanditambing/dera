@@ -1,14 +1,14 @@
-\cleardoublepage
-\phantomsection
+\chapter*{DAFTAR ISI}
 \addcontentsline{toc}{chapter}{DAFTAR ISI}
-\vspace{2cm}
-\begin{center}
-      {\fontsize{14}{16.8}\selectfont\textbf{DAFTAR ISI}}\\[1em]
-\end{center}
-\vspace{1em}
 
+% Daftar Isi (template Mei 2019): 12 pt, spasi 1, tidak tebal.
 {\singlespacing\setlength{\parskip}{0pt}
+      % rata kiri tanpa pemenggalan kata; nomor halaman tetap di margin kanan
+      \hyphenpenalty=10000\exhyphenpenalty=10000\cftsetrmarg{2.55em plus 1fil}
       \makeatletter
      \@starttoc{toc}
       \makeatother
 }
+% Berkas toc menurunkan tocdepth ke -1 setelah entri LAMPIRAN (isi lampiran
+% tidak didaftar). Kembalikan agar Daftar Lampiran tetap tercetak.
+\setcounter{tocdepth}{4}

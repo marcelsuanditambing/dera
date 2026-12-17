@@ -1,18 +1,14 @@
-\cleardoublepage
-\vspace{2cm}
-\begin{center}
-{\fontsize{14}{16.8}\selectfont\textbf{DAFTAR SINGKATAN}}\\[1em]
-\end{center}
+\chapter*{DAFTAR SINGKATAN DAN LAMBANG}
 \label{chap:singkatan}
-\addcontentsline{toc}{chapter}{DAFTAR SINGKATAN}
-\setcounter{chapter}{0}
-\setcounter{section}{0}
-\vspace{2em}
+\addcontentsline{toc}{chapter}{DAFTAR SINGKATAN DAN LAMBANG}
+% Judul mengikuti template Mei 2019; DERA tidak memakai lambang, jadi
+% bagian LAMBANG tidak diisi.
 
 % Hanya singkatan yang muncul di Bab I–V. Kolom "Pemakaian pertama kali" diisi
 % otomatis lewat \pageref ke label sk:<singkatan> pada pemakaian pertama di teks.
-\begin{longtable}{@{} l >{\raggedright\arraybackslash}p{7.2cm} c @{}}
-\multicolumn{1}{l}{\textbf{Singkatan}} & \multicolumn{1}{l}{\textbf{Deskripsi}} & \multicolumn{1}{l}{\parbox[c]{3.5cm}{\raggedright \textbf{Pemakaian pertama kali}}} \\[0.5em]
+\begingroup\singlespacing
+\begin{longtable}{@{} l >{\raggedright\arraybackslash}p{7.0cm} c @{}}
+\multicolumn{1}{l}{SINGKATAN} & \multicolumn{1}{c}{Nama} & \multicolumn{1}{c}{\parbox[b]{3.2cm}{\centering Pemakaian pertama kali pada halaman}} \\[0.5em]
 \endhead
 ABB & \textit{Architecture Building Block} & \pageref{sk:ABB} \\
 AD & Angkatan Darat & \pageref{sk:AD} \\
@@ -118,3 +114,4 @@ UPDM & \textit{Unified Profile for DoDAF and MODAF} & \pageref{sk:UPDM} \\
 UU & Undang-Undang & \pageref{sk:UU} \\
 VAPT & \textit{Vulnerability Assessment and Penetration Test} & \pageref{sk:VAPT} \\
 \end{longtable}
+\endgroup
