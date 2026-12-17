@@ -22,7 +22,7 @@ Keterangan: judul tesis pada surat merupakan judul awal penelitian sebelum diper
 \label{fig:A.2}
 \end{figure}
 
-Wawancara dilaksanakan pada 24 April 2026 di Pusdatin Kemhan RI dengan Bapak Hendryk (Kasubdit Minabfung \& Tala) dan Bapak Rizqi Afdhani (Sistem dan Aplikasi). Pokok pertanyaan dan data yang diperoleh disajikan pada Tabel~\ref{tab:A.1}.
+Wawancara dilaksanakan pada 24 April 2026 di Pusdatin Kemhan RI dengan Kepala Subdirektorat Minabfung \& Tala serta seorang staf bagian Sistem dan Aplikasi. Pokok pertanyaan dan data yang diperoleh disajikan pada Tabel~\ref{tab:A.1}.
 
 \begingroup\small\setstretch{1.0}
 \begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.066\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.253\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.334\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.220\linewidth}|}
@@ -115,10 +115,10 @@ Jawaban pertanyaan terbuka disajikan pada Tabel~\ref{tab:B.3} tanpa penyuntingan
 
 Keterangan: tanda – berarti tidak diisi.
 
-\chapter[Hasil Pemeriksaan Konsistensi sebelum Perbaikan]{HASIL PEMERIKSAAN KONSISTENSI SEBELUM PERBAIKAN}
+\chapter[Daftar Periksa Konsistensi]{DAFTAR PERIKSA KONSISTENSI}
 \label{app:C}
 
-Pemeriksaan awal \textit{consistency} (\ref{sec:V.2.2}) menemukan 16 pelanggaran terhadap aturan K1–K4 (\ref{sec:V.1.1}). Rinciannya disajikan pada Tabel~\ref{tab:C.1}. Seluruh pelanggaran telah diperbaiki, dan pemeriksaan ulang tidak menemukan pelanggaran.
+Daftar periksa \textit{consistency} (\ref{sec:V.2.2}) terdiri atas 177 butir, yaitu 26 butir K1, 15 butir K2, 37 butir K3, dan 99 butir K4. Pemeriksaan awal \textit{consistency} menemukan 16 pelanggaran terhadap aturan K1–K4 (\ref{sec:V.1.1}), sehingga 161 butir (91,0\%) memenuhi aturan sebelum perbaikan. Rincian pelanggaran disajikan pada Tabel~\ref{tab:C.1}, sedangkan daftar periksa setiap aturan disajikan pada Tabel~\ref{tab:C.2}–\ref{tab:C.5}. Seluruh pelanggaran telah diperbaiki, dan pemeriksaan ulang tidak menemukan pelanggaran, sehingga seluruh 177 butir memenuhi aturan (100\%).
 
 \begingroup\small\setstretch{1.0}
 \begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.064\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.090\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.270\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.217\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.200\linewidth}|}
@@ -151,10 +151,168 @@ Pemeriksaan awal \textit{consistency} (\ref{sec:V.2.2}) menemukan 16 pelanggaran
 
 Keterangan: K1 = jenis entitas atau istilah inti belum terdefinisi dalam kosakata; K2 = hubungan digunakan tetapi belum didefinisikan dalam metamodel; K3 = kapabilitas belum direalisasikan oleh layanan bisnis. K4 tidak menghasilkan pelanggaran.
 
+Daftar periksa K1 disajikan pada Tabel~\ref{tab:C.2}. Setiap jenis entitas dan istilah inti yang digunakan pada komponen DERA dicocokkan dengan kosakata pada Tabel~\ref{tab:III.10}.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.066\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.268\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.329\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.207\linewidth}|}
+\caption{Daftar Periksa K1 (Kosakata)}\label{tab:C.2}\\
+\hline
+\textbf{No.} & \textbf{Jenis Entitas atau Istilah Inti} & \textbf{Digunakan pada} & \textbf{Status Awal}\\ \hline
+\endfirsthead
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{No.} & \textbf{Jenis Entitas atau Istilah Inti} & \textbf{Digunakan pada} & \textbf{Status Awal}\\ \hline
+\endhead
+\centering\arraybackslash 1 & Arsitektur referensi & KR dan kedudukan DERA (Tabel~\ref{tab:III.2}; III.2.1) & Memenuhi\\* \hline
+\centering\arraybackslash 2 & Arsitektur turunan & Tingkat keterikatan dan KK (Tabel~\ref{tab:III.25}–\ref{tab:III.26}) & Memenuhi\\ \hline
+\centering\arraybackslash 3 & Kapabilitas & Metamodel (Tabel~\ref{tab:III.8}); CRM (Tabel~\ref{tab:III.11}) & Memenuhi\\ \hline
+\centering\arraybackslash 4 & Unsur C6ISR & Metamodel (Tabel~\ref{tab:III.8}); Tabel~\ref{tab:III.7}, \ref{tab:III.11}, dan \ref{tab:III.15} & Memenuhi\\ \hline
+\centering\arraybackslash 5 & Siklus C6ISR & Prinsip 4 (Tabel~\ref{tab:III.9}); pola P1 (Tabel~\ref{tab:III.16}) & Memenuhi\\ \hline
+\centering\arraybackslash 6 & Gambaran situasi bersama & ARA (Tabel~\ref{tab:III.14}); ABB-04 (Tabel~\ref{tab:III.21}) & Memenuhi\\ \hline
+\centering\arraybackslash 7 & Pola lintas domain & Metamodel (Tabel~\ref{tab:III.8}); Tabel~\ref{tab:III.16} & Memenuhi\\ \hline
+\centering\arraybackslash 8 & Posisi teknis & Metamodel (Tabel~\ref{tab:III.8}); Tabel~\ref{tab:III.20} & Memenuhi\\ \hline
+\centering\arraybackslash 9 & Building block & Metamodel (Tabel~\ref{tab:III.8}); Tabel~\ref{tab:III.21} & Memenuhi\\ \hline
+\centering\arraybackslash 10 & Titik variasi & KR-09 (Tabel~\ref{tab:III.2}); prinsip 6 (Tabel~\ref{tab:III.9}) & Memenuhi\\ \hline
+\centering\arraybackslash 11 & Domain klasifikasi & ARA (Tabel~\ref{tab:III.14}); TRA (Tabel~\ref{tab:III.15}); pola P5 & Memenuhi\\ \hline
+\centering\arraybackslash 12 & Proses dan layanan bisnis & Metamodel (Tabel~\ref{tab:III.8}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 1)\\ \hline
+\centering\arraybackslash 13 & Peran dan unit organisasi & Metamodel (Tabel~\ref{tab:III.8}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 2)\\ \hline
+\centering\arraybackslash 14 & Entitas data & Metamodel (Tabel~\ref{tab:III.8}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 3)\\ \hline
+\centering\arraybackslash 15 & Layanan aplikasi & Metamodel (Tabel~\ref{tab:III.8}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 4)\\ \hline
+\centering\arraybackslash 16 & Komponen aplikasi & Metamodel (Tabel~\ref{tab:III.8}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 5)\\ \hline
+\centering\arraybackslash 17 & Layanan teknologi & Metamodel (Tabel~\ref{tab:III.8}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 6)\\ \hline
+\centering\arraybackslash 18 & Prinsip arsitektur & Metamodel (Tabel~\ref{tab:III.8}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 7)\\ \hline
+\centering\arraybackslash 19 & Kebutuhan arsitektur referensi (KR) & Metamodel (Tabel~\ref{tab:III.8}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 8)\\ \hline
+\centering\arraybackslash 20 & Aliran nilai & BRA (Tabel~\ref{tab:III.12}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 9)\\ \hline
+\centering\arraybackslash 21 & Area subjek data & DRA (Tabel~\ref{tab:III.13}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 10)\\ \hline
+\centering\arraybackslash 22 & Gerbang lintas domain & ARA, TRA, dan pola P5 (Tabel~\ref{tab:III.14}–\ref{tab:III.16}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 11)\\ \hline
+\centering\arraybackslash 23 & Interoperabilitas & Prinsip 1 (Tabel~\ref{tab:III.9}); aspek lintas domain (Tabel~\ref{tab:III.17}) & Memenuhi\\ \hline
+\centering\arraybackslash 24 & K4IPP & Kedudukan DERA (\ref{sec:III.2.1}); acuan komponen (Tabel~\ref{tab:III.6}) & Memenuhi\\ \hline
+\centering\arraybackslash 25 & Pertahanan cerdas & Prinsip 8 (Tabel~\ref{tab:III.9}) & Memenuhi\\* \hline
+\centering\arraybackslash 26 & Rancangan induk jaringan & TRA (Tabel~\ref{tab:III.15}); aspek lintas domain (Tabel~\ref{tab:III.17}) & Memenuhi\\ \hline
+\end{longtable}
+\endgroup
+
+Keterangan: status awal adalah hasil pemeriksaan sebelum perbaikan. Setelah perbaikan, 26 dari 26 butir memenuhi aturan K1.
+
+Daftar periksa K2 disajikan pada Tabel~\ref{tab:C.3}. Setiap hubungan yang digunakan pada model referensi dicocokkan dengan hubungan pada metamodel (Tabel~\ref{tab:III.8}).
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.066\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.378\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.219\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.207\linewidth}|}
+\caption{Daftar Periksa K2 (Metamodel)}\label{tab:C.3}\\
+\hline
+\textbf{No.} & \textbf{Hubungan} & \textbf{Digunakan pada} & \textbf{Status Awal}\\ \hline
+\endfirsthead
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{No.} & \textbf{Hubungan} & \textbf{Digunakan pada} & \textbf{Status Awal}\\ \hline
+\endhead
+\centering\arraybackslash 1 & Unsur C6ISR diwujudkan oleh kapabilitas & CRM (Tabel~\ref{tab:III.11}) & Memenuhi\\* \hline
+\centering\arraybackslash 2 & Kapabilitas direalisasikan oleh proses dan layanan bisnis & BRA (Tabel~\ref{tab:III.12}) & Memenuhi\\ \hline
+\centering\arraybackslash 3 & Proses bisnis dijalankan oleh peran dan unit organisasi & BRA (Tabel~\ref{tab:III.12}) & Memenuhi\\ \hline
+\centering\arraybackslash 4 & Proses bisnis menggunakan dan menghasilkan entitas data & DRA (Tabel~\ref{tab:III.13}) & Memenuhi\\ \hline
+\centering\arraybackslash 5 & Proses dan layanan bisnis didukung oleh layanan aplikasi & ARA (Tabel~\ref{tab:III.14}) & Memenuhi\\ \hline
+\centering\arraybackslash 6 & Komponen aplikasi mengelola entitas data & DRA dan ARA (Tabel~\ref{tab:III.13}–\ref{tab:III.14}) & Memenuhi\\ \hline
+\centering\arraybackslash 7 & Komponen aplikasi menyediakan layanan aplikasi & ARA (Tabel~\ref{tab:III.14}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 14)\\ \hline
+\centering\arraybackslash 8 & Komponen aplikasi berjalan pada layanan teknologi & TRA (Tabel~\ref{tab:III.15}) & Memenuhi\\ \hline
+\centering\arraybackslash 9 & Prinsip mengarahkan seluruh komponen DERA & Tabel~\ref{tab:III.9} & Memenuhi\\ \hline
+\centering\arraybackslash 10 & Standar (posisi teknis) membatasi building block & Tabel~\ref{tab:III.20}–\ref{tab:III.21} & Memenuhi\\ \hline
+\centering\arraybackslash 11 & Pola memadukan elemen lintas domain & Tabel~\ref{tab:III.16} & Memenuhi\\ \hline
+\centering\arraybackslash 12 & KR dipenuhi oleh komponen DERA & Tabel~\ref{tab:III.4} & Memenuhi\\ \hline
+\centering\arraybackslash 13 & Aliran nilai didukung oleh kapabilitas & BRA (Tabel~\ref{tab:III.12}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 12)\\ \hline
+\centering\arraybackslash 14 & Area subjek data mengelompokkan entitas data & DRA (Tabel~\ref{tab:III.13}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 13)\\* \hline
+\centering\arraybackslash 15 & Layanan teknologi mewujudkan unsur C6ISR & TRA (Tabel~\ref{tab:III.15}) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 15)\\ \hline
+\end{longtable}
+\endgroup
+
+Keterangan: urutan hubungan mengikuti Tabel~\ref{tab:III.8}. Setelah perbaikan, 15 dari 15 butir memenuhi aturan K2.
+
+Daftar periksa K3 disajikan pada Tabel~\ref{tab:C.4}. Setiap kapabilitas ditelusuri ke layanan bisnis yang merealisasikannya, setiap kategori aplikasi ke kapabilitas yang didukungnya, dan setiap kategori layanan teknologi ke aplikasi yang dilayaninya.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.066\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.268\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.329\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.207\linewidth}|}
+\caption{Daftar Periksa K3 (Realisasi Antardomain)}\label{tab:C.4}\\
+\hline
+\textbf{No.} & \textbf{Elemen} & \textbf{Hasil Penelusuran} & \textbf{Status Awal}\\ \hline
+\endfirsthead
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{No.} & \textbf{Elemen} & \textbf{Hasil Penelusuran} & \textbf{Status Awal}\\ \hline
+\endhead
+\multicolumn{4}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{Kapabilitas CRM dan layanan bisnis BRA yang merealisasikannya (24 butir)}}\\* \hline
+\centering\arraybackslash 1 & Kebijakan dan Strategi Pertahanan & Layanan kebijakan dan perencanaan & Memenuhi\\ \hline
+\centering\arraybackslash 2 & Perencanaan Kapabilitas dan Kekuatan & Layanan kebijakan dan perencanaan & Memenuhi\\ \hline
+\centering\arraybackslash 3 & Tata Kelola Arsitektur dan Transformasi Digital & Layanan kebijakan dan perencanaan & Memenuhi\\ \hline
+\centering\arraybackslash 4 & Surveillance & Layanan dukungan operasi & Memenuhi\\ \hline
+\centering\arraybackslash 5 & Reconnaissance & Layanan dukungan operasi & Memenuhi\\ \hline
+\centering\arraybackslash 6 & Intelligence & Layanan dukungan operasi & Memenuhi\\ \hline
+\centering\arraybackslash 7 & Gambaran Situasi Bersama & Layanan dukungan operasi & Memenuhi\\ \hline
+\centering\arraybackslash 8 & Command & Layanan dukungan operasi & Memenuhi\\ \hline
+\centering\arraybackslash 9 & Control & Layanan dukungan operasi & Memenuhi\\ \hline
+\centering\arraybackslash 10 & Integrasi Sistem Tempur & Layanan dukungan operasi & Memenuhi\\ \hline
+\centering\arraybackslash 11 & Koordinasi Penindakan & Layanan dukungan operasi & Memenuhi\\ \hline
+\centering\arraybackslash 12 & Penilaian Hasil & Layanan dukungan operasi & Memenuhi\\ \hline
+\centering\arraybackslash 13 & Umpan Balik & Layanan dukungan operasi & Memenuhi\\ \hline
+\centering\arraybackslash 14 & Manajemen Personel & Layanan pengelolaan sumber daya & Memenuhi\\ \hline
+\centering\arraybackslash 15 & Manajemen Anggaran dan Keuangan & Layanan pengelolaan sumber daya & Memenuhi\\ \hline
+\centering\arraybackslash 16 & Manajemen Materiil dan Logistik & Layanan pengelolaan sumber daya & Memenuhi\\ \hline
+\centering\arraybackslash 17 & Pengadaan dan Industri Pertahanan & Layanan pengelolaan sumber daya & Memenuhi\\ \hline
+\centering\arraybackslash 18 & Manajemen Data dan Informasi & Layanan informasi pertahanan & Memenuhi\\ \hline
+\centering\arraybackslash 19 & Analitik dan Dukungan Keputusan & Layanan informasi pertahanan & Memenuhi\\ \hline
+\centering\arraybackslash 20 & Layanan Aplikasi Bersama & Layanan informasi pertahanan & Memenuhi\\ \hline
+\centering\arraybackslash 21 & Komputasi dan Pusat Data & Layanan informasi pertahanan & Memenuhi\\ \hline
+\centering\arraybackslash 22 & Komunikasi Pertahanan & Layanan dukungan operasi; layanan informasi pertahanan & Memenuhi\\ \hline
+\centering\arraybackslash 23 & Pertahanan Siber & Layanan informasi pertahanan & Memenuhi\\ \hline
+\centering\arraybackslash 24 & Manajemen Perubahan dan Talenta Digital & Layanan pengembangan organisasi dan talenta digital (ditambahkan setelah pemeriksaan) & Tidak memenuhi (Tabel~\ref{tab:C.1} no. 16)\\ \hline
+\multicolumn{4}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{Kategori ARA dan kapabilitas yang didukungnya (5 butir)}}\\ \hline
+\centering\arraybackslash 25 & Aplikasi umum SPBE & Manajemen Personel; Manajemen Anggaran dan Keuangan; Pengadaan dan Industri Pertahanan & Memenuhi\\ \hline
+\centering\arraybackslash 26 & Aplikasi administrasi pertahanan & Kapabilitas lapis pengelolaan sumber daya pertahanan (4 kapabilitas) & Memenuhi\\ \hline
+\centering\arraybackslash 27 & Aplikasi operasional C6ISR & Kapabilitas lapis operasional C6ISR (10 kapabilitas) & Memenuhi\\ \hline
+\centering\arraybackslash 28 & Aplikasi bersama pertahanan & Manajemen Data dan Informasi; Analitik dan Dukungan Keputusan; Layanan Aplikasi Bersama & Memenuhi\\ \hline
+\centering\arraybackslash 29 & Layanan integrasi & Manajemen Data dan Informasi; Gambaran Situasi Bersama; Pertahanan Siber & Memenuhi\\ \hline
+\multicolumn{4}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{Kategori TRA dan kategori aplikasi yang dilayaninya (8 butir)}}\\ \hline
+\centering\arraybackslash 30 & Pusat data dan pemulihan bencana & Aplikasi administrasi pertahanan, aplikasi bersama pertahanan, dan layanan integrasi & Memenuhi\\ \hline
+\centering\arraybackslash 31 & Komputasi edge dan platform & Aplikasi operasional C6ISR & Memenuhi\\ \hline
+\centering\arraybackslash 32 & Jaringan administrasi & Aplikasi umum SPBE, aplikasi administrasi pertahanan, dan aplikasi bersama pertahanan & Memenuhi\\ \hline
+\centering\arraybackslash 33 & Jaringan operasional terklasifikasi & Aplikasi operasional C6ISR & Memenuhi\\ \hline
+\centering\arraybackslash 34 & Komunikasi strategis dan taktis & Aplikasi operasional C6ISR dan layanan integrasi & Memenuhi\\ \hline
+\centering\arraybackslash 35 & Layanan platform bersama & Aplikasi bersama pertahanan dan layanan integrasi & Memenuhi\\ \hline
+\centering\arraybackslash 36 & Keamanan teknologi & Seluruh kategori aplikasi; gerbang lintas domain pada layanan integrasi & Memenuhi\\* \hline
+\centering\arraybackslash 37 & Manajemen layanan TI & Seluruh kategori aplikasi & Memenuhi\\ \hline
+\end{longtable}
+\endgroup
+
+Keterangan: setelah perbaikan, 37 dari 37 butir memenuhi aturan K3.
+
+Daftar periksa K4 disajikan pada Tabel~\ref{tab:C.5}. Ketentuan setiap posisi teknis (Tabel~\ref{tab:III.20}) dan pola (Tabel~\ref{tab:III.16}) dibandingkan dengan implikasi setiap prinsip (Tabel~\ref{tab:III.9}) untuk menemukan pertentangan.
+
+\begingroup\small\setstretch{1.0}\setlength{\tabcolsep}{3pt}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.216\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.0535\linewidth}|}
+\caption{Daftar Periksa K4 (Prinsip terhadap Posisi Teknis dan Pola)}\label{tab:C.5}\\
+\hline
+\textbf{Prinsip} & \textbf{PT1} & \textbf{PT2} & \textbf{PT3} & \textbf{PT4} & \textbf{PT5} & \textbf{P1} & \textbf{P2} & \textbf{P3} & \textbf{P4} & \textbf{P5} & \textbf{P6}\\ \hline
+\endfirsthead
+\multicolumn{12}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Prinsip} & \textbf{PT1} & \textbf{PT2} & \textbf{PT3} & \textbf{PT4} & \textbf{PT5} & \textbf{P1} & \textbf{P2} & \textbf{P3} & \textbf{P4} & \textbf{P5} & \textbf{P6}\\ \hline
+\endhead
+1. Interoperability & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash B & \centering\arraybackslash D\\* \hline
+2. Security by Design & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash –\\ \hline
+3. Data as Strategic Asset & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D\\ \hline
+4. Integrated Command \& Control & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash –\\ \hline
+5. Availability \& Reliability & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash –\\ \hline
+6. Scalability \& Flexibility & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D\\ \hline
+7. Governance \& Compliance & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash –\\ \hline
+8. Smart Defence Oriented & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash –\\* \hline
+9. User-Centric Service & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash – & \centering\arraybackslash D\\ \hline
+\end{longtable}
+\endgroup
+
+Keterangan: PT1 = arsitektur; PT2 = data; PT3 = keamanan; PT4 = pemerintahan digital; PT5 = interoperabilitas pertahanan (Tabel~\ref{tab:III.20}); P1–P6 = pola lintas domain. D = posisi teknis atau pola menerapkan implikasi prinsip secara langsung; B = membatasi penerapan prinsip tanpa bertentangan; – = tidak berkaitan langsung dan tidak bertentangan. Seluruh 99 pasangan tidak bertentangan, baik sebelum maupun setelah perbaikan.
+
 \chapter[Rubrik Evaluasi Komparatif]{RUBRIK EVALUASI KOMPARATIF}
 \label{app:D}
 
-Rubrik ini digunakan untuk menilai penyusunan EA tanpa dan dengan DERA pada V.4. Setiap dimensi diberi skor 0–2 berdasarkan deskriptor pada Tabel~\ref{tab:D.1}.
+Rubrik ini digunakan untuk menilai penyusunan EA tanpa dan dengan DERA pada V.4. Setiap dimensi diberi skor 0–2 berdasarkan deskriptor pada Tabel~\ref{tab:D.1}. Keenam dimensi diturunkan dari KR sebagaimana disajikan pada Tabel~\ref{tab:V.12}, sedangkan skor dan dasar penilaian setiap dimensi pada kedua pendekatan disajikan pada Tabel~\ref{tab:V.14}.
 
 \begingroup\small\setstretch{1.0}
 \begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.198\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.225\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.225\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.225\linewidth}|}
@@ -184,7 +342,7 @@ Lampiran ini memuat halaman regulasi yang dikutip dalam tesis. Bagian yang dikut
 \section{Kebijakan Umum Pertahanan Negara Tahun 2025–2029}
 \label{sec:E.1}
 
-Gambar~\ref{fig:E.1}–\ref{fig:E.8} memuat halaman lampiran Perpres 111/2025 yang dirujuk pada Tabel~\ref{tab:III.21}. Nomor halaman mengikuti nomor halaman lampiran Perpres.
+Gambar~\ref{fig:E.1}–\ref{fig:E.8} memuat halaman lampiran Perpres 111/2025 yang dirujuk pada Tabel~\ref{tab:III.22}. Nomor halaman mengikuti nomor halaman lampiran Perpres.
 
 \begin{figure}[htbp]
 \centering
@@ -288,3 +446,206 @@ Gambar~\ref{fig:E.11}–\ref{fig:E.13} memuat halaman Permenhan 37/2025 yang men
 \caption{Penetapan Rancangan Induk Jaringan oleh Panglima TNI untuk Mabes TNI, hlm.~7 \cite{Permenhan37Tahun2025}}
 \label{fig:E.13}
 \end{figure}
+
+\chapter[Dasar Penilaian Acuan Arsitektur Referensi]{DASAR PENILAIAN ACUAN ARSITEKTUR REFERENSI}
+\label{app:F}
+
+Lampiran ini memuat alasan dan rujukan setiap penilaian pada Tabel~\ref{tab:III.3} (\ref{sec:III.1.5}). Suatu acuan dinilai terpenuhi (T) apabila memuat kebutuhan secara eksplisit dan lengkap, terpenuhi sebagian (TS) apabila hanya memuat sebagian unsur kebutuhan atau memuatnya secara generik tanpa muatan pertahanan Indonesia, dan tidak terpenuhi (TT) apabila tidak memuat kebutuhan tersebut. Dasar penilaian disajikan pada Tabel~\ref{tab:F.1}.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.159\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.091\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.651\linewidth}|}
+\caption{Dasar Penilaian Pemenuhan Kebutuhan oleh Acuan}\label{tab:F.1}\\
+\hline
+\textbf{Acuan} & \textbf{Nilai} & \textbf{Dasar Penilaian}\\ \hline
+\endfirsthead
+\multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Acuan} & \textbf{Nilai} & \textbf{Dasar Penilaian}\\ \hline
+\endhead
+\multicolumn{3}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{KR-01 Keterpaduan kapabilitas C6ISR}}\\* \hline
+NATO C3 & \centering\arraybackslash TS & Memuat kapabilitas consultation, command, and control beserta layanan komunikasi dan informasi, tetapi tidak memodelkan cyber-defense, combat systems, dan keterpaduan siklus ISR–K2–penindak secara utuh \cite{NATOC3Taxonomy}.\\ \hline
+C2 DSTA & \centering\arraybackslash TS & Memuat arsitektur referensi C2 non-real-time berbasis SOA, tetapi tidak mencakup seluruh unsur C6ISR dan siklus hingga penindakan \cite{Chang2009}.\\ \hline
+SPBE & \centering\arraybackslash TT & Disusun untuk penyelenggaraan pemerintahan umum sehingga tidak memuat kapabilitas operasional pertahanan \cite{Perpres132Tahun2022}.\\ \hline
+TOGAF & \centering\arraybackslash TT & Model referensi TOGAF bersifat generik dan tidak memuat kapabilitas operasional pertahanan \cite{TOGAF2022}.\\ \hline
+\multicolumn{3}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{KR-02 Cakupan empat domain}}\\ \hline
+NATO C3 & \centering\arraybackslash TS & Mencakup kapabilitas, aplikasi pengguna, dan layanan teknis C3, tetapi tidak menyediakan acuan domain data yang saling terhubung dengan domain lainnya \cite{NATOC3Taxonomy}.\\ \hline
+C2 DSTA & \centering\arraybackslash TS & Desain tiga tingkat mencakup layanan, aplikasi, dan infrastruktur C2, tetapi domain bisnis dan data tidak diuraikan sebagai acuan tersendiri \cite{Chang2009}.\\ \hline
+SPBE & \centering\arraybackslash T & Referensi arsitektur mencakup proses bisnis, data dan informasi, layanan, aplikasi, infrastruktur, dan keamanan yang saling terhubung \cite{Perpres132Tahun2022}.\\ \hline
+TOGAF & \centering\arraybackslash T & Metamodel dan model referensi TOGAF mencakup domain bisnis, data, aplikasi, dan teknologi \cite{TOGAF2022}.\\ \hline
+\multicolumn{3}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{KR-03 Keamanan sejak perancangan}}\\ \hline
+NATO C3 & \centering\arraybackslash TS & Memuat layanan keamanan pada taksonomi layanan teknis, tetapi tidak menetapkan klasifikasi informasi dan pemisahan domain sebagai ketentuan perancangan arsitektur turunan \cite{NATOC3Taxonomy}.\\ \hline
+C2 DSTA & \centering\arraybackslash TS & Keamanan menjadi bagian dari perancangan sistem C2, tetapi tidak tersedia acuan klasifikasi informasi dan pemisahan domain klasifikasi \cite{Chang2009}.\\ \hline
+SPBE & \centering\arraybackslash TS & Memuat domain keamanan SPBE, tetapi tanpa klasifikasi informasi pertahanan dan pemisahan jaringan terklasifikasi \cite{Perpres132Tahun2022}.\\ \hline
+TOGAF & \centering\arraybackslash TS & Menyediakan panduan integrasi risiko dan keamanan dalam ADM, tetapi tidak menetapkan klasifikasi informasi sektor tertentu \cite{TOGAF2022,TOGAFRiskSecurity}.\\ \hline
+\multicolumn{3}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{KR-04 Interoperabilitas lintas entitas}}\\ \hline
+NATO C3 & \centering\arraybackslash T & Menjadi bahasa bersama dan dasar penyusunan standar interoperabilitas antarnegara anggota NATO \cite{NATOC3Taxonomy,NATONISP}.\\ \hline
+C2 DSTA & \centering\arraybackslash T & Dirancang untuk mengelola interoperabilitas system of systems pertahanan melalui arsitektur menyeluruh \cite{Chang2009}.\\ \hline
+SPBE & \centering\arraybackslash TS & Mengatur interoperabilitas antarinstansi pemerintah, tetapi tidak mencakup Mabes TNI, matra, dan industri pertahanan sebagai entitas operasional \cite{Perpres132Tahun2022}.\\ \hline
+TOGAF & \centering\arraybackslash TS & Menyediakan model referensi integrasi informasi, tetapi tanpa standar pertukaran data sektor pertahanan \cite{TOGAF2022}.\\ \hline
+\multicolumn{3}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{KR-05 Doktrin dan strategi pertahanan}}\\ \hline
+NATO C3 & \centering\arraybackslash TS & Menghubungkan Strategic Concept NATO dengan proses perencanaan pertahanan, tetapi untuk kebijakan aliansi, bukan kebijakan dan doktrin pertahanan Indonesia \cite{NATOC3Taxonomy}.\\ \hline
+C2 DSTA & \centering\arraybackslash TT & Tidak memuat penautan komponen arsitektur dengan doktrin atau strategi pertahanan \cite{Chang2009}.\\ \hline
+SPBE & \centering\arraybackslash TT & Ditautkan dengan arah kebijakan SPBE nasional, bukan dengan kebijakan dan doktrin pertahanan \cite{Perpres132Tahun2022}.\\ \hline
+TOGAF & \centering\arraybackslash TT & Bersifat generik sehingga tidak memuat doktrin atau strategi pertahanan \cite{TOGAF2022}.\\ \hline
+\multicolumn{3}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{KR-06 Keselarasan dengan regulasi nasional}}\\ \hline
+NATO C3 & \centering\arraybackslash TT & Disusun untuk NATO dan tidak mengacu pada regulasi Indonesia \cite{NATOC3Taxonomy}.\\ \hline
+C2 DSTA & \centering\arraybackslash TT & Disusun untuk konteks pertahanan Singapura \cite{Chang2009}.\\ \hline
+SPBE & \centering\arraybackslash T & Merupakan bagian dari kebijakan SPBE nasional dan menjadi acuan wajib bagi instansi pemerintah \cite{Perpres95Tahun2018,Perpres132Tahun2022}.\\ \hline
+TOGAF & \centering\arraybackslash TS & Menyediakan mekanisme kepatuhan arsitektur yang dapat memuat regulasi nasional, tetapi tidak memuat regulasi Indonesia \cite{TOGAF2022}.\\ \hline
+\multicolumn{3}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{KR-07 Kelengkapan komponen}}\\ \hline
+NATO C3 & \centering\arraybackslash TS & Menyediakan kosakata dan struktur kapabilitas, sedangkan standar dipisahkan dalam NISP; prinsip dan pola tidak disediakan \cite{NATOC3Taxonomy,NATONISP}.\\ \hline
+C2 DSTA & \centering\arraybackslash TS & Menyediakan desain berlapis dan pola integrasi, tetapi tidak menyediakan kosakata dan posisi teknis yang lengkap \cite{Chang2009}.\\ \hline
+SPBE & \centering\arraybackslash TS & Memuat arah kebijakan, referensi arsitektur, dan domain arsitektur, tetapi tidak menyediakan pola dan posisi teknis \cite{Perpres132Tahun2022}.\\ \hline
+TOGAF & \centering\arraybackslash TS & Menyediakan contoh prinsip, model referensi teknis, dan basis standar, tetapi tidak memuat tujuan strategis dan pola sektor tertentu \cite{TOGAF2022}.\\ \hline
+\multicolumn{3}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{KR-08 Keterlacakan}}\\ \hline
+NATO C3 & \centering\arraybackslash TS & Kapabilitas dapat ditelusuri ke Strategic Concept dan perencanaan pertahanan NATO, tetapi tidak ke kebutuhan arsitektur referensi dan unsur C6ISR \cite{NATOC3Taxonomy}.\\ \hline
+C2 DSTA & \centering\arraybackslash TT & Tidak menyediakan penelusuran komponen ke kebutuhan \cite{Chang2009}.\\ \hline
+SPBE & \centering\arraybackslash TS & Domain arsitektur ditautkan ke arah kebijakan SPBE, tetapi tidak ke kebutuhan pertahanan \cite{Perpres132Tahun2022}.\\ \hline
+TOGAF & \centering\arraybackslash TS & Menyediakan pengelolaan kebutuhan dan matriks keterlacakan dalam ADM, tetapi tanpa kebutuhan arsitektur referensi pertahanan \cite{TOGAF2022}.\\ \hline
+\multicolumn{3}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{KR-09 Dapat digunakan ulang dan disesuaikan}}\\ \hline
+NATO C3 & \centering\arraybackslash T & Digunakan bersama oleh negara anggota sebagai acuan perencanaan kapabilitas \cite{NATOC3Taxonomy}.\\ \hline
+C2 DSTA & \centering\arraybackslash T & Arsitektur referensi setiap subdomain digunakan ulang dan dipadukan melalui arsitektur menyeluruh \cite{Chang2009}.\\ \hline
+SPBE & \centering\arraybackslash T & Digunakan oleh instansi pusat dan pemerintah daerah sebagai acuan Arsitektur SPBE instansi \cite{Perpres132Tahun2022}.\\ \hline
+TOGAF & \centering\arraybackslash T & Model referensi generik dapat diadaptasi oleh berbagai organisasi melalui Enterprise Continuum \cite{TOGAF2022}.\\ \hline
+\multicolumn{3}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.963\linewidth}|}{\textbf{KR-10 Dapat diterapkan dengan metode EA baku}}\\ \hline
+NATO C3 & \centering\arraybackslash TS & Digunakan bersama NAF dan proses perencanaan NATO, tetapi tidak menyediakan panduan penerapan dalam TOGAF ADM \cite{NAFv41,NATOC3Taxonomy}.\\ \hline
+C2 DSTA & \centering\arraybackslash TT & Tidak menyediakan panduan penerapan dengan metode EA baku \cite{Chang2009}.\\ \hline
+SPBE & \centering\arraybackslash TS & Menyediakan pedoman penyusunan Arsitektur SPBE instansi, tetapi tidak terintegrasi dengan TOGAF ADM \cite{Perpres132Tahun2022}.\\* \hline
+TOGAF & \centering\arraybackslash T & Model referensi TOGAF digunakan langsung pada fase ADM \cite{TOGAF2022}.\\ \hline
+\end{longtable}
+\endgroup
+
+Keterangan: T = terpenuhi; TS = terpenuhi sebagian; TT = tidak terpenuhi. NATO C3 = NATO C3 Taxonomy \cite{NATOC3Taxonomy}; C2 DSTA = arsitektur referensi C2 DSTA \cite{Chang2009}; SPBE = Referensi Arsitektur SPBE Nasional \cite{Perpres132Tahun2022}; TOGAF = model referensi TOGAF \cite{TOGAF2022}.
+
+\chapter[Matriks Keterlacakan Tingkat Elemen]{MATRIKS KETERLACAKAN TINGKAT ELEMEN}
+\label{app:G}
+
+Lampiran ini memuat dasar Tabel~\ref{tab:V.8} (\ref{sec:V.2.3}). Setiap elemen DERA ditelusuri ke KR (Tabel~\ref{tab:III.2}) dan unsur C6ISR. Kolom tercatat sebelum bernilai Ya apabila KR elemen tersebut telah dinyatakan pada tabel Bab III sebelum penelusuran, yaitu pada kolom KR Tabel~\ref{tab:III.9} dan Tabel~\ref{tab:III.21}. Kosakata dan metamodel tidak dihitung sebagai elemen karena telah diperiksa melalui aturan K1 dan K2 (Lampiran C). Matriks keterlacakan disajikan pada Tabel~\ref{tab:G.1}.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.063\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.287\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.153\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.199\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.135\linewidth}|}
+\caption{Matriks Keterlacakan Tingkat Elemen DERA}\label{tab:G.1}\\
+\hline
+\textbf{No.} & \textbf{Elemen} & \textbf{KR} & \textbf{Unsur C6ISR} & \textbf{Tercatat Sebelum}\\ \hline
+\endfirsthead
+\multicolumn{5}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{No.} & \textbf{Elemen} & \textbf{KR} & \textbf{Unsur C6ISR} & \textbf{Tercatat Sebelum}\\ \hline
+\endhead
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Tujuan strategis (4)}}\\* \hline
+\centering\arraybackslash 1 & S1 Menyatukan arah EA lintas organisasi pertahanan & KR-04, KR-07, KR-09 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 2 & S2 Interoperabilitas dan keamanan sejak perancangan & KR-03, KR-04, KR-07 & Communications, Cyber-Defense & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 3 & S3 Menautkan investasi digital dengan kapabilitas C6ISR dan kebijakan & KR-01, KR-05, KR-07 & Seluruh unsur & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 4 & S4 Keselarasan dengan Arsitektur SPBE dan regulasi nasional & KR-06, KR-07 & – & \centering\arraybackslash Tidak\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Prinsip (9)}}\\ \hline
+\centering\arraybackslash 5 & 1 Interoperability & KR-04, KR-07 & Communications, Computers & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 6 & 2 Security by Design & KR-03, KR-07 & Cyber-Defense & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 7 & 3 Data as Strategic Asset & KR-02, KR-06, KR-07 & Computers, Intelligence & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 8 & 4 Integrated Command \& Control & KR-01, KR-07 & Command, Control & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 9 & 5 Availability \& Reliability & KR-01, KR-03, KR-07 & Communications, Computers & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 10 & 6 Scalability \& Flexibility & KR-09, KR-07 & – & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 11 & 7 Governance \& Compliance & KR-06, KR-10, KR-07 & – & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 12 & 8 Smart Defence Oriented & KR-05, KR-07 & – & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 13 & 9 User-Centric Service & KR-06, KR-07 & – & \centering\arraybackslash Ya\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Kapabilitas CRM (24)}}\\ \hline
+\centering\arraybackslash 14 & Kebijakan dan Strategi Pertahanan & KR-05 & Command & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 15 & Perencanaan Kapabilitas dan Kekuatan & KR-01, KR-05 & Command & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 16 & Tata Kelola Arsitektur dan Transformasi Digital & KR-06, KR-10 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 17 & Surveillance & KR-01 & Surveillance & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 18 & Reconnaissance & KR-01 & Reconnaissance & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 19 & Intelligence & KR-01 & Intelligence & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 20 & Gambaran Situasi Bersama & KR-01, KR-04 & Intelligence, Command & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 21 & Command & KR-01 & Command & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 22 & Control & KR-01 & Control & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 23 & Integrasi Sistem Tempur & KR-01 & Combat Systems & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 24 & Koordinasi Penindakan & KR-01 & Control, Combat Systems & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 25 & Penilaian Hasil & KR-01 & Intelligence, Command & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 26 & Umpan Balik & KR-01 & Control & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 27 & Manajemen Personel & KR-02, KR-06 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 28 & Manajemen Anggaran dan Keuangan & KR-02, KR-05 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 29 & Manajemen Materiil dan Logistik & KR-01, KR-02 & Combat Systems & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 30 & Pengadaan dan Industri Pertahanan & KR-01, KR-04 & Combat Systems & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 31 & Manajemen Data dan Informasi & KR-02, KR-06 & Computers & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 32 & Analitik dan Dukungan Keputusan & KR-01 & Computers & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 33 & Layanan Aplikasi Bersama & KR-02, KR-06 & Computers & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 34 & Komputasi dan Pusat Data & KR-01, KR-03 & Computers & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 35 & Komunikasi Pertahanan & KR-01, KR-04 & Communications & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 36 & Pertahanan Siber & KR-03 & Cyber-Defense & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 37 & Manajemen Perubahan dan Talenta Digital & KR-06 & – & \centering\arraybackslash Tidak\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Elemen BRA (5)}}\\ \hline
+\centering\arraybackslash 38 & Entitas dan peran & KR-02, KR-04 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 39 & Aliran nilai & KR-02, KR-05 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 40 & Layanan bisnis & KR-02 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 41 & Tata kelola komando & KR-01 & Command, Control & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 42 & Tata kelola arsitektur & KR-10 & – & \centering\arraybackslash Tidak\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Area subjek DRA (10)}}\\ \hline
+\centering\arraybackslash 43 & Kebijakan dan strategi & KR-05 & Command & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 44 & Personel & KR-02, KR-06 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 45 & Anggaran dan keuangan & KR-02 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 46 & Materiil dan alutsista & KR-01 & Combat Systems & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 47 & Operasi dan situasi & KR-01 & Command, Control & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 48 & Intelijen dan ISR & KR-01 & Intelligence, Surveillance, Reconnaissance & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 49 & Geospasial & KR-01 & Intelligence, Surveillance & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 50 & Infrastruktur dan TIK & KR-03 & Computers, Cyber-Defense & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 51 & Industri pertahanan & KR-04 & Combat Systems & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 52 & Informasi publik & KR-06 & – & \centering\arraybackslash Tidak\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Kategori ARA (5)}}\\ \hline
+\centering\arraybackslash 53 & Aplikasi umum SPBE & KR-06 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 54 & Aplikasi administrasi pertahanan & KR-02 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 55 & Aplikasi operasional C6ISR & KR-01 & Command, Control, Intelligence, Surveillance, Reconnaissance & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 56 & Aplikasi bersama pertahanan & KR-04, KR-06 & Computers & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 57 & Layanan integrasi & KR-04 & Communications, Computers & \centering\arraybackslash Tidak\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Kategori TRA (8)}}\\ \hline
+\centering\arraybackslash 58 & Pusat data dan pemulihan bencana & KR-01, KR-03 & Computers & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 59 & Komputasi edge dan platform & KR-01 & Computers & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 60 & Jaringan administrasi & KR-03 & Communications & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 61 & Jaringan operasional terklasifikasi & KR-03 & Communications, Cyber-Defense & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 62 & Komunikasi strategis dan taktis & KR-01, KR-04 & Communications & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 63 & Layanan platform bersama & KR-04 & Computers & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 64 & Keamanan teknologi & KR-03 & Cyber-Defense & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 65 & Manajemen layanan TI & KR-02, KR-03 & Computers & \centering\arraybackslash Tidak\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Pola (6)}}\\ \hline
+\centering\arraybackslash 66 & P1 Siklus C6ISR tertutup & KR-01, KR-07 & Seluruh unsur & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 67 & P2 Komando dan kendali berjenjang & KR-01, KR-07 & Command, Control & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 68 & P3 Komputasi terdistribusi & KR-01, KR-07 & Computers & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 69 & P4 Komunikasi berlapis & KR-01, KR-07 & Communications & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 70 & P5 Pemisahan domain klasifikasi & KR-03, KR-07 & Cyber-Defense & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 71 & P6 Pertukaran data lintas entitas & KR-04, KR-07 & Computers, Communications & \centering\arraybackslash Tidak\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Aspek lintas domain (4)}}\\ \hline
+\centering\arraybackslash 72 & Keamanan & KR-03 & Cyber-Defense & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 73 & Interoperabilitas & KR-04 & Communications & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 74 & Tata kelola & KR-10 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 75 & Kepatuhan & KR-06 & – & \centering\arraybackslash Tidak\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Posisi teknis (5)}}\\ \hline
+\centering\arraybackslash 76 & Arsitektur & KR-10, KR-07 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 77 & Data & KR-03, KR-06, KR-07 & Computers & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 78 & Keamanan & KR-03, KR-06, KR-07 & Cyber-Defense & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 79 & Pemerintahan digital & KR-06, KR-07 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 80 & Interoperabilitas pertahanan & KR-04, KR-07 & Communications & \centering\arraybackslash Tidak\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{ABB (12)}}\\ \hline
+\centering\arraybackslash 81 & ABB-01 Layanan identitas dan akses tunggal & KR-03 & Cyber-Defense & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 82 & ABB-02 Layanan pertukaran data lintas entitas & KR-04 & Computers & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 83 & ABB-03 Portal dan katalog data & KR-06 & Computers & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 84 & ABB-04 Gambaran situasi bersama & KR-01 & Command, Control, Intelligence & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 85 & ABB-05 Fusi data multi-sensor & KR-01 & Intelligence, Surveillance, Reconnaissance & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 86 & ABB-06 Antarmuka komando-kendali dengan sistem tempur & KR-01 & Combat Systems & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 87 & ABB-07 Analitik dan dukungan keputusan & KR-01 & Computers & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 88 & ABB-08 Pusat data dan pemulihan bencana aktif-aktif & KR-01 & Computers & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 89 & ABB-09 Node komputasi edge & KR-01 & Computers & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 90 & ABB-10 Komunikasi berlapis PACE & KR-01 & Communications & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 91 & ABB-11 Jaringan operasional terklasifikasi dan gerbang lintas domain & KR-03 & Cyber-Defense & \centering\arraybackslash Ya\\ \hline
+\centering\arraybackslash 92 & ABB-12 Pusat operasi keamanan & KR-03 & Cyber-Defense & \centering\arraybackslash Ya\\ \hline
+\multicolumn{5}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.962\linewidth}|}{\textbf{Kriteria kesesuaian (9)}}\\ \hline
+\centering\arraybackslash 93 & KK-01 Prinsip & KR-10 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 94 & KK-02 Kosakata dan metamodel & KR-04, KR-10 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 95 & KK-03 Kapabilitas & KR-01, KR-10 & Seluruh unsur & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 96 & KK-04 Data & KR-03, KR-06, KR-10 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 97 & KK-05 Aplikasi & KR-06, KR-10 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 98 & KK-06 Teknologi dan keamanan & KR-03, KR-10 & Cyber-Defense & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 99 & KK-07 Standar & KR-10 & – & \centering\arraybackslash Tidak\\ \hline
+\centering\arraybackslash 100 & KK-08 Solusi & KR-09, KR-10 & – & \centering\arraybackslash Tidak\\* \hline
+\centering\arraybackslash 101 & KK-09 Keterlacakan & KR-08, KR-10 & – & \centering\arraybackslash Tidak\\ \hline
+\end{longtable}
+\endgroup
+
+Keterangan: seluruh unsur = kesembilan unsur C6ISR; – = elemen tidak tertaut langsung ke unsur C6ISR, yaitu elemen tata kelola, sumber daya, dan kepatuhan (\ref{sec:III.4.1}). Jumlah elemen per KR adalah KR-01 = 40, KR-02 = 13, KR-03 = 20, KR-04 = 17, KR-05 = 7, KR-06 = 20, KR-07 = 24, KR-08 = 1, KR-09 = 3, dan KR-10 = 14. Sebanyak 101 dari 101 elemen terlacak ke KR (100\%), 21 elemen (20,8\%) telah mencatat KR sebelum penelusuran, dan 71 elemen (70,3\%) tertaut ke unsur C6ISR.

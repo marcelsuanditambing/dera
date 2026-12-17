@@ -22,7 +22,9 @@ Kemhan RI dipilih sebagai kasus karena dua alasan. Pertama, Kemhan RI menetapkan
 \item Sumber data. Data diperoleh dari dokumen dan regulasi Kemhan RI, data portofolio aplikasi dan infrastruktur, serta wawancara dengan unit kerja Kemhan RI, yaitu Pusat Data dan Informasi (\ref{sec:I.7.3}). Data primer tersebut telah memperoleh izin publikasi (Lampiran A).
 \end{enumerate}
 
-Penerapan mengikuti panduan pada Tabel~\ref{tab:III.23}. Struktur penerapan pada bab ini disajikan pada Tabel~\ref{tab:IV.1}.
+Kemhan RI telah memiliki Arsitektur SPBE, tetapi dokumennya bersifat terbatas sehingga tidak digunakan sebagai sumber data (\ref{sec:I.7.3}). EA Kemhan RI pada bab ini melengkapi, bukan menggantikan Arsitektur SPBE Kemhan RI. EA tersebut dapat menjadi masukan pemutakhiran Arsitektur SPBE Kemhan RI karena setiap domain DERA telah dipetakan ke domain Arsitektur SPBE (Tabel~\ref{tab:III.18}).
+
+Penerapan mengikuti panduan pada Tabel~\ref{tab:III.24}. Struktur penerapan pada bab ini disajikan pada Tabel~\ref{tab:IV.1}.
 
 \begingroup\small\setstretch{1.0}
 \begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.220\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.242\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.300\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.110\linewidth}|}
@@ -39,8 +41,8 @@ A. \textit{Architecture Vision} & Tujuan strategis, CRM, dan KR & Visi arsitektu
 B. \textit{Business Architecture} & BRA dan CRM & Aliran nilai, peta kapabilitas, dan arsitektur bisnis target & \centering\arraybackslash IV.4\\ \hline
 C. \textit{Information Systems Architectures} & DRA dan ARA & Arsitektur data dan aplikasi target & \centering\arraybackslash IV.5\\ \hline
 D. \textit{Technology Architecture} & TRA, posisi teknis, dan pola P3–P5 & Arsitektur teknologi dan keamanan target & \centering\arraybackslash IV.6\\ \hline
-E. \textit{Opportunities and Solutions} & Pola lintas domain dan ABB & Paket pekerjaan, SBB, arsitektur transisi, dan \textit{roadmap} & \centering\arraybackslash IV.7\\* \hline
-F. \textit{Migration Planning} & CRM dan tahapan adopsi & Prioritas paket pekerjaan dan rencana migrasi 2026–2030 & \centering\arraybackslash IV.8\\ \hline
+E. \textit{Opportunities and Solutions} & Pola lintas domain dan ABB & Paket pekerjaan, SBB beserta status penerapan ABB dan pola, arsitektur transisi, dan \textit{roadmap} & \centering\arraybackslash IV.7\\* \hline
+F. \textit{Migration Planning} & CRM dan tahapan adopsi & Prioritas paket pekerjaan dan rencana migrasi 2026–2030, serta dampak penerapan DERA & \centering\arraybackslash IV.8\\ \hline
 \end{longtable}
 \endgroup
 
@@ -54,7 +56,7 @@ Fase \textit{Preliminary} menetapkan DERA sebagai acuan EA Kemhan RI dan menyiap
 \subsection{Adopsi Prinsip Arsitektur DERA}
 \label{sec:IV.2.1}
 
-Kemhan RI mengadopsi kesembilan prinsip DERA secara utuh karena prinsip termasuk komponen wajib (Tabel~\ref{tab:III.24}). Setiap prinsip kemudian dijabarkan sesuai kondisi Kemhan RI, sebagaimana disajikan pada Tabel~\ref{tab:IV.2}.
+Kemhan RI mengadopsi kesembilan prinsip DERA secara utuh karena prinsip termasuk komponen wajib (Tabel~\ref{tab:III.25}). Setiap prinsip kemudian dijabarkan sesuai kondisi Kemhan RI, sebagaimana disajikan pada Tabel~\ref{tab:IV.2}.
 
 \begingroup\small\setstretch{1.0}
 \begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.228\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.471\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.205\linewidth}|}
@@ -173,7 +175,7 @@ Tabel~\ref{tab:IV.5} menunjukkan bahwa CDTO memimpin \textit{Architecture Board}
 \subsection{Repositori Arsitektur}
 \label{sec:IV.2.5}
 
-Repositori arsitektur Kemhan RI disusun mengikuti kelas \textit{Architecture Repository} TOGAF \cite{TOGAF2022} dan penempatan komponen DERA pada Tabel~\ref{tab:III.22}. Struktur repositori disajikan pada Tabel~\ref{tab:IV.6}.
+Repositori arsitektur Kemhan RI disusun mengikuti kelas \textit{Architecture Repository} TOGAF \cite{TOGAF2022} dan penempatan komponen DERA pada Tabel~\ref{tab:III.23}. Struktur repositori disajikan pada Tabel~\ref{tab:IV.6}.
 
 \begingroup\small\setstretch{1.0}
 \begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.342\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.594\linewidth}|}
@@ -296,7 +298,7 @@ Gambar~\ref{fig:IV.2} menunjukkan bahwa sebagian besar kapabilitas Kemhan RI ber
 \hline
 \textbf{Lapis CRM} & \textbf{Status Kapabilitas} & \textbf{Kondisi Saat Ini}\\ \hline
 \endhead
-Strategis dan tata kelola & Tersedia: kebijakan dan strategi, serta perencanaan kapabilitas dan kekuatan. Belum tersedia: tata kelola arsitektur dan transformasi digital. & Fungsi kebijakan dan perencanaan telah dijalankan direktorat jenderal terkait, tetapi belum ada unit yang mengorkestrasi transformasi digital lintas satuan kerja dan matra.\\* \hline
+Strategis dan tata kelola & Tersedia: kebijakan dan strategi, serta perencanaan kapabilitas dan kekuatan. Belum tersedia: tata kelola arsitektur dan transformasi digital. & Fungsi kebijakan dan perencanaan telah dijalankan direktorat jenderal terkait, tetapi belum ada unit yang mengorkestrasi transformasi digital lintas satuan kerja dan matra (Tabel~\ref{tab:II.1}).\\* \hline
 Operasional C6ISR & Parsial: \textit{intelligence}. Belum tersedia: gambaran situasi bersama. & Analisis intelijen pertahanan dijalankan Badan Informasi dan Komunikasi Intelijen Pertahanan, tetapi sistem dengan standar berbeda sulit bertukar informasi, sehingga gambaran situasi bersama dengan Mabes TNI belum tersedia.\\ \hline
 Pengelolaan sumber daya pertahanan & Tersedia: anggaran dan keuangan. Parsial: personel, materiil dan logistik, serta pengadaan dan industri pertahanan. & Pengelolaan anggaran didukung aplikasi umum SPBE. Sebaliknya, personel didukung lima aplikasi kepegawaian yang berfungsi serupa, materiil dan logistik baru didukung satu aplikasi sarana pertahanan, serta industri pertahanan didukung empat aplikasi potensi pertahanan. Seluruh aplikasi khusus tersebut berjalan terpisah dengan mekanisme autentikasi berbeda.\\ \hline
 Bersama & Parsial: seluruh kapabilitas. & Data terkotak per aplikasi tanpa kamus data dan klasifikasi, integrasi akses tunggal baru dirintis \cite{Pusdatin2026SSO}, dan seluruh layanan bertumpu pada satu pusat data tanpa pusat pemulihan bencana.\\* \hline
@@ -663,6 +665,8 @@ Pengaman Sistem Data Pertahanan & Mengamankan, memantau, menguji, dan merespons 
 
 Tabel~\ref{tab:IV.17} menunjukkan bahwa data dihasilkan oleh produsen data di satuan kerja, sedangkan pengelolaan dan penyebarluasannya dipusatkan pada Walidata Pertahanan. Kebijakan dan standar data ditetapkan oleh Bidang Tata Kelola Data pada unit DTO, kemudian dijalankan oleh walidata.
 
+Selain klasifikasi kerahasiaan, setiap entitas data diidentifikasi jenis data pribadinya, yaitu tidak mengandung data pribadi, mengandung data pribadi umum, atau mengandung data pribadi spesifik \cite{UU27Tahun2022}. Pada Tabel~\ref{tab:IV.15}, entitas pada area personel serta pendidikan dan kesehatan mengandung data pribadi. Rekam medis dan pasien serta klaim layanan kesehatan mengandung data pribadi spesifik karena memuat data kesehatan, sedangkan perkara dan dokumentasi hukum dapat memuat catatan kejahatan yang juga bersifat spesifik. Entitas tersebut berklasifikasi Terbatas, tetapi pemrosesannya juga wajib memenuhi UU 27/2022, termasuk penilaian dampak pelindungan data pribadi untuk data pribadi spesifik. Oleh karena itu, jenis data pribadi dicatat pada kamus data sebagai atribut setiap entitas, terpisah dari klasifikasi kerahasiaan.
+
 \subsubsection{Arsitektur Data Target}
 \label{sec:IV.5.1.3}
 
@@ -695,7 +699,7 @@ Analisis kesenjangan arsitektur data disajikan pada Tabel~\ref{tab:IV.18}.
 \centering\arraybackslash 1 & Standar dan definisi data & Definisi dan penamaan berbeda antaraplikasi & Kamus data dan standar penamaan yang seragam & Penetapan kamus data dan standar penamaan\\* \hline
 \centering\arraybackslash 2 & Integrasi dan berbagi-pakai & Data terkotak per aplikasi dan satuan kerja & Berbagi-pakai melalui Portal Satu Data Pertahanan & Pembangunan Portal Satu Data Pertahanan\\ \hline
 \centering\arraybackslash 3 & Tata kelola dan kepemilikan & Belum ada walidata dan produsen data yang baku & Walidata dan produsen data sesuai Permenhan 1/2023 & Penetapan penyelenggara Satu Data Pertahanan\\ \hline
-\centering\arraybackslash 4 & Klasifikasi & Belum ada klasifikasi yang tegas & Tiga tingkat klasifikasi & Penetapan dan penerapan klasifikasi data\\ \hline
+\centering\arraybackslash 4 & Klasifikasi & Belum ada klasifikasi yang tegas dan data pribadi belum diidentifikasi & Tiga tingkat klasifikasi dan identifikasi jenis data pribadi & Penetapan dan penerapan klasifikasi data serta identifikasi jenis data pribadi\\ \hline
 \centering\arraybackslash 5 & Keamanan dan akses & Kendali akses parsial per aplikasi & Kendali akses berbasis klasifikasi & Penerapan kendali akses dan pengamanan sistem data\\ \hline
 \centering\arraybackslash 6 & Interoperabilitas nasional & Pertukaran data manual atau terbatas & Interoperabilitas dengan Portal Satu Data Indonesia & Penetapan kode referensi, data induk, dan kaidah interoperabilitas\\* \hline
 \centering\arraybackslash 7 & Data C6ISR & Belum ada pertukaran data situasi dengan Mabes TNI & Pertukaran data situasi tingkat strategis melalui gerbang lintas domain & Penetapan standar pertukaran data bersama Mabes TNI\\ \hline
@@ -851,7 +855,7 @@ Penerapan prinsip DERA pada domain teknologi disajikan pada Tabel~\ref{tab:IV.22
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:IV.22} menunjukkan bahwa enam dari sembilan prinsip DERA diterapkan langsung pada domain teknologi. Selain prinsip, arsitektur teknologi mengadopsi posisi teknis DERA (Tabel~\ref{tab:III.19}), yaitu Peta Jalan Pelindungan Infrastruktur Informasi Vital Sektor Pertahanan \cite{Permenhan34Tahun2025}, ISO/IEC 27001 \cite{ISO27001}, Pedoman Pertahanan Siber \cite{Permenhan82Tahun2014}, Arsitektur SPBE Nasional \cite{Perpres132Tahun2022}, dan Sistem Komunikasi Data Kemhan dan TNI \cite{Permenhan37Tahun2025}, ditambah ketentuan telekomunikasi khusus pertahanan \cite{Permenhan8Tahun2016} sebagai standar internal Kemhan RI.
+Tabel~\ref{tab:IV.22} menunjukkan bahwa enam dari sembilan prinsip DERA diterapkan langsung pada domain teknologi. Selain prinsip, arsitektur teknologi mengadopsi posisi teknis DERA (Tabel~\ref{tab:III.20}), yaitu Peta Jalan Pelindungan Infrastruktur Informasi Vital Sektor Pertahanan \cite{Permenhan34Tahun2025}, ISO/IEC 27001 \cite{ISO27001}, Pedoman Pertahanan Siber \cite{Permenhan82Tahun2014}, Arsitektur SPBE Nasional \cite{Perpres132Tahun2022}, dan Sistem Komunikasi Data Kemhan dan TNI \cite{Permenhan37Tahun2025}, ditambah ketentuan telekomunikasi khusus pertahanan \cite{Permenhan8Tahun2016} sebagai standar internal Kemhan RI.
 
 \subsection{Arsitektur Teknologi Target}
 \label{sec:IV.6.3}
@@ -860,7 +864,7 @@ Arsitektur teknologi target dirancang untuk menutup kesenjangan \textit{baseline
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.96\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_IV.13_Arsitektur_Teknologi_Target_Berwarna.drawio.png}
+\includegraphics[width=0.96\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_IV.13_Arsitektur_Teknologi_Target_Revisi.png}
 \caption{Arsitektur Teknologi Target}
 \label{fig:IV.13}
 \end{figure}
@@ -873,6 +877,7 @@ Gambar~\ref{fig:IV.13} menunjukkan bahwa arsitektur teknologi target terdiri ata
 \item Gerbang lintas domain, yang mengendalikan pertukaran data antara kedua domain sesuai pola P5.
 \item Pusat data utama di Pusat Data dan Informasi, Pondok Labu, dan pusat pemulihan bencana yang diusulkan berlokasi di Kemhan IKN\label{sk:IKN}. Keduanya beroperasi aktif-aktif dengan replikasi data, sehingga titik tunggal kegagalan dapat dihilangkan. Lokasi IKN dipilih karena terpisah secara geografis dari pusat data utama. Karena jaraknya jauh, replikasi dilakukan secara asinkron.
 \item Keamanan siber berlapis yang membentang pada kedua domain, dengan pusat operasi keamanan sebagai pusat pemantauan.
+\item Manajemen layanan TI, yang memadukan pemantauan, manajemen insiden, dan manajemen konfigurasi untuk seluruh layanan pada kedua domain, sesuai kategori Manajemen layanan TI pada TRA (Tabel~\ref{tab:III.15}).
 \end{enumerate}
 
 Komputasi \textit{edge} tidak diterapkan pada Kemhan RI karena digunakan pada tingkat platform dan satuan di bawah Mabes TNI.
@@ -921,17 +926,18 @@ Analisis kesenjangan arsitektur teknologi disajikan pada Tabel~\ref{tab:IV.24}.
 \centering\arraybackslash 3 & Penyimpanan & Penyimpanan tanpa redundansi & Penyimpanan utama dan cadangan yang redundan & Penyediaan redundansi dan cadangan data\\ \hline
 \centering\arraybackslash 4 & Jaringan & Belum tersegmentasi dan belum lintas matra & Tersegmentasi, terenkripsi, dan berlapis PACE & Penataan jaringan dan penerapan skema PACE\\ \hline
 \centering\arraybackslash 5 & Integrasi & Belum ada lapisan integrasi & Lapisan integrasi (API \textit{gateway}, SSO/IAM, dan pertukaran data) & Pembangunan lapisan integrasi\\ \hline
-\centering\arraybackslash 6 & Domain klasifikasi & Belum ada jaringan operasional terklasifikasi yang terpisah & Domain operasional terklasifikasi dengan gerbang lintas domain & Pembangunan jaringan terklasifikasi dan gerbang lintas domain\\* \hline
-\centering\arraybackslash 7 & Keamanan & Parsial (kematangan level 1–2) & Menyeluruh dengan pusat operasi keamanan (kematangan level 3) & Penerapan komponen keamanan per domain\\ \hline
+\centering\arraybackslash 6 & Domain klasifikasi & Belum ada jaringan operasional terklasifikasi yang terpisah & Domain operasional terklasifikasi dengan gerbang lintas domain & Pembangunan jaringan terklasifikasi dan gerbang lintas domain\\ \hline
+\centering\arraybackslash 7 & Keamanan & Parsial (kematangan level 1–2) & Menyeluruh dengan pusat operasi keamanan (kematangan level 3) & Penerapan komponen keamanan per domain\\* \hline
+\centering\arraybackslash 8 & Manajemen layanan TI & Belum ada manajemen layanan TI yang terpadu & Pemantauan, manajemen insiden, dan manajemen konfigurasi terpadu untuk kedua domain & Penerapan manajemen layanan TI\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:IV.24} menunjukkan bahwa kesenjangan 1 merupakan risiko terbesar karena gangguan pada satu pusat data dapat menghentikan seluruh layanan pertahanan.
+Tabel~\ref{tab:IV.24} menunjukkan bahwa kesenjangan 1 merupakan risiko terbesar karena gangguan pada satu pusat data dapat menghentikan seluruh layanan pertahanan. Kesenjangan 8 berasal dari kategori Manajemen layanan TI pada TRA dan ditutup bersama infrastruktur pusat data, karena pemantauan dan manajemen insiden dibutuhkan untuk menjaga ketersediaan layanan.
 
 \section{Fase E: Opportunities and Solutions}
 \label{sec:IV.7}
 
-Fase \textit{Opportunities and Solutions} menerjemahkan hasil Fase B hingga D menjadi rencana pelaksanaan. Sesuai Tabel~\ref{tab:III.23}, fase ini menggunakan pola lintas domain dan ABB DERA untuk mengelompokkan kesenjangan ke dalam paket pekerjaan, mewujudkan ABB menjadi SBB, serta menyusun arsitektur transisi dan \textit{roadmap} arsitektur.
+Fase \textit{Opportunities and Solutions} menerjemahkan hasil Fase B hingga D menjadi rencana pelaksanaan. Sesuai Tabel~\ref{tab:III.24}, fase ini menggunakan pola lintas domain dan ABB DERA untuk mengelompokkan kesenjangan ke dalam paket pekerjaan, mewujudkan ABB menjadi SBB, serta menyusun arsitektur transisi dan \textit{roadmap} arsitektur.
 
 \subsection{Atribut Perubahan dan Kendala}
 \label{sec:IV.7.1}
@@ -997,13 +1003,13 @@ Kesenjangan dari Fase B hingga D disatukan agar inisiatif yang beririsan tidak d
 \centering\arraybackslash 2 & Proses bisnis, manajemen perubahan, dan talenta digital & Proses terfragmentasi, perubahan tidak dikelola, koordinasi lintas matra \textit{ad hoc}, dan kompetensi digital terbatas & Tabel~\ref{tab:IV.14} (3–6)\\ \hline
 \centering\arraybackslash 3 & Standar dan berbagi-pakai data & Data terkotak tanpa standar, klasifikasi, dan kanal berbagi-pakai & Tabel~\ref{tab:IV.18} (1, 2, 4, 6)\\ \hline
 \centering\arraybackslash 4 & Integrasi dan portofolio aplikasi & Aplikasi berdiri sendiri dan sebagian berfungsi serupa, akun terpisah, serta belum ada lapisan integrasi & Tabel~\ref{tab:IV.21} (1–3); Tabel~\ref{tab:IV.24} (5)\\ \hline
-\centering\arraybackslash 5 & Infrastruktur pusat data dan jaringan & Satu pusat data tanpa pusat pemulihan bencana, server fisik, serta jaringan belum tersegmentasi dan belum berlapis & Tabel~\ref{tab:IV.24} (1–4)\\ \hline
+\centering\arraybackslash 5 & Infrastruktur pusat data dan jaringan & Satu pusat data tanpa pusat pemulihan bencana, server fisik, jaringan belum tersegmentasi dan belum berlapis, serta manajemen layanan TI belum terpadu & Tabel~\ref{tab:IV.24} (1–4, 8)\\ \hline
 \centering\arraybackslash 6 & Keamanan siber dan domain klasifikasi & Pelindungan parsial dan belum ada jaringan operasional terklasifikasi & Tabel~\ref{tab:IV.18} (5); Tabel~\ref{tab:IV.24} (6, 7)\\* \hline
 \centering\arraybackslash 7 & Dukungan C6ISR & Belum ada gambaran situasi bersama, pertukaran data situasi, maupun aplikasi operasional C6ISR bersama Mabes TNI & Tabel~\ref{tab:IV.14} (7); Tabel~\ref{tab:IV.18} (7); Tabel~\ref{tab:IV.21} (4)\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:IV.27} menunjukkan bahwa 26 kesenjangan dari tiga fase mengerucut menjadi tujuh kelompok. Penggabungan ini mencegah inisiatif yang sama dianggarkan dan dilaksanakan lebih dari satu kali.
+Tabel~\ref{tab:IV.27} menunjukkan bahwa 27 kesenjangan dari tiga fase mengerucut menjadi tujuh kelompok. Penggabungan ini mencegah inisiatif yang sama dianggarkan dan dilaksanakan lebih dari satu kali.
 
 \subsection{Paket Pekerjaan}
 \label{sec:IV.7.3}
@@ -1022,39 +1028,48 @@ Ketujuh kelompok kesenjangan ditetapkan menjadi tujuh paket pekerjaan, sebagaima
 \endhead
 WP-01 & Tata Kelola dan Organisasi Transformasi & Pembentukan DTO dan \textit{Architecture Board}; adopsi DERA; penetapan penyelenggara Satu Data Pertahanan; tata kelola portofolio aplikasi & Biro Organisasi dan Tata Laksana; DTO\\* \hline
 WP-02 & Proses Bisnis, Manajemen Perubahan, dan Talenta Digital & Standardisasi proses lintas unit; mekanisme koordinasi lintas matra; manajemen perubahan; pengembangan talenta digital & DTO; Biro Kepegawaian; Badan Pengembangan SDM Pertahanan\\ \hline
-WP-03 & Satu Data Pertahanan & Klasifikasi data, kamus data, dan standar penamaan; Portal Satu Data Pertahanan; kode referensi dan data induk & Pusat Data dan Informasi; DTO (Bidang Tata Kelola Data)\\ \hline
+WP-03 & Satu Data Pertahanan & Klasifikasi data, kamus data, dan standar penamaan; Portal Satu Data Pertahanan; kode referensi dan data induk; identifikasi jenis data pribadi, penilaian dampak pelindungan data pribadi, dan penunjukan pejabat pelindungan data pribadi & Pusat Data dan Informasi; DTO (Bidang Tata Kelola Data)\\ \hline
 WP-04 & Platform Integrasi dan Rasionalisasi Aplikasi & Rasionalisasi aplikasi; Platform Integrasi Pertahanan; SSO/IAM; dasbor eksekutif & Pusat Data dan Informasi; satuan kerja pemilik aplikasi\\ \hline
-WP-05 & Infrastruktur Pusat Data dan Jaringan & DRC dan replikasi; virtualisasi dan kontainer; jaringan tersegmentasi; skema PACE & Pusat Data dan Informasi\\ \hline
+WP-05 & Infrastruktur Pusat Data dan Jaringan & DRC dan replikasi; virtualisasi dan kontainer; jaringan tersegmentasi; skema PACE; manajemen layanan TI (pemantauan, insiden, dan konfigurasi) & Pusat Data dan Informasi\\ \hline
 WP-06 & Keamanan Siber dan Domain Klasifikasi & Keamanan dasar dan VAPT; pusat operasi keamanan; jaringan operasional terklasifikasi dan gerbang lintas domain; kematangan level 3 & Pusat Siber dan Intelijen Teknologi Pertahanan; Pusat Data dan Informasi\\* \hline
 WP-07 & Dukungan C6ISR bersama Mabes TNI & Standar pertukaran data situasi; hak akses dan pengembangan TPT tingkat strategis & DTO; Badan Informasi dan Komunikasi Intelijen Pertahanan; Mabes TNI\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:IV.28} menunjukkan bahwa DTO mengarahkan seluruh paket melalui \textit{Architecture Board}, sedangkan Pusat Data dan Informasi menjadi pelaksana utama paket data, aplikasi, dan infrastruktur. WP-07 melibatkan Mabes TNI karena TPT digunakan bersama. Setiap paket kemudian mewujudkan ABB DERA menjadi SBB sesuai kondisi Kemhan RI, sebagaimana disajikan pada Tabel~\ref{tab:IV.29}.
+Tabel~\ref{tab:IV.28} menunjukkan bahwa DTO mengarahkan seluruh paket melalui \textit{Architecture Board}, sedangkan Pusat Data dan Informasi menjadi pelaksana utama paket data, aplikasi, dan infrastruktur. WP-07 melibatkan Mabes TNI karena TPT digunakan bersama. Setiap paket kemudian mewujudkan ABB DERA menjadi SBB sesuai kondisi Kemhan RI, sedangkan status penerapan seluruh ABB dan pola DERA ditetapkan dengan aturan keputusan pada III.5.3. Keduanya disajikan pada Tabel~\ref{tab:IV.29}.
 
 \begingroup\small\setstretch{1.0}
 \begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.308\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.460\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.137\linewidth}|}
 \caption{Perwujudan ABB DERA menjadi SBB Kemhan RI}\label{tab:IV.29}\\
 \hline
-\textbf{ABB DERA} & \textbf{SBB Kemhan RI} & \textbf{Paket}\\ \hline
+\textbf{Komponen DERA} & \textbf{Perwujudan pada Kemhan RI} & \textbf{Paket}\\ \hline
 \endfirsthead
 \multicolumn{3}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
 \hline
-\textbf{ABB DERA} & \textbf{SBB Kemhan RI} & \textbf{Paket}\\ \hline
+\textbf{Komponen DERA} & \textbf{Perwujudan pada Kemhan RI} & \textbf{Paket}\\ \hline
 \endhead
 ABB-01 Layanan identitas dan akses tunggal & Perluasan SSO Pusat Data dan Informasi menjadi SSO/IAM tingkat \textit{enterprise} \cite{Pusdatin2026SSO} & WP-04\\* \hline
 ABB-02 Layanan pertukaran data lintas entitas & Platform Integrasi Pertahanan dengan API \textit{gateway} & WP-04\\ \hline
 ABB-03 Portal dan katalog data & Portal Satu Data Pertahanan & WP-03\\ \hline
 ABB-04 Gambaran situasi bersama & TPT tingkat strategis & WP-07\\ \hline
+ABB-05 Fusi data multi-sensor & Tidak berlaku. Fusi data sensor berada pada lingkup Mabes TNI dan matra. Kemhan RI menetapkan standar data situasi bersama Mabes TNI & –\\ \hline
+ABB-06 Antarmuka komando-kendali dengan sistem tempur & Tidak berlaku. Sistem tempur berada pada lingkup Mabes TNI dan matra. Kemhan RI menetapkan kebijakan standar antarmuka & –\\ \hline
 ABB-07 Analitik dan dukungan keputusan & Dasbor eksekutif dan analitik pimpinan & WP-04\\ \hline
 ABB-08 Pusat data dan pemulihan bencana aktif-aktif & Pusat data Pondok Labu dan DRC (usulan: Kemhan IKN) & WP-05\\ \hline
+ABB-09 Node komputasi \textit{edge} & Tidak berlaku hingga 2030. Komputasi \textit{edge} digunakan pada pangkalan, pusat komando wilayah, dan platform di lingkup Mabes TNI & –\\ \hline
 ABB-10 Komunikasi berlapis PACE & Skema PACE Kemhan RI berbasis serat optik, satelit, dan radio & WP-05\\ \hline
-ABB-11 Jaringan operasional terklasifikasi dan gerbang lintas domain & Jaringan Rahasia Kemhan RI yang terhubung dengan Mabes TNI & WP-06\\* \hline
+ABB-11 Jaringan operasional terklasifikasi dan gerbang lintas domain & Jaringan Rahasia Kemhan RI yang terhubung dengan Mabes TNI & WP-06\\ \hline
 ABB-12 Pusat operasi keamanan & Pusat operasi keamanan yang memadukan VAPT, SIEM, dan CSIRT yang telah ada & WP-06\\ \hline
+P1 Siklus C6ISR tertutup & Sebagian. Kemhan RI berperan pada tingkat strategis melalui TPT, sedangkan siklus ISR–K2–penindak dijalankan Mabes TNI & WP-07\\ \hline
+P2 Komando dan kendali berjenjang & TPT tingkat strategis dengan hak akses berjenjang bersama Mabes TNI & WP-07\\ \hline
+P3 Komputasi terdistribusi & Sebagian. Pusat data dan DRC diterapkan pada tingkat pusat, sedangkan tingkat \textit{edge} dan platform tidak berlaku & WP-05\\ \hline
+P4 Komunikasi berlapis & Skema PACE Kemhan RI & WP-05\\ \hline
+P5 Pemisahan domain klasifikasi & Jaringan Rahasia Kemhan RI dengan gerbang lintas domain & WP-06\\* \hline
+P6 Pertukaran data lintas entitas & Platform Integrasi Pertahanan, Portal Satu Data Pertahanan, dan kamus data bersama & WP-03, WP-04\\ \hline
 \end{longtable}
 \endgroup
 
-Tabel~\ref{tab:IV.29} menunjukkan bahwa sembilan dari dua belas ABB DERA diwujudkan pada Kemhan RI. ABB-05, ABB-06, dan ABB-09 tidak diwujudkan karena berada pada lingkup Mabes TNI. Sebagian paket menjadi prasyarat bagi paket lainnya, sebagaimana ditunjukkan pada Gambar~\ref{fig:IV.14}.
+Tabel~\ref{tab:IV.29} menunjukkan bahwa sembilan dari dua belas ABB DERA diwujudkan pada Kemhan RI. ABB-05, ABB-06, dan ABB-09 tidak diwujudkan karena berada pada lingkup Mabes TNI, sedangkan Kemhan RI tetap menetapkan standar data dan antarmuka agar ketiganya dapat terhubung dengan EA Kemhan RI. Dari enam pola, P2, P4, P5, dan P6 diterapkan, sedangkan P1 dan P3 diterapkan sebagian sesuai mandat Kemhan RI. Sebagian paket menjadi prasyarat bagi paket lainnya, sebagaimana ditunjukkan pada Gambar~\ref{fig:IV.14}.
 
 \begin{figure}[htbp]
 \centering
@@ -1110,7 +1125,7 @@ Berdasarkan ketergantungan dan kesiapan tersebut, strategi implementasi yang dip
 Bisnis & DTO dan \textit{Architecture Board} berjalan; DERA diadopsi & Proses bisnis terstandar; koordinasi lintas matra terlembaga & Budaya transformasi berkelanjutan\\* \hline
 Data & Penyelenggara Satu Data, klasifikasi, dan kamus data ditetapkan & Portal Satu Data Pertahanan beroperasi & Interoperabilitas dengan Portal Satu Data Indonesia\\ \hline
 Aplikasi & Peta rasionalisasi aplikasi tersedia & Platform integrasi dan SSO/IAM beroperasi; aplikasi berfungsi serupa digabungkan & Aplikasi terintegrasi penuh; dasbor eksekutif beroperasi\\ \hline
-Teknologi & Desain dan penganggaran DRC, keamanan dasar tersedia & DRC dibangun, Virtualisasi, jaringan tersegmentasi, PACE, pusat operasi keamanan, dan jaringan terklasifikasi beroperasi & Pusat data dan DRC aktif-aktif; kematangan keamanan siber level 3\\* \hline
+Teknologi & Desain dan penganggaran DRC, keamanan dasar tersedia & DRC dibangun, Virtualisasi, jaringan tersegmentasi, PACE, manajemen layanan TI, pusat operasi keamanan, dan jaringan terklasifikasi beroperasi & Pusat data dan DRC aktif-aktif; kematangan keamanan siber level 3\\* \hline
 C6ISR & Standar pertukaran data situasi dan hak akses TPT ditetapkan & TPT tingkat strategis dikembangkan & TPT beroperasi bersama Mabes TNI\\ \hline
 \end{longtable}
 \endgroup
@@ -1134,7 +1149,7 @@ Gambar~\ref{fig:IV.15} menempatkan setiap paket pekerjaan pada tiga horizon wakt
 \section{Fase F: Migration Planning}
 \label{sec:IV.8}
 
-Fase \textit{Migration Planning} menyusun rencana implementasi dan migrasi berdasarkan paket pekerjaan, arsitektur transisi, dan \textit{roadmap} arsitektur. Fase ini menggunakan CRM dan tahapan adopsi DERA sebagai acuan prioritas (Tabel~\ref{tab:III.23}).
+Fase \textit{Migration Planning} menyusun rencana implementasi dan migrasi berdasarkan paket pekerjaan, arsitektur transisi, dan \textit{roadmap} arsitektur. Fase ini menggunakan CRM dan tahapan adopsi DERA sebagai acuan prioritas (Tabel~\ref{tab:III.24}).
 
 \subsection{Tata Kelola Implementasi}
 \label{sec:IV.8.1}
@@ -1248,3 +1263,30 @@ Tahap 3: Pertahanan Cerdas Terintegrasi & 2029–2030 & Penyelesaian WP-07 dan W
 \endgroup
 
 Tabel~\ref{tab:IV.35} menunjukkan bahwa setiap tahap memiliki titik keputusan. Apabila suatu tahap belum tercapai, \textit{Architecture Board} dapat menyesuaikan jadwal tahap berikutnya tanpa mengubah arsitektur target. Target kematangan keamanan siber level 3 pada tahun 2029 berada pada Tahap 3. Pengalaman penerapan pada setiap tahap juga menjadi umpan balik bagi pemutakhiran DERA.
+
+\subsection{Dampak Penerapan DERA: Kondisi Saat Ini dan Target 2030}
+\label{sec:IV.8.5}
+
+Dampak penerapan DERA dilihat dari perubahan kondisi Kemhan RI pada setiap lapisan setelah rencana migrasi selesai pada tahun 2030. Perubahan tersebut beserta komponen DERA yang menggerakkannya disajikan pada Tabel~\ref{tab:IV.36}.
+
+\begingroup\small\setstretch{1.0}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.142\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.241\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.245\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.241\linewidth}|}
+\caption{Dampak Penerapan DERA pada Kemhan RI}\label{tab:IV.36}\\
+\hline
+\textbf{Lapisan} & \textbf{Kondisi Saat Ini} & \textbf{Target 2030} & \textbf{Komponen DERA Penggerak}\\ \hline
+\endfirsthead
+\multicolumn{4}{l}{\small\itshape \tablename\ \thetable{} (lanjutan)}\\
+\hline
+\textbf{Lapisan} & \textbf{Kondisi Saat Ini} & \textbf{Target 2030} & \textbf{Komponen DERA Penggerak}\\ \hline
+\endhead
+Tata kelola & Pusat Data dan Informasi berperan sebagai pengelola operasional; belum ada tata kelola arsitektur lintas unit & DTO yang dipimpin CDTO dan \textit{Architecture Board} dengan DERA sebagai acuan & Prinsip, kriteria kesesuaian, dan mekanisme adopsi (WP-01)\\* \hline
+Kapabilitas & Tiga dari 16 kapabilitas tersedia, sepuluh parsial, dan tiga belum tersedia & Seluruh kapabilitas dalam cakupan memiliki penanggung jawab; kapabilitas parsial didukung layanan digital terpadu & CRM dan BRA (WP-01, WP-02)\\ \hline
+Data & Data terkotak per aplikasi; belum ada kamus data, klasifikasi, dan identifikasi data pribadi & Satu Data Pertahanan yang terklasifikasi, memuat jenis data pribadi, dan interoperabel dengan Portal Satu Data Indonesia & DRA, pola P6, dan ABB-03 (WP-03)\\ \hline
+Aplikasi & 71 aplikasi khusus bersifat silo, 32 di antaranya berfungsi serupa & 32 aplikasi digabungkan menjadi dua layanan terpadu; seluruh aplikasi terhubung melalui platform integrasi dan SSO/IAM & ARA, pola P6, serta ABB-01, ABB-02, dan ABB-07 (WP-04)\\ \hline
+Teknologi & Satu pusat data tanpa DRC; jaringan belum tersegmentasi; manajemen layanan TI belum terpadu & Pusat data dan DRC aktif-aktif, komunikasi berlapis PACE, dan manajemen layanan TI terpadu & TRA, pola P3 dan P4, serta ABB-08 dan ABB-10 (WP-05)\\ \hline
+Keamanan & Parsial dengan kematangan level 1–2; belum ada pemisahan domain klasifikasi & Pusat operasi keamanan, jaringan operasional terklasifikasi dengan gerbang lintas domain, dan kematangan level 3 & Posisi teknis, pola P5, serta ABB-11 dan ABB-12 (WP-06)\\* \hline
+C6ISR & Belum ada gambaran situasi bersama dengan Mabes TNI & TPT tingkat strategis yang digunakan bersama Mabes TNI sesuai hak akses & Pola P1 dan P2 serta ABB-04 (WP-07)\\ \hline
+\end{longtable}
+\endgroup
+
+Tabel~\ref{tab:IV.36} menunjukkan bahwa setiap perubahan digerakkan oleh komponen DERA dan diwujudkan melalui paket pekerjaan. DERA tidak mengubah fase ADM, tetapi menyediakan titik awal setiap fase, sehingga Kemhan RI tidak perlu merumuskan muatan pertahanan dari awal.
