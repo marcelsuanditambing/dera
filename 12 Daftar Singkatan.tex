@@ -6,9 +6,11 @@
 
 % Hanya singkatan yang muncul di Bab I–V. Kolom "Pemakaian pertama kali" diisi
 % otomatis lewat \pageref ke label sk:<singkatan> pada pemakaian pertama di teks.
+% Judul kolom ketiga rata kiri dan sejajar atas seperti template Mei 2019
+% (lebar sel 2,7 cm sehingga terbagi "Pemakaian / pertama kali / pada halaman").
 \begingroup\singlespacing
 \begin{longtable}{@{} l >{\raggedright\arraybackslash}p{7.0cm} c @{}}
-\multicolumn{1}{l}{SINGKATAN} & \multicolumn{1}{c}{Nama} & \multicolumn{1}{c}{\parbox[b]{3.2cm}{\centering Pemakaian pertama kali pada halaman}} \\[0.5em]
+\multicolumn{1}{l}{SINGKATAN} & \multicolumn{1}{c}{Nama} & \multicolumn{1}{l}{\parbox[t]{2.7cm}{\raggedright Pemakaian pertama kali pada halaman\strut\par\vspace{0.5em}}} \\
 \endhead
 ABB & \textit{Architecture Building Block} & \pageref{sk:ABB} \\
 AD & Angkatan Darat & \pageref{sk:AD} \\
