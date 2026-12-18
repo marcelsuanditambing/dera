@@ -10,7 +10,7 @@
 
 Analisis kebutuhan merumuskan kebutuhan yang harus dipenuhi oleh arsitektur referensi pertahanan. Analisis ini merupakan pelaksanaan tahap \textit{Defining the Objectives for a Solution} pada DSRM \cite{Peffers2007}. Alur analisis ditunjukkan pada Gambar~\ref{fig:III.1}.
 
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
 \includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_III.1_Alur_Analisis_Kebutuhan.drawio.png}
 \caption{Alur Analisis Kebutuhan Arsitektur Referensi}
@@ -51,8 +51,9 @@ Kelompok 1 dan 2 merupakan pengguna langsung DERA, sedangkan kelompok 3 dan 4 me
 
 Karakteristik domain pertahanan yang membedakannya dari domain pemerintahan umum dirangkum pada Tabel~\ref{tab:III.1}. Karakteristik dalam penelitian ini adalah ciri lingkungan pertahanan Indonesia yang mengarahkan atau membatasi rancangan arsitektur. Karakteristik tersebut mencakup karakteristik umum organisasi pertahanan modern dan karakteristik khas Indonesia yang ditetapkan oleh regulasi, doktrin, dan kondisi nasional.
 
-\begingroup\setstretch{1.0}
-\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.055\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.187\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.355\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.275\linewidth}|}
+% Lebar kolom dan tabcolsep 4pt diatur agar tabel lebih pendek
+\begingroup\setstretch{1.0}\setlength{\tabcolsep}{4pt}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.058\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.196\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.431\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.228\linewidth}|}
 \caption{Karakteristik Domain Pertahanan}\label{tab:III.1}\\
 \hline
 \textbf{No.} & \textbf{Karakteristik} & \textbf{Uraian} & \textbf{Implikasi bagi Arsitektur Referensi}\\ \hline
@@ -277,7 +278,7 @@ Tabel~\ref{tab:III.7} menunjukkan bahwa pada tingkat EA, setiap unsur C6ISR memi
 
 Berdasarkan implikasi perancangan pada Tabel~\ref{tab:III.4}, DERA disusun dalam tiga lapis, sebagaimana ditunjukkan pada Gambar~\ref{fig:III.2}.
 
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
 \includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_III.2_Struktur_DERA.drawio.png}
 \caption{Struktur DERA}
@@ -320,14 +321,14 @@ Tabel~\ref{tab:III.8} menunjukkan bahwa metamodel DERA menghubungkan unsur C6ISR
 
 Hubungan antarentitas pada Tabel~\ref{tab:III.8} divisualisasikan pada Gambar~\ref{fig:III.3}.
 
-Gambar~\ref{fig:III.3} menunjukkan bahwa rantai utama metamodel DERA berawal dari unsur C6ISR yang diwujudkan oleh kapabilitas, kemudian direalisasikan oleh proses dan layanan bisnis, didukung oleh layanan aplikasi, dan berjalan pada layanan teknologi. Prinsip, standar, pola, dan kebutuhan arsitektur referensi untuk mengarahkan, membatasi, dan mengikat elemen-elemennya.
-
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
 \includegraphics[width=0.81\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_Metamodel_DERA.drawio.png}
 \caption{Metamodel DERA}
 \label{fig:III.3}
 \end{figure}
+
+Gambar~\ref{fig:III.3} menunjukkan bahwa rantai utama metamodel DERA berawal dari unsur C6ISR yang diwujudkan oleh kapabilitas, kemudian direalisasikan oleh proses dan layanan bisnis, didukung oleh layanan aplikasi, dan berjalan pada layanan teknologi. Prinsip, standar, pola, dan kebutuhan arsitektur referensi untuk mengarahkan, membatasi, dan mengikat elemen-elemennya.
 
 \section{Fondasi DERA}
 \label{sec:III.3}
@@ -355,8 +356,9 @@ Berdasarkan analisis pengguna pada III.1.2, sasaran pengguna DERA terdiri atas t
 
 Prinsip arsitektur mengarahkan keputusan perancangan pada seluruh arsitektur turunan agar konsisten. Setiap prinsip DERA dirumuskan dalam format pernyataan, rasional, dan implikasi menurut TOGAF \cite{TOGAF2022}, dengan mengacu pada CSPA yang menetapkan prinsip bersama bagi satu sektor \cite{UNECECSPA2014}. Isi prinsip diturunkan dari kebutuhan arsitektur referensi (Tabel~\ref{tab:III.2}), sedangkan rasionalnya bersumber dari kebijakan pertahanan dan regulasi nasional. Jumlah prinsip dibatasi pada sembilan prinsip tingkat tinggi agar tetap mengarahkan tanpa mengurangi fleksibilitas arsitektur turunan. Prinsip DERA beserta keterlacakannya terhadap kebutuhan arsitektur referensi disajikan pada Tabel~\ref{tab:III.9}.
 
-\begingroup\setstretch{1.0}
-\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.175\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.196\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.180\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.199\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.090\linewidth}|}
+% Lebar kolom dan tabcolsep 4pt diatur agar tabel lebih pendek
+\begingroup\setstretch{1.0}\setlength{\tabcolsep}{4pt}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.192\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.178\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.271\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.191\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.059\linewidth}|}
 \caption{Prinsip Arsitektur Pertahanan}\label{tab:III.9}\\
 \hline
 \textbf{Prinsip} & \textbf{Pernyataan} & \textbf{Rasional} & \textbf{Implikasi} & \textbf{KR}\\ \hline
@@ -435,7 +437,7 @@ Model referensi DERA menerjemahkan fondasi DERA ke dalam kapabilitas, empat doma
 
 \textit{Capability Reference Model} (CRM) memetakan kapabilitas yang dibutuhkan organisasi pertahanan, tanpa bergantung pada unit atau sistem yang melaksanakannya. CRM menggabungkan kapabilitas operasional C6ISR dengan kapabilitas strategis dan pengelolaan sumber daya, karena kementerian pertahanan menjalankan fungsi kebijakan, pengadaan, dan pengelolaan sumber daya nasional \cite{UU3Tahun2002}. Strukturnya mengadaptasi peta kapabilitas dalam TOGAF \cite{TOGAF2022}, sedangkan cakupannya diselaraskan dengan \textit{Joint Capability Areas} (JCA) Departemen Pertahanan Amerika Serikat \cite{CJCSM512301A} dan NATO C3 Taxonomy \cite{NATOC3Taxonomy}. Lapis operasional C6ISR disusun mengikuti siklus \textit{sense}, \textit{make sense}, dan \textit{act} pada JADC2 \cite{USDoD2022}. Struktur CRM ditunjukkan pada Gambar~\ref{fig:III.4}.
 
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
 \includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_III.3_Capability_Reference_Model.drawio.png}
 \caption{\textit{Capability Reference Model} DERA}
@@ -579,17 +581,18 @@ Tabel~\ref{tab:III.15} menunjukkan bahwa TRA memisahkan jaringan administrasi da
 
 Pola lintas domain memadukan elemen keempat domain untuk setiap fungsi C6ISR, sehingga keterpaduan siklus C6ISR tetap terjaga. Keenam pola DERA ditunjukkan pada Gambar~\ref{fig:III.5}.
 
-Gambar~\ref{fig:III.5} menunjukkan bahwa seluruh unsur C6ISR berada pada domain operasional terklasifikasi, sedangkan pertukaran dengan domain administrasi dilakukan melalui gerbang lintas domain. Uraian setiap pola disajikan pada Tabel~\ref{tab:III.16}.
-
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
 \includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_III.4_Pola_Arsitektur_Lintas_Domain.drawio.png}
 \caption{Pola Arsitektur Lintas Domain C6ISR}
 \label{fig:III.5}
 \end{figure}
 
-\begingroup\setstretch{1.0}
-\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.170\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.229\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.291\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.181\linewidth}|}
+Gambar~\ref{fig:III.5} menunjukkan bahwa seluruh unsur C6ISR berada pada domain operasional terklasifikasi, sedangkan pertukaran dengan domain administrasi dilakukan melalui gerbang lintas domain. Uraian setiap pola disajikan pada Tabel~\ref{tab:III.16}.
+
+% Lebar kolom dan tabcolsep 4pt diatur agar tabel lebih pendek
+\begingroup\setstretch{1.0}\setlength{\tabcolsep}{4pt}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.158\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.180\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.364\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.210\linewidth}|}
 \caption{Pola Arsitektur Lintas Domain C6ISR}\label{tab:III.16}\\
 \hline
 \textbf{Pola} & \textbf{Masalah} & \textbf{Solusi Acuan} & \textbf{Unsur C6ISR}\\ \hline
@@ -687,8 +690,9 @@ Tabel~\ref{tab:III.19} menunjukkan bahwa ketujuh aspek evaluasi Pemerintah Digit
 
 Posisi teknis DERA menetapkan standar yang wajib diikuti arsitektur turunan, sebagaimana disajikan pada Tabel~\ref{tab:III.20}.
 
-\begingroup\setstretch{1.0}
-\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.228\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.425\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.251\linewidth}|}
+% Lebar kolom dan tabcolsep 4pt diatur agar tabel lebih pendek
+\begingroup\setstretch{1.0}\setlength{\tabcolsep}{4pt}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.216\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.439\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.279\linewidth}|}
 \caption{Posisi Teknis DERA}\label{tab:III.20}\\
 \hline
 \textbf{Kategori} & \textbf{Ketentuan} & \textbf{Acuan}\\ \hline
@@ -709,8 +713,9 @@ Tabel~\ref{tab:III.20} menunjukkan bahwa ketentuan data, keamanan, pemerintahan 
 
 Posisi teknis tersebut diwujudkan dalam \textit{Architecture Building Blocks} (ABB) yang dapat digunakan ulang oleh arsitektur turunan, sebagaimana disajikan pada Tabel~\ref{tab:III.21}.
 
-\begingroup\setstretch{1.0}
-\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.095\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.353\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.138\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.127\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.127\linewidth}|}
+% Lebar kolom dan tabcolsep 4pt diatur agar tabel lebih pendek
+\begingroup\setstretch{1.0}\setlength{\tabcolsep}{4pt}
+\begin{longtable}{|>{\raggedright\arraybackslash\hspace{0pt}}p{0.121\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.354\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.146\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.135\linewidth}|>{\raggedright\arraybackslash\hspace{0pt}}p{0.135\linewidth}|}
 \caption{Katalog \textit{Architecture Building Blocks} DERA}\label{tab:III.21}\\
 \hline
 \textbf{Kode} & \textbf{\textit{Building Block}} & \textbf{Domain} & \textbf{Pola} & \textbf{KR}\\ \hline
@@ -753,7 +758,7 @@ Tabel~\ref{tab:III.21} menunjukkan bahwa setiap ABB terhubung dengan pola dan ke
 
 Kedudukan ABB terhadap posisi teknis dan arsitektur turunan ditunjukkan pada Gambar~\ref{fig:III.6}.
 
-\begin{figure}[htbp]
+\begin{figure}[H]
 \centering
 \includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Gambar_ABB_DERA.drawio.png}
 \caption{Architecture Building Blocks DERA}
@@ -799,7 +804,6 @@ Panduan penerapan menjelaskan cara organisasi pertahanan menggunakan DERA untuk 
 
 Dalam \textit{Enterprise Continuum}, DERA berada pada tingkat \textit{Industry Architecture}, yaitu arsitektur yang memuat komponen khusus suatu sektor \cite{TOGAF2022}. DERA diselaraskan dengan Arsitektur SPBE Nasional sebagai acuan arsitektur pemerintahan, dan mengarahkan arsitektur organisasi pertahanan pada tingkat \textit{Organization-Specific Architecture}, sebagaimana ditunjukkan pada Gambar~\ref{fig:III.7}.
 
-% [H]: gambar dicetak tepat di tempatnya agar III.5.3 tidak terpotong gambar
 \begin{figure}[H]
 \centering
 \includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/Kedudukan DERA dalam Enterprise Continuum.png}
@@ -835,7 +839,6 @@ Tabel~\ref{tab:III.23} menunjukkan bahwa sebagian besar komponen DERA berada pad
 
 DERA digunakan melalui siklus ADM baku tanpa fase tambahan. Titik masuk utamanya adalah langkah \textit{Select Reference Models, Viewpoints, and Tools} pada awal Fase B, C, dan D \cite{TOGAF2022}. Komponen DERA yang digunakan pada setiap fase ditunjukkan pada Gambar~\ref{fig:III.8}.
 
-% [H]: gambar dicetak tepat di tempatnya agar III.5.3 tidak terpotong gambar
 \begin{figure}[H]
 \centering
 \includegraphics[width=1.00\linewidth,height=0.8\textheight,keepaspectratio]{images/TOGAF_ADM_Standar_dengan_Kotak_DERA.drawio.png}
